@@ -20,6 +20,14 @@ The HinaTown Virtual Orchestra performs the opening 24 bars using physical model
 
 The score’s CC BY 4.0 grant does not cover the linked video or its soundtrack.
 
+**Promenade I · Conductor and instrument guide (Japanese)**
+
+Follow the conductor’s tempo and dynamics alongside a seating chart of 68 players. The instrument names light up as each section plays. At 0:34, watch the eight double bass plucks in bar 10. The audio is identical to the original film.
+
+[Download MP4 · 1080p · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4) · [How the instruments work](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.md) · [Release notes](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+The score’s CC BY 4.0 grant does not cover the linked video or its soundtrack.
+
 ## Catalog data
 
 [Add or revise a work](CONTRIBUTING.md) · [Catalog data](catalog.json) · [Download the collection](https://github.com/sidodtv/public-music-score/archive/refs/heads/main.zip)

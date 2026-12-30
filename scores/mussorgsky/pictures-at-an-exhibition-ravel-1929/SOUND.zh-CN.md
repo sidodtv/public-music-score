@@ -4,6 +4,10 @@
 
 [下载视频（MP4，约90秒）](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [发布页](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0) · [乐谱与下载](README.zh-CN.md)
 
+[《漫步 I》指挥与乐器导览版（日文字幕） · MP4 · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
+
+座位图依据虚拟乐手的演奏数据绘制。空心圆表示休止，实心圆表示演奏，菱形表示颤音。金色代表弦乐，青绿色代表木管，橙色代表铜管。
+
 日向小镇虚拟管弦乐团演奏穆索尔斯基《图画展览会》的开篇24小节，管弦乐改编为莫里斯·拉威尔。**我们用自行开发的物理建模音源合成演奏，并通过 GenAPI 调用 MiniMax H3 制作音乐会画面。**
 
 在听众听到第一个小号音之前，虚拟演奏者已经开始送气。压差使双唇运动，空气进入管内，返回的压力波又作用于双唇。舌头何时放开、气息如何维持，都会改变起音。我们把时间分成很短的步长，逐步计算这些相互作用。合成时没有使用乐器单音采样或现成的演奏录音。

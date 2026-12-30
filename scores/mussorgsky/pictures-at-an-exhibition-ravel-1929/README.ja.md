@@ -12,6 +12,10 @@
 
 [MP4をダウンロード · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理音源の仕組みと聴きどころ](SOUND.ja.md) · [公開ページ](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
 
+[プロムナード I　指揮・楽器解説版 · MP4 · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
+
+指揮者のテンポと強弱に合わせて、68人の座席図と演奏中の楽器名が点灯します。0:34ごろからは、第10小節でコントラバスが弦を8回はじく様子をカウンターで追えます。音声は通常版と同じです。
+
 採譜データのCC BY 4.0は映像と演奏音源には適用されません。
 
 **全曲版**　[MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid)

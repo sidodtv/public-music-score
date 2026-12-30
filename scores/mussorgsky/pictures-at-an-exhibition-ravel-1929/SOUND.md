@@ -4,6 +4,10 @@
 
 [Download the film (MP4, 90 seconds)](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [Release page](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0) · [Scores and downloads](README.md)
 
+[Promenade I · Conductor and instrument guide (Japanese) · MP4 · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
+
+The seating chart follows the virtual players’ performance data. Open circles indicate rests, filled circles indicate playing and diamonds mark vibrato. Gold represents strings, turquoise woodwinds and orange brass.
+
 The HinaTown Virtual Orchestra plays the opening 24 bars of Modest Mussorgsky’s *Pictures at an Exhibition*, orchestrated by Maurice Ravel. **We built the virtual instruments and synthesized the performance using physical models. We created the concert footage with MiniMax H3 through GenAPI.**
 
 Before the first trumpet note reaches the listener, the virtual player is already supplying air. Pressure moves the lips, air enters the instrument and a pressure wave returns to the lips. The moment the tongue releases and the way the player supports the breath both affect the attack. We calculated this interaction in small time steps, without using recorded instrumental notes or an existing performance.
