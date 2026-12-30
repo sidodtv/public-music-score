@@ -1,5 +1,7 @@
 # 《展覧会の絵》制作ノート　楽譜の一音から映像の一コマまで
 
+[English](PRODUCTION.md) · [日本語](PRODUCTION.ja.md) · [简体中文](PRODUCTION.zh-CN.md)
+
 [作品と演奏映像](README.ja.md) · [底本と採譜](TRANSCRIPTION.ja.md) · [物理音源の解説](SOUND.ja.md) · [演奏と座席図を一緒に見る](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source)
 
 「プロムナード I」の冒頭でトランペットが吹いている音を、録音のスペクトルで探してみます。いちばん高い山は約783 Hz。ところが、譜面の音はその半分の約391 Hzです。奏者は音を外したのでしょうか。
