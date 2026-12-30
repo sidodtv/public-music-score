@@ -2,11 +2,19 @@
 
 [English](SOUND.md) · [日本語](SOUND.ja.md) · [简体中文](SOUND.zh-CN.md)
 
-[動画をダウンロード（MP4・約1分30秒）](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [リリースページ](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0) · [楽譜と各曲のファイル](README.ja.md)
+**通常版 · 720p**　プレーヤーのスピーカーを押すと音が出ます。
 
-[プロムナード I　指揮・楽器解説版 · MP4 · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
+https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b
+
+[MP4をダウンロード · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [リリースページ](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0) · [楽譜と各曲のファイル](README.ja.md)
+
+**指揮・楽器解説版 · 720p**
 
 座席図には仮想奏者の演奏データを使っています。白抜きの丸は休み、色の付いた丸は演奏中、ひし形はビブラートを示します。弦楽器は金色、木管は青緑、金管はオレンジです。
+
+https://github.com/user-attachments/assets/4c821561-9b56-494c-b01d-6cf8bb647756
+
+[MP4をダウンロード · 1080p · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
 
 ムソルグスキー作曲、ラヴェル編曲《展覧会の絵》の冒頭24小節を、ひなタウン仮想オーケストラが演奏します。**演奏には自作の物理モデリング音源を使い、演奏会の映像はGenAPIを通じてMiniMax H3で制作しました。**
 

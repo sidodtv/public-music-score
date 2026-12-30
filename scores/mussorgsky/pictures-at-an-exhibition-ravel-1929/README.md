@@ -6,15 +6,23 @@
 
 **Modest Mussorgsky · Maurice Ravel**
 
-**Performance　Promenade I · Pictures at an Exhibition** · 1:30 · 1080p · 24 fps
+**Performance　Promenade I · Pictures at an Exhibition** · 1:30 · 24 fps
 
 The HinaTown Virtual Orchestra performs the opening 24 bars using physical modeling instruments we built. We created the concert footage with MiniMax H3 through GenAPI.
 
-[Download MP4 · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [How we built the instruments](SOUND.md) · [Release notes](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+**Concert film · 720p**　Turn on sound in the player to hear the orchestra.
 
-[Promenade I · Conductor and instrument guide (Japanese) · MP4 · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
+https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b
+
+[Download MP4 · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [How we built the instruments](SOUND.md) · [Release notes](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+**Conductor and instrument guide (Japanese) · 720p**
 
 Follow the conductor’s tempo and dynamics alongside a seating chart of 68 players. The instrument names light up as each section plays. At 0:34, watch the eight double bass plucks in bar 10. The audio is identical to the original film.
+
+https://github.com/user-attachments/assets/4c821561-9b56-494c-b01d-6cf8bb647756
+
+[Download MP4 · 1080p · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
 
 The video and soundtrack are outside the score’s CC BY 4.0 grant.
 

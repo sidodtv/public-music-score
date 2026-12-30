@@ -331,7 +331,14 @@
         "width": 1920,
         "height": 1080,
         "audio": "AAC LC, 48 kHz stereo",
-        "covered_by_score_license": false
+        "covered_by_score_license": false,
+        "preview": {
+          "url": "https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b",
+          "width": 1280,
+          "height": 720,
+          "bytes": 9741358,
+          "sha256": "7ada49223a2de78604c25de545d31567078e1d97322cdc7ee170fc5bf9bdcdcd"
+        }
       },
       {
         "section": 1,
@@ -361,7 +368,14 @@
         "width": 1920,
         "height": 1080,
         "audio": "AAC LC, 48 kHz stereo",
-        "covered_by_score_license": false
+        "covered_by_score_license": false,
+        "preview": {
+          "url": "https://github.com/user-attachments/assets/4c821561-9b56-494c-b01d-6cf8bb647756",
+          "width": 1280,
+          "height": 720,
+          "bytes": 9721913,
+          "sha256": "cf6f13cf66ffe8b9787dffd43014e2eee7883f42a88469feddd4ae7e5ef2b4b8"
+        }
       }
     ]
   }

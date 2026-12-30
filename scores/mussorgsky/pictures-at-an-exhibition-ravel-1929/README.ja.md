@@ -6,15 +6,23 @@
 
 **モデスト・ムソルグスキー · モーリス・ラヴェル**
 
-**演奏映像　《展覧会の絵》プロムナード I** · 1:30 · 1080p · 24 fps
+**演奏映像　《展覧会の絵》プロムナード I** · 1:30 · 24 fps
 
 冒頭24小節を、ひなタウン仮想オーケストラが自作の物理モデリング音源で演奏しました。演奏会の映像はGenAPIを通じてMiniMax H3で制作しました。
 
-[MP4をダウンロード · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理音源の仕組みと聴きどころ](SOUND.ja.md) · [公開ページ](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+**通常版 · 720p**　プレーヤーのスピーカーを押すと音が出ます。
 
-[プロムナード I　指揮・楽器解説版 · MP4 · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
+https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b
+
+[MP4をダウンロード · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理音源の仕組みと聴きどころ](SOUND.ja.md) · [公開ページ](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+**指揮・楽器解説版 · 720p**
 
 指揮者のテンポと強弱に合わせて、68人の座席図と演奏中の楽器名が点灯します。0:34ごろからは、第10小節でコントラバスが弦を8回はじく様子をカウンターで追えます。音声は通常版と同じです。
+
+https://github.com/user-attachments/assets/4c821561-9b56-494c-b01d-6cf8bb647756
+
+[MP4をダウンロード · 1080p · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
 
 採譜データのCC BY 4.0は映像と演奏音源には適用されません。
 

@@ -2,11 +2,19 @@
 
 [English](SOUND.md) · [日本語](SOUND.ja.md) · [简体中文](SOUND.zh-CN.md)
 
-[Download the film (MP4, 90 seconds)](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [Release page](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0) · [Scores and downloads](README.md)
+**Concert film · 720p**　Turn on sound in the player to hear the orchestra.
 
-[Promenade I · Conductor and instrument guide (Japanese) · MP4 · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
+https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b
+
+[Download MP4 · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [Release page](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0) · [Scores and downloads](README.md)
+
+**Conductor and instrument guide (Japanese) · 720p**
 
 The seating chart follows the virtual players’ performance data. Open circles indicate rests, filled circles indicate playing and diamonds mark vibrato. Gold represents strings, turquoise woodwinds and orange brass.
+
+https://github.com/user-attachments/assets/4c821561-9b56-494c-b01d-6cf8bb647756
+
+[Download MP4 · 1080p · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
 
 The HinaTown Virtual Orchestra plays the opening 24 bars of Modest Mussorgsky’s *Pictures at an Exhibition*, orchestrated by Maurice Ravel. **We built the virtual instruments and synthesized the performance using physical models. We created the concert footage with MiniMax H3 through GenAPI.**
 
