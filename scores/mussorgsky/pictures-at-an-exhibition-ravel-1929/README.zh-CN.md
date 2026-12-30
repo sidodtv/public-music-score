@@ -10,6 +10,8 @@
 
 **[边听演奏边查看68名乐手的座位与物理建模图解](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source-zh-cn)**
 
+[全曲制作笔记（日文）](PRODUCTION.ja.md) · 从核对原谱、排查异常音，到让低音提琴的八次拨弦动作与声音同步。
+
 [对比聆听 Windows 上的 Microsoft GS Wavetable Synth 演奏 · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3)
 
 日向小镇虚拟管弦乐团用自行开发的物理建模音源演奏开头24小节。音乐会画面通过 GenAPI 调用 MiniMax H3 制作。
