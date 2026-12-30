@@ -18,6 +18,8 @@ Turn on sound in the player to hear the orchestra.
 
 The HinaTown Virtual Orchestra performs the opening 24 bars using physical modeling instruments we built. We created the concert footage with MiniMax H3 through GenAPI.
 
+**[Listen with the 68-player seating chart and explore the physical models (in Japanese)](https://sidodtv.github.io/public-music-score/)**
+
 https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b
 
 [Download MP4 · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [How the instruments work](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.md) · [Release notes](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)

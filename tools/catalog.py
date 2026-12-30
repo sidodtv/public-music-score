@@ -99,6 +99,9 @@ def catalog(check):
                 if preview:
                     caption += f' · {preview["height"]}p'
                 caption += f'\n\n{film["summary"][lang]}\n\n'
+                if "listening_guide" in film:
+                    link = film["listening_guide"]
+                    caption += f'**[{link["label"][lang]}]({link["url"]})**\n\n'
                 if preview:
                     caption += f'{preview["url"]}\n\n'
                 caption += (

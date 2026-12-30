@@ -2,6 +2,8 @@
 
 [English](SOUND.md) · [日本語](SOUND.ja.md) · [简体中文](SOUND.zh-CN.md)
 
+**[演奏を聴きながら、68人の座席図と物理音源の仕組みを見る](https://sidodtv.github.io/public-music-score/)**
+
 **通常版 · 720p**　プレーヤーのスピーカーを押すと音が出ます。
 
 https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b

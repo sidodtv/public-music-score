@@ -338,6 +338,15 @@
           "height": 720,
           "bytes": 9741358,
           "sha256": "7ada49223a2de78604c25de545d31567078e1d97322cdc7ee170fc5bf9bdcdcd"
+        },
+        "listening_guide": {
+          "url": "https://sidodtv.github.io/public-music-score/",
+          "language": "ja",
+          "label": {
+            "en": "Listen with the 68-player seating chart and explore the physical models (in Japanese)",
+            "ja": "演奏を聴きながら、68人の座席図と物理音源の仕組みを見る",
+            "zh-CN": "边听演奏边查看68名乐手的座位与物理建模图解（日文）"
+          }
         }
       },
       {
