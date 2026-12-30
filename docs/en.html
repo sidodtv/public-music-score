@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How physics gives an orchestra its sound · Pictures at an Exhibition · Promenade I</title>
+<meta name="description" content="Follow 68 virtual musicians through Promenade I. See how a vibrating lip, a reed or a bowed string produces sound, then explore the opening trumpet note in a frequency spectrum.">
+<meta name="theme-color" content="#102f2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23163736'/%3E%3Cpath d='M8 16v8m6-14v20M20 6v28m6-21v14m6-10v6' stroke='%23f5cf83' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="guide.css">
+<link rel="alternate" hreflang="ja" href="./">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="zh-CN" href="zh-CN.html">
+</head>
+<body>
+<header><div class="wrap line">
+<a class="brand" href="https://github.com/sidodtv/public-music-score"><svg viewBox="0 0 34 32" aria-hidden="true"><path d="M2 12v8m6-14v20M14 2v28m6-23v18m6-15v12m6-8v4" stroke="currentColor" stroke-width="2.6"/></svg>Public Music Score</a>
+<nav aria-label="On this page"><a href="#listen">Listen</a><a href="#model">Models</a><a href="#meter">Spectrum</a><a href="#source">Sources</a><a class="github" href="https://github.com/sidodtv/public-music-score">GitHub ↗</a></nav>
+<div class="languages" role="group" aria-label="Language"><a href="./" hreflang="ja" lang="ja">日本語</a><a href="en.html" hreflang="en" lang="en" aria-current="page">English</a><a href="zh-CN.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></div>
+</div></header>
+<main class="wrap">
+<div class="hero">
+ <div><div class="eyebrow"><i></i>HinaTown Virtual Orchestra　/　Listening notes</div>
+ <h1>The physics of<br>an orchestra</h1>
+ <p class="dek">A trumpeter’s lips set the air inside the instrument vibrating. The pressure wave travels back and moves the lips again. What do you hear when a model traces that exchange 192,000 times a second?</p>
+ </div>
+ <div class="art"><svg class="instrument" viewBox="0 0 560 246" aria-labelledby="hornTitle" role="img">
+<title id="hornTitle">A trumpet in profile with sound waves spreading from the bell</title>
+<defs>
+  <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#815123"/><stop offset=".12" stop-color="#d99a4b"/><stop offset=".24" stop-color="#fff4bf"/><stop offset=".38" stop-color="#e6aa51"/><stop offset=".52" stop-color="#965121"/><stop offset=".67" stop-color="#e9b761"/><stop offset=".86" stop-color="#ffdc8b"/><stop offset="1" stop-color="#865125"/></linearGradient>
+  <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#643918"/><stop offset=".17" stop-color="#e7ab53"/><stop offset=".36" stop-color="#ffefb0"/><stop offset=".52" stop-color="#c98436"/><stop offset=".79" stop-color="#f9c769"/><stop offset="1" stop-color="#76451e"/></linearGradient>
+  <linearGradient id="cup"><stop stop-color="#492813"/><stop offset=".63" stop-color="#915325"/><stop offset=".97" stop-color="#f7ca73"/></linearGradient>
+  <pattern id="printGrid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".85" fill="#aa8a53" opacity=".45"/></pattern>
+  <path id="pipes" d="M71 93H338A27 27 0 0 1 365 120V137A26 26 0 0 1 339 163H242 M178 146H110A14 14 0 0 0 110 174H178 M242 135H290A10 10 0 0 0 290 155H242 M177 115H113Q54 115 54 156T101 198H287Q327 198 327 181V163"/>
+  <g id="piston" stroke="#573a20" stroke-width="1">
+   <rect x="-4.5" y="36" width="9" height="31" fill="url(#brass)"/>
+   <rect x="-11" y="57" width="22" height="139" rx="5" fill="url(#brass)"/>
+   <rect x="-13" y="55" width="26" height="10" rx="2" fill="url(#gold)"/>
+   <rect x="-12" y="186" width="24" height="10" rx="2" fill="url(#gold)"/>
+   <rect x="-11" y="33" width="22" height="7" rx="3" fill="url(#gold)"/>
+   <ellipse rx="10.5" ry="3" cy="33" fill="#fcf3db"/>
+   <path d="M-10 78H10M-10 80H10M-10 169H10M-10 172H10" fill="none"/>
+  </g>
+</defs>
+<path d="M24 123H546 M444 8V221" fill="none" stroke="#9e814f" stroke-dasharray="4 4" opacity=".6"/>
+<path fill="url(#printGrid)" d="M53 46H487V222H53z"/>
+<g fill="none" stroke="#b98145" opacity=".7">
+ <path stroke-dasharray="2 5" d="M129 13V230M295 13V230M23 60H530M23 200H530"/>
+ <path d="M466 79Q492 121 466 163 M481 65Q520 121 481 177 M497 51Q548 121 497 191 M514 37Q575 121 514 205"/>
+</g>
+<g fill="none" stroke-linejoin="round">
+ <use href="#pipes" stroke="#67421e" stroke-width="13"/>
+ <use href="#pipes" stroke="#d4913c" stroke-width="11"/>
+ <use href="#pipes" stroke="#ffe8a0" stroke-width="4" transform="translate(0 -2.6)"/>
+ <use href="#pipes" stroke="#f8c664" stroke-width="2" transform="translate(0 3)"/>
+</g>
+<g fill="url(#gold)" stroke="#6f4826">
+ <path d="M34 80Q45 80 50 86L88 88V98L50 100Q44 106 34 106Z"/>
+ <rect x="28" y="79" width="7" height="28" rx="3"/><rect x="76" y="86" width="6" height="14"/>
+ <path d="M118 87H124V124H118ZM296 87H302V120H296ZM308 162H314V192H308Z"/>
+ <rect x="318" y="85" width="6" height="16"/><rect x="319" y="155" width="6" height="16"/>
+ <path d="M121 148v-6h-12v-4h18v10z"/>
+</g>
+<g fill="none" stroke="#92652f" stroke-width="4">
+ <circle cx="127" cy="72" r="10"/><path d="M132 84V89 M263 86V68Q263 57 276 64"/>
+ <circle cx="284" cy="116" r="12"/>
+</g>
+<use href="#piston" x="178"/><use href="#piston" x="210"/><use href="#piston" x="242"/>
+<path d="M130 110C270 110 320 112 383 87Q428 69 441 36L441 205C425 172 393 154 365 147C295 127 216 127 130 127Z" fill="url(#gold)" stroke="#734924" stroke-width="1.4"/>
+<path d="M137 116 C312 116 386 111 433 64 M137 122 C302 122 395 132 432 178" stroke="#fff0bc" fill="none" opacity=".85" stroke-width="2.2"/>
+<path d="M130 110L130 127M137 110V127M142 110V127" stroke="#84491b" fill="none"/>
+<ellipse cx="441" cy="120" rx="12.8" ry="86" fill="url(#cup)" stroke="#77461c" stroke-width="2"/>
+<ellipse cx="441" cy="120" rx="11" ry="84" fill="none" stroke="#ffda84" stroke-width="3.5"/>
+<path d="M78 69V35H33M258 39H345V23M475 189V218H500" stroke="#42645f" fill="none"/>
+<g fill="#224d48" font-size="12" letter-spacing=".1"><text x="33" y="27">Mouthpiece</text><text x="353" y="26">Piston valves</text><text x="503" y="222">Waves</text></g>
+</svg></div>
+</div>
+<section class="stage" id="listen" aria-labelledby="concertTitle">
+ <div class="stageTitle line">
+  <div><div class="en">LISTENING ROOM　 /　01</div>
+  <h2 id="concertTitle">Pictures at an Exhibition <span>Promenade I</span></h2>
+  <p>Music by Modest Mussorgsky · Orchestrated by Maurice Ravel</p></div>
+  <a class="film" href="https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0">Watch the performance ↗</a>
+ </div>
+ <div class="stageGrid">
+  <div class="floor">
+   <svg viewBox="0 0 624 276" id="orchestra" role="img" aria-label="The 68 musicians as seen from the audience. Each seat lights up when its player is sounding.">
+   <defs><radialGradient id="halo"><stop stop-color="#91c6b6" stop-opacity=".11"/><stop offset="1" stop-color="#214844" stop-opacity="0"/></radialGradient></defs>
+   <ellipse cx="311" cy="160" rx="300" ry="130" fill="url(#halo)"/>
+   <g fill="none" stroke="#86b4a5" stroke-width="1" opacity=".16">
+    <path d="M27 172 Q312 292 594 172 M45 145 Q312 258 579 145 M63 118 Q312 229 561 118 M81 91 Q312 199 543 91 M95 64 Q312 169 529 64 M113 37 Q312 139 511 37 M131 10 Q312 112 493 10"/>
+    <path stroke-dasharray="2 6" d="M293 223L101 18M325 222L500 10M310 214V20"/>
+   </g>
+   <g id="dots"></g>
+   <g transform="translate(288 237)"><path d="M-13 0q13 -8 26 0l4 14q-17 -8 -34 0z" fill="#e4cd98"/><path id="baton" stroke="#fae6ae" stroke-width="2.4" stroke-linecap="round" d="M16 1L18 -21"/><text x="0" y="32" font-size="13" text-anchor="middle" fill="#b4ccbf">Conductor</text></g>
+   </svg>
+   <div class="key"><span class="strings">Strings <b id="nString"></b></span><span class="woods">Woodwinds <b id="nWood"></b></span><span class="brasses">Brass <b id="nBrass"></b></span><span class="rest">Rest</span><span class="vib">Vibrato</span></div>
+  </div>
+  <div class="monitor">
+   <div class="line"><span id="barpos">Before the first note</span><div id="beatdots" aria-hidden="true"></div></div>
+   <h3 id="phrase">Solo trumpet</h3>
+   <div class="readouts">
+    <div><small>Playing</small><div><b id="active">0</b><span> / 68</span></div></div>
+    <div><small>Tempo</small><div><b id="tempo">—</b><span> BPM</span></div></div>
+    <div><small>Dynamics</small><div><b id="db">—</b><span> dB</span></div></div>
+   </div>
+   <p id="voices">The first 3.5 seconds are silent. Watch for the principal trumpet to light up first.</p>
+  </div>
+ </div>
+ <div class="transport">
+  <button type="button" id="play" aria-label="Play performance"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path id="playGlyph" d="M7 4L21 12 7 20Z"/></svg></button>
+  <span id="elapsed">0:00</span>
+  <div class="track">
+   <svg viewBox="0 0 1008 48" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="crop"><rect width="0" height="48" id="cover"/></clipPath></defs><path id="wave" stroke="#73928a" stroke-width="1.45"/><path clip-path="url(#crop)" stroke="#f6cf89" stroke-width="1.5" id="played"/><path id="cursor" d="M0 0V48" stroke="#f6cf89" stroke-width="3"/></svg>
+   <input id="seek" aria-label="Playback position" type="range" min="0" max="90.154" step="0.01" value="0">
+  </div>
+  <span id="duration">1:30</span>
+  <button id="replay" aria-label="Play from the beginning" title="Play from the beginning"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M4 11a8 8 0 1 1 3 7M4 4v7h7"/></svg></button>
+  <div class="volume" role="group" aria-label="Playback volume">
+   <button type="button" id="mute" aria-label="Mute" title="Mute">
+    <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+     <path d="M3 9h4l5-4v14l-5-4H3z"/><path id="soundWaves" d="M16 9q3 3 0 6M19 6q5 6 0 12"/>
+    </svg>
+   </button>
+   <button type="button" class="step" id="quieter" aria-label="Decrease volume by 5%" title="Decrease volume by 5%">−</button>
+   <input id="volume" type="range" min="0" max="100" step="1" value="100" aria-label="Volume">
+   <button type="button" class="step" id="louder" aria-label="Increase volume by 5%" title="Increase volume by 5%">＋</button>
+   <output id="volumeReadout" for="volume">100%</output>
+  </div>
+ </div>
+ <p id="volumeHint" role="status" hidden>In this browser, use the volume buttons on your device.</p>
+
+ <p id="issue" role="alert" hidden>The audio could not load. Reload the page or listen to the <a href="https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0">published video</a>. </p>
+ <div class="cues" id="cues" aria-label="Play from a highlight"></div>
+</section>
+<p class="caption">The seating chart follows the performance data from the annotated video at 24 frames per second. Dynamics show how far the conductor moves above or below the reference level. The volume control sets your listening level separately.<br>We ran the physical simulation during production and kept the video’s AAC audio without re-encoding it. Your browser synchronizes the diagrams with playback.</p>
+<aside class="compare"><strong>Compare the two performances</strong><p>We played the MIDI from this score through Microsoft GS Wavetable Synth on Windows. The first note starts at about 0.08 seconds in the GS recording and 3.48 seconds in the physical model above. The tempos also differ.</p>
+<a class="gs" target="_blank" rel="noopener" href="Promenade-Ravel-Windows-GS.mp3">Listen to the GS recording</a><a href="Promenade-Ravel-Windows-GS.mp3" download>Download MP3 · 48 kHz stereo · 320 kbps</a></aside>
+<section id="score" class="chapter">
+<div class="eyebrow"><i></i>01　 /　 SCORE</div>
+<h2>How 68 musicians interpret the same notes</h2>
+<div class="scoregrid">
+ <div><p>The score gives the pitch, duration, dynamics and articulation of each note. The virtual conductor sets the beat. Each musician then decides when to breathe or draw the bow.</p>
+ <p>The opening alternates between five and six beats to a bar. Bar 1 begins 3.500 seconds into the film and bar 2 at 6.475 seconds. The beat gradually changes length. At the close, the conductor leaves about 0.88 seconds between the final two beats.</p></div>
+ <div class="paper">
+  <div class="line"><strong>How the conductor spaces the beats</strong><small>Width shows time</small></div>
+  <svg id="ruler" viewBox="0 0 400 148" role="img" aria-label="Beat spacing in bars 1, 2 and 24. The beats spread out towards the end."></svg>
+  <p class="fignote">All three bars use the same time scale. The wider blocks show how the conductor holds back at the end.</p>
+ </div>
+</div>
+<div class="process"><div><em>01</em><b>Score</b><p>The 24 bars contain 139 beats. Grouping the 1,665 notes that start together gives 183 distinct starting times.</p></div><div><em>02</em><b>Conductor</b><p>The conductor sets the timing and dynamics of each beat. Notes between beats follow the same timeline.</p></div><div><em>03</em><b>68 musicians</b><p>Each player has a distinct reaction time, breath capacity, sense of pitch and vibrato.</p></div><div><em>04</em><b>In the hall</b><p>We calculate the motion of the strings and air columns, then place each player in stereo and add the hall’s reflections.</p></div></div>
+</section>
+<section class="chapter" id="model">
+ <div class="eyebrow"><i></i>02　 /　 PHYSICAL MODELING</div>
+ <h2>What vibrates to make the sound?</h2>
+ <p class="intro">We calculated the forces and pressures inside each instrument in tiny time steps, without using recordings of individual notes. Choose a diagram and press Play to hear that instrument in the ensemble.</p>
+ <div class="tabs" role="group" aria-label="Choose an instrument model" id="tabs"></div>
+ <div class="lab">
+   <div class="diagram">
+    <div class="line"><span class="en" id="figid"></span><small>How it works</small></div>
+    <svg viewBox="0 0 440 248" id="diagram" role="img"></svg>
+    <div class="line"><strong id="engineRate"></strong><small id="rateNote"></small></div>
+   </div>
+   <div class="lesson">
+    <h3 id="lessonTitle"></h3>
+    <div id="lessonBody"></div>
+    <button class="hear" id="hear"></button>
+   </div>
+ </div>
+ <details>
+ <summary>How does the simulation rate relate to 48 kHz audio?</summary>
+ <div><p>At 48 kHz we store 48,000 samples per second in each stereo channel. Between samples, the brass and woodwind models update four times, the strings and bridges of the first violins update 16 times, and the other string models update twice.</p>
+ <p>These small steps let us track rapid changes in contact and pressure. We filter out high frequencies before converting to 48 kHz. The update rate tells you how often the model recalculates the instrument’s state. Many other factors determine the quality of the recording.</p></div>
+ </details>
+</section>
+<section class="chapter" id="meter">
+ <div class="eyebrow"><i></i>03　 /　 SPECTRUM</div>
+ <h2>Does the tallest peak tell us the pitch?</h2>
+ <p class="intro">Listen to the trumpet’s first note. In this 0.35-second slice, the strongest component is 782.6 Hz. The fundamental, a key clue to the pitch we hear, is half that frequency at 391.3 Hz.</p>
+ <div class="spectrum">
+ <div class="line"><strong>Spectrum of the opening trumpet note</strong><span>0:03.600 – 0:03.950</span></div>
+ <svg id="fft" role="img" aria-label="FFT of the released audio. The fundamental is 391.3 Hz. The strongest peak is the second harmonic at 782.6 Hz."></svg>
+ <div id="peaks" class="chips" role="group" aria-label="Explore the harmonics"></div>
+ <div class="line fftinfo"><div id="peakInfo" aria-live="polite"></div><button id="trumpet" class="hear">▶　Play the opening solo</button></div>
+ </div>
+ <p class="caption">Select a harmonic to see its frequency and relative amplitude. Playback always includes the full ensemble.</p>
+ <details><summary>Why it’s easy to hear the note an octave too high</summary>
+ <div><p>A fundamental of 391.3 Hz has a period of about 2.56 milliseconds. The second harmonic alone repeats in half that time. To find the pitch, check both the spacing of the other peaks, about 391 Hz apart, and the time it takes the whole waveform to repeat.</p>
+ <p>We decoded the released MP4 at 48 kHz and averaged the stereo channels. We subtracted the mean of the 16,800 samples, applied a Hann window, then padded with zeros for a 262,144-point FFT. The vertical axis shows amplitude relative to the highest peak at 0 dB. The graph plots the maximum in each 5 Hz band. Hall reflections and AAC compression both affect the measurement.</p></div></details>
+</section>
+<section class="chapter" id="source">
+ <div class="eyebrow"><i></i>04　 /　 SOURCES</div>
+ <h2>Performance and sources</h2>
+ <p class="intro">You’re hearing the first Promenade from Pictures at an Exhibition, based on the 1929 edition of Ravel’s orchestration. The 68 seats and simulation settings shown here belong to this opening movement. The instrumentation and models vary across the 15 movements.</p>
+ <details><summary>How we performed the complete suite</summary><div>
+ <p>In the opening movement we tracked the contact between bow and string in particular detail for all 12 first violins. From the second movement on, the strings share a 96 kHz model that supports tremolo and smooth pitch transitions. In connected passages the wind and brass instruments carry the vibrations in the bore from one note into the next.</p>
+ <p>For percussion and some other instruments we also used decaying vibrations and noise. In the glockenspiel, several frequencies die away at different rates. The whip combines a short burst of noise with a fading vibration. Across the suite we approximate the vibrations and energy losses that matter most to the sound, simplifying the three-dimensional geometry of each instrument.</p>
+ <p>The transcription provides the pitches and durations. We made interpretive choices about tempo, breathing, bowing and the balance between instruments. The published MIDI file alone cannot reproduce all those details.</p>
+ </div></details>
+ <div class="resources">
+ <a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.md">Physical models and videos <span>↗</span></a>
+ <a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/TRANSCRIPTION.md">Source score and transcription <span>↗</span></a>
+ <a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/README.md">Scores and MIDI for all 15 movements <span>↗</span></a>
+ </div>
+ <p class="credits">Music by Modest Mussorgsky　/　Orchestration by Maurice Ravel<br>Transcription by sidodtv　/　HinaTown Virtual Orchestra　/　Concert visuals by MiniMax H3 (GenAPI)<br>This guide and the transcription are available under <a href="https://github.com/sidodtv/public-music-score/blob/main/LICENSE">CC BY 4.0</a>. The license excludes the performance audio and video.</p>
+</section>
+<script type="application/json" id="words">
+{
+  "player": "{instrument} {n}",
+  "mute": "Mute",
+  "unmute": "Unmute",
+  "play": "Play performance",
+  "pause": "Pause",
+  "separator": ", ",
+  "before": "Before the first note",
+  "after": "After the final chord",
+  "silence": "The first 3.5 seconds are silent. Watch for the principal trumpet to light up first.",
+  "rest": "A brief rest before the next note.",
+  "fade": "Listen for the sound of the hall after the musicians stop playing.",
+  "bar": "Bar {bar}",
+  "position": "Bar {bar} · Beat {beat} of {meter}",
+  "waiting": "Waiting for the first note",
+  "decay": "The sound fades in the hall",
+  "pluck": "Double bass · Pluck {n} of 8",
+  "diagram": "{name} diagram · {title}",
+  "hear": "Play {part}",
+  "fundamental": "Fundamental",
+  "harmonic": "Harmonic {n}",
+  "family": {
+    "vn": "First violin",
+    "v2": "Second violin",
+    "va": "Viola",
+    "vc": "Cello",
+    "cb": "Double bass",
+    "fl": "Flute",
+    "pi": "Piccolo",
+    "ob": "Oboe",
+    "cl": "Clarinet",
+    "bcl": "Bass clarinet",
+    "bn": "Bassoon",
+    "bnx": "Contrabassoon",
+    "hn": "Horn",
+    "tp": "Trumpet",
+    "tb": "Trombone",
+    "tu": "Tuba"
+  },
+  "scenes": [
+    "Solo trumpet",
+    "Solo trumpet",
+    "Brass reply",
+    "Brass reply",
+    "Solo trumpet",
+    "Brass reply",
+    "Solo trumpet",
+    "Brass reply",
+    "Strings take up the theme",
+    "Pizzicato in the low strings",
+    "The string theme",
+    "Woodwinds and strings in dialogue",
+    "The piccolo enters",
+    "Woodwinds and low strings",
+    "A woodwind melody",
+    "Oboe and low strings",
+    "A quiet handover",
+    "Strings and woodwinds together",
+    "Horns and strings",
+    "Violin double stops",
+    "Violin double stops",
+    "Brass and bassoons",
+    "The full orchestra joins in",
+    "Holding back at the close"
+  ],
+  "chapters": [
+    "Solo trumpet",
+    "Brass reply",
+    "42 strings",
+    "Eight plucks",
+    "Double stops",
+    "Final chord"
+  ],
+  "models": [
+    {
+      "name": "Brass",
+      "title": "How the lips and air drive each other",
+      "rate": "192,000 steps/s",
+      "foot": "Trumpets, horns and other brass",
+      "part": "the trumpet solo",
+      "text": [
+        "The pressure difference between the mouth and the mouthpiece opens and closes the gap between the lips. We track two flows separately, the breath that passes through the gap and the air that the lips displace as they move.",
+        "A pressure wave travels down the tube and returns to move the lips again. The model accounts for the mass and elasticity of the lips and their contact as they close. These interactions give the start of the note its small fluctuations.",
+        "The air inside keeps vibrating as a valve or slide moves. Listen for the instant one note turns into the next."
+      ],
+      "labels": [
+        "Lips",
+        "Bore resonance",
+        "Bell",
+        "Air",
+        "Returning pressure wave"
+      ]
+    },
+    {
+      "name": "Woodwinds",
+      "title": "How a jet of air differs from a reed",
+      "rate": "192,000 steps/s",
+      "foot": "Airflow and the vibrating air column",
+      "part": "the woodwind entrance",
+      "text": [
+        "In a flute or piccolo, a thin jet of air takes time to reach the edge of the blowhole. Pressure changes inside the tube deflect the jet, keeping the note alive.",
+        "A clarinet has a single moving reed. An oboe or bassoon has two reeds facing each other. The size of the opening controls how much air enters the bore.",
+        "Opening and closing tone holes changes the resonances of the air column. Under a slur, the vibrations from one note carry over into the next."
+      ],
+      "labels": [
+        "Air jet",
+        "Single reed",
+        "Double reed",
+        "Blowing edge"
+      ]
+    },
+    {
+      "name": "Bowed strings",
+      "title": "The bow grips the string, then slips",
+      "rate": "768,000 steps/s",
+      "foot": "The 12 first violins",
+      "part": "the double stops in bar 20",
+      "text": [
+        "Rosin helps the bow hair grip and pull the string. When the force exceeds what that grip can sustain, the string slips. We model several contact points across the ribbon of hair and track both slip speed and the heat of friction.",
+        "The string moves the bridge, which in turn pushes back on the string. We represent the body with 674 modes of vibration, each with its own frequency and rate of decay.",
+        "In bars 20 and 21 the violins play two strings together, then move straight to a higher note. The fingertip stays on the lower string for about 92 milliseconds to keep it from ringing into the next note."
+      ],
+      "labels": [
+        "String",
+        "Bow motion",
+        "Bridge",
+        "Body vibration"
+      ]
+    },
+    {
+      "name": "Pizzicato",
+      "title": "The shape of a plucked string",
+      "rate": "96,000 steps/s",
+      "foot": "Double basses and other strings",
+      "part": "the eight plucks",
+      "text": [
+        "In bar 10 the double basses pluck eight times in six beats. A finger pulls the string into a triangle with its peak at the contact point. The string starts from rest when the finger lets go.",
+        "The bend splits into two waves. They travel in opposite directions and reflect off the ends of the string. We calculate how much energy they lose with each trip and how their speed varies with frequency.",
+        "A brief attack leaves a low, resonant sound behind. Listen for the moment the woodwinds emerge above it."
+      ],
+      "labels": [
+        "Release point",
+        "Just before release",
+        "Waves travel in both directions"
+      ]
+    },
+    {
+      "name": "Concert hall",
+      "title": "How reflections fill the hall",
+      "rate": "First 62 ms",
+      "foot": "The boundary between early reflections and late reverberation",
+      "part": "the final chord and its decay",
+      "text": [
+        "You hear sound directly from the instruments as well as reflections from the walls and ceiling. A player’s seat and instrument family affect when the sound reaches each ear and how loud it is.",
+        "We calculated how the virtual hall responds to a brief sound, then combined that response with the instruments using convolution. We adjusted the first 62 milliseconds of reflections separately from the reverberation that follows.",
+        "After the last chord, watch the lights go out on the seating chart. The brief sound you can still hear is the hall ringing after the players have stopped."
+      ],
+      "labels": [
+        "Source",
+        "Listener",
+        "Direct sound",
+        "Ceiling reflection",
+        "Multiple reflections"
+      ]
+    }
+  ]
+}
+</script>
+</main>
+<footer><div class="wrap line"><span>HinaTown Virtual Orchestra</span><a href="https://hinatown.com/">hinatown.com ↗</a></div></footer>
+<audio id="audio" preload="metadata" src="promenade.m4a"></audio>
+<script src="performance.js"></script>
+<script src="guide.js"></script>
+</body>
+</html>

@@ -7,194 +7,17 @@
 <meta name="description" content="ひなタウン仮想オーケストラの演奏と68人の座席図で、楽器の振動が音になるまでをたどる。自作音源の仕組みと公開音声の周波数分析。">
 <meta name="theme-color" content="#102f2e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23163736'/%3E%3Cpath d='M8 16v8m6-14v20M20 6v28m6-21v14m6-10v6' stroke='%23f5cf83' stroke-width='3'/%3E%3C/svg%3E">
-<style>:root{--ink:#142e2a;--soft:#53675f;--line:#cdcfc2;--paper:#faf8f0;--dark:#103432;--accent:#935020;--salmon:#ff9f80;--aqua:#83d8cc;--gold:#ffd680;--mincho:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;--mono:"Cascadia Mono",Consolas,monospace}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.9 "Yu Gothic Medium","Yu Gothic","Hiragino Kaku Gothic ProN",Meiryo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-underline-offset:4px}
-button,input,summary{font:inherit;cursor:pointer;color:inherit}
-button{background:none;border:0;padding:0;line-height:1.5}
-button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #c5772e;outline-offset:4px}
-a:hover,summary:hover{color:var(--accent)}
-button:active{transform:translateY(1px)}
-p,h1,h2,h3{margin:0}
-p+p{margin-top:.75em}
-h1,h2,h3{font-family:var(--mincho);font-feature-settings:"palt";line-height:1.4;letter-spacing:.03em;text-wrap:balance}
-h1{font-size:clamp(37px,4.65vw,59px);line-height:1.19;margin:14px 0 16px}
-h2{font-size:clamp(26px,3vw,37px)}
-h3{font-size:23px}
-small,.caption,.fignote,.credits{font-size:13px;color:var(--soft);line-height:1.8}
-strong,b{font-weight:700}
-.wrap{width:min(1120px,92%);margin:auto}
-.line,.brand,nav,.eyebrow,.key,.transport,.readouts,.tabs,.chips,.resources,.process{display:flex;align-items:center}
-.line,.readouts{justify-content:space-between;gap:12px}
-header{border-bottom:1px solid var(--line)}
-header .line{min-height:62px}
-.brand{gap:10px;font:600 21px/1.25 Georgia,serif;letter-spacing:-.45px}
-.brand svg{width:30px;color:#a0602f}
-nav{gap:27px;font-size:14px;font-weight:600}
-nav a,.brand,.resources a,.film{text-decoration:none}
-.github{border-left:1px solid var(--line);padding-left:22px;font-family:var(--mono)}
-.hero{display:grid;grid-template-columns:1.04fr 1fr;align-items:center;padding:32px 2px 26px;gap:10px}
-.eyebrow,.en{font-size:12px;font-weight:bold;color:var(--accent);letter-spacing:.13em}
-.en{font:600 11px/1.45 var(--mono);letter-spacing:.17em}
-i{width:23px;height:2px;background:currentColor;margin-right:11px}
-.dek,.intro{line-height:1.86;color:#314942}
-.dek{max-width:540px;font-size:15px}
-svg{display:block}
-.instrument{width:100%;height:auto}
-#listen,.chapter{scroll-margin-top:14px}
-.stage{color:var(--paper);background:radial-gradient(ellipse at 36% 24%,#204744,transparent 70%),#0e302e;border-radius:16px;box-shadow:0 8px 25px #192e2421;padding:24px 32px 0}
-.stageTitle{padding-bottom:12px}
-.stageTitle h2{font-size:29px;margin:4px 0}
-.stageTitle h2 span{font-size:.79em;margin-left:.38em;font-weight:500}
-.stageTitle p{font-size:13px;color:#c0d3cb}
-.stage .en,.film{color:var(--gold)}
-.film{border:1px solid #b89b67;border-radius:28px;padding:6px 16px;font-size:13px;white-space:nowrap}
-.film:hover{background:var(--gold);color:var(--dark)}
-.stageGrid{display:grid;grid-template-columns:1.58fr 1fr;align-items:center;border-block:1px solid #ffffff30;padding:14px 0 16px}
-.floor{padding-right:24px}
-#orchestra{width:100%;max-height:245px}
-.seat{color:var(--family)}
-.seat circle{fill:#153937;stroke:#819e95;stroke-width:1.5}
-.seat.playing circle{fill:currentColor;stroke:currentColor}
-.seat.vibrating .diamond{fill:var(--dark)}
-.seat .diamond{fill:none}
-.strings{--family:var(--salmon)}
-.woods{--family:var(--aqua)}
-.brasses{--family:var(--gold)}
-.key{font-size:12px;justify-content:center;gap:17px;flex-wrap:wrap;color:#e4f0e8;margin-top:4px}
-.key span{display:inline-flex;align-items:center;gap:5px}
-.key span:before{content:"";width:9px;height:9px;background:var(--family);border-radius:50%;display:inline-block;flex:none}
-.key b{font-family:var(--mono);color:var(--family)}
-.key .rest:before{border:1px solid #92ada4}
-.key .vib:before{transform:rotate(45deg);background:#e2eee5;border-radius:0;margin-right:3px;width:8px;height:8px}
-.monitor{border-left:1px solid #ffffff30;padding:8px 0 8px 28px;min-height:220px}
-#barpos{font-weight:600;font-size:13px;color:var(--gold)}
-#beatdots{display:flex;gap:5px}
-#beatdots span{width:13px;height:6px;background:#ffffff35;border-radius:2px}
-#beatdots .here{background:var(--gold)}
-#phrase{font-size:clamp(20px,2vw,26px);margin-top:5px}
-.readouts{padding:13px 0 10px;font-family:var(--mono)}
-.readouts small,.readouts span,#voices{font:12px/1.65 "Yu Gothic",Meiryo,sans-serif;color:#c8dcd3}
-.readouts b{font:500 clamp(23px,2.8vw,34px)/1.3 var(--mono);letter-spacing:-.06em}
-.readouts div>div{white-space:nowrap}
-#voices{font-size:13px;height:6.6em;overflow-y:auto;overflow-wrap:anywhere}
-.transport{gap:16px;font:14px var(--mono);padding:14px 0}
-#play{display:grid;place-items:center;width:48px;height:48px;background:var(--gold);color:#143532;border-radius:50%;flex:none}
-#play:hover{background:#ffe3a1}
-.track{flex:1;min-width:0;position:relative;height:46px}
-.track svg,.track input{position:absolute;inset:0;width:100%;height:100%;margin:0}
-.track input{opacity:0}
-.track:focus-within{outline:1px solid var(--gold);outline-offset:4px}
-#duration,#replay{color:#b6c9c3}
-#replay{padding:3px}
-.volume{display:flex;align-items:center;gap:4px;padding-left:12px;border-left:1px solid #ffffff30}
-.volume button{display:grid;place-items:center;width:34px;height:36px;border-radius:50%;color:#f7e8c5;touch-action:manipulation}
-.volume button:hover:enabled{background:#ffffff16;color:var(--gold)}
-.volume button:disabled{opacity:.38;cursor:default}
-.volume .step{font:22px/1 system-ui,sans-serif}
-#mute{color:var(--gold)}
-#volume{appearance:none;flex:none;width:clamp(88px,10vw,142px);height:36px;margin:0;accent-color:var(--gold);background:linear-gradient(to right,var(--gold) var(--level,100%),#ffffff40 var(--level,100%)) center/100% 4px no-repeat}
-#volume::-webkit-slider-thumb{appearance:none;width:15px;height:15px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px var(--dark)}
-#volume::-moz-range-thumb{width:15px;height:15px;border:0;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px var(--dark)}
-#volumeReadout{min-width:4ch;color:var(--gold);text-align:right}
-#volumeHint{font-size:13px;color:var(--gold);padding-bottom:8px}
-.cues{border-top:1px solid #ffffff30;display:grid;grid-template-columns:repeat(6,1fr)}
-.cues button{padding:12px 3px 16px;text-align:center;border-bottom:3px solid transparent;display:grid;gap:2px;font-size:14px;color:#eef4ef}
-.cues button span{font:13px var(--mono);color:var(--gold)}
-.cues button:hover,.cues button.current{background:#ffffff0d;border-color:var(--gold)}
-#issue{margin-bottom:12px;color:var(--gold)}
-.caption{margin:13px 1px 0}
-.chapter{padding:40px 0;border-bottom:1px solid var(--line)}
-.chapter:last-child{border:0}
-.chapter h2{margin:8px 0 18px}
-.intro{max-width:900px;margin-bottom:20px}
-.scoregrid,.lab{display:grid;grid-template-columns:1fr 1fr;gap:4%;align-items:center}
-.paper,.spectrum{border:1px solid var(--line);border-radius:10px;background:#fffef9}
-.paper{padding:16px 22px}
-.paper strong,.spectrum strong{font-size:16px}
-#ruler{width:100%;margin:4px auto;max-height:166px}
-.process{margin-top:22px;align-items:stretch}
-.process>div{position:relative;flex:1;padding:0 17px;border-left:1px solid var(--line)}
-.process>div:first-child{padding-left:0;border:0}
-.process p{font-size:14px;color:#415950;line-height:1.8;margin-top:5px}
-em{font:italic 19px Georgia;color:var(--accent);margin-right:10px}
-.tabs{gap:6px;flex-wrap:wrap;margin-bottom:12px}
-.tabs button,.chips button{font-size:14px;padding:8px 18px;border:1px solid #c1c9bb;border-radius:30px;font-weight:600}
-.tabs button[aria-pressed=true],.chips button[aria-pressed=true],.hear{background:var(--dark);color:white;border-color:var(--dark)}
-.tabs button:hover,.chips button:hover{border-color:var(--dark)}
-.lab{background:#fffef9;border:1px solid var(--line);border-radius:12px;overflow:hidden;align-items:stretch;gap:0}
-.diagram{background:radial-gradient(#cecbbf .8px,transparent .95px) 0 0/16px 16px,#f2efdf;display:flex;flex-direction:column;justify-content:space-between;padding:20px 22px}
-#diagram{width:100%;margin:10px auto;max-height:288px}
-.lesson{padding:24px 26px}
-.lesson h3{margin-bottom:9px}
-.lesson p{font-size:15px;line-height:1.82}
-.hear{display:inline-flex;align-items:center;padding:10px 17px;border-radius:24px;font-size:14px;gap:8px}
-.lesson .hear{margin-top:15px}
-.hear:hover{background:#215754}
-details{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
-details>div{margin:10px 0;max-width:920px;font-size:15px}
-summary{font-weight:600;line-height:1.7}
-.spectrum{padding:20px 24px}
-.spectrum .line>span{font:14px var(--mono);color:var(--soft)}
-#fft{width:100%;height:260px;margin:10px 0}
-.chips{gap:6px;flex-wrap:wrap}
-.chips button{font-size:13px;padding:6px 13px}
-.fftinfo{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);flex-wrap:wrap}
-#peakInfo{font-weight:600;font-family:var(--mono),"Yu Gothic",sans-serif}
-.resources{gap:18px;margin:25px 0;flex-wrap:wrap}
-.resources a{display:flex;justify-content:space-between;border-bottom:1px solid #798b81;padding:8px 0;flex:1;font-weight:600;font-size:15px}
-.resources span{color:var(--accent)}
-footer{background:var(--dark);padding:22px 0;color:var(--paper);font-size:14px}
-footer a{color:var(--gold)}
-@media(max-width:960px){
- .wrap{width:94%}.hero{grid-template-columns:1.15fr 1fr;gap:0}.wide{display:none}
- .stage{padding:22px 22px 0}.stageGrid{grid-template-columns:1.3fr 1fr}.floor{padding-right:10px}.key{gap:4px 10px}
- .monitor{padding-left:18px}.readouts{gap:6px}.readouts span{font-size:11px}.process{display:grid;grid-template-columns:1fr 1fr;gap:14px}.process>div:nth-child(odd){border:0;padding-left:0}
- .scoregrid{gap:18px}.lab{grid-template-columns:.95fr 1.05fr}.diagram,.lesson{padding:16px}
-}
-@media(max-width:740px){
- .wrap{width:91%}.brand{font-size:17px;gap:6px}.brand svg{width:23px}nav{gap:13px;font-size:13px}nav .github{display:none}header .line{min-height:56px}
- .hero{padding:23px 0 15px;display:block;position:relative}.hero .art{max-width:345px;margin:4px auto}
- h1{font-size:clamp(31px,8.5vw,44px);line-height:1.26;margin:10px 0 11px}
- .eyebrow{font-size:11px;letter-spacing:.07em}
- .dek,.intro,.scoregrid p,.lesson p{font-size:15px}.stage{padding:18px 15px 0;margin:0 -3px}
- .stageTitle h2{font-size:23px}.stageTitle h2 span{margin:0 .18em}.stageTitle p{font-size:11px}.stageTitle{align-items:flex-start;flex-wrap:wrap;gap:8px}
- .film{padding:3px 10px;font-size:11px}.stageGrid{display:flex;flex-direction:column;gap:12px;align-items:stretch;padding:9px 0}
- .floor{padding:0}.key{gap:3px 9px;font-size:11px}.key span{gap:2px}
- .monitor{border:0;border-top:1px solid #ffffff30;min-height:0;padding:12px 0 0}
- #phrase{font-size:21px;margin:4px 0}
- .readouts{padding:5px 0}.readouts b{font-size:24px}.readouts small,.readouts span{font-size:11px}
- #voices{font-size:12px;height:6.6em}
- .transport{gap:9px;padding:7px 0;font-size:12px}.track{height:35px}#play{width:42px;height:42px}#replay svg{width:18px}
- .transport{flex-wrap:wrap;row-gap:0}
- .volume{flex:0 0 100%;border:0;padding:0;gap:5px}
- .volume button{width:42px;height:42px}
- #volume{width:auto;flex:1;min-width:0;height:42px}
- #volumeReadout{font-size:14px}
- .cues{grid-template-columns:repeat(3,1fr)}.cues button{font-size:13px;padding:8px 1px 7px}.cues button span{font-size:12px}
- .caption,.credits,.scoregrid .fignote{font-size:12px}.chapter{padding:27px 0}.chapter h2{font-size:25px}
- .scoregrid,.lab{display:block}.paper{margin-top:16px;padding:14px}.paper .line,.spectrum .line{gap:6px;flex-wrap:wrap}
- .paper strong,.spectrum strong{font-size:15px}.process{gap:14px}.process>div{padding:0 0 0 13px}.process p{font-size:13px}
- .tabs button{font-size:13px;padding:7px 12px}.lesson h3{font-size:22px}.diagram{padding:15px}.diagram .line{flex-wrap:wrap;gap:4px}
- .spectrum{padding:15px 12px}#fft{height:224px}.chips button{padding:6px 11px}.resources{display:grid;gap:10px}footer{font-size:12px}
-}
-@media(max-width:440px){nav{gap:10px}nav a:last-of-type,nav [href="#source"]{display:none}.hero .art{max-width:272px;margin:0 auto}.key{column-gap:7px}
- .key span:before{width:7px;height:7px}.brand{font-size:16px}.stageTitle h2 span{font-size:17px}}
-@media(max-width:360px){nav a[href="#meter"]{display:none}.readouts b{font-size:20px}.readouts span{font-size:10px}.stageTitle h2{font-size:20px}.stageTitle h2 span{font-size:16px}}
-@media print{#play,.track,#replay,.volume,.cues,.hear,nav{display:none}.stage, .diagram{print-color-adjust:exact}.stage,.lab,.spectrum{break-inside:avoid} .chapter{padding:16px 0}}
-
-#diagram text{fill:var(--ink);stroke:none;font:bold 16px "Yu Gothic",Meiryo,sans-serif}
-#diagram .flow,#diagram .back{stroke:#147066;stroke-width:3;marker-end:url(#to)}
-#diagram .back{stroke:#a0562d;marker-end:url(#return)}
-#diagram .metal{stroke:#b57629;stroke-width:8;stroke-linecap:round}
-#diagram .waves{stroke:#147066;stroke-width:2.5}
-</style>
+<link rel="stylesheet" href="guide.css">
+<link rel="alternate" hreflang="ja" href="./">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="zh-CN" href="zh-CN.html">
 </head>
 <body>
 <header><div class="wrap line">
 <a class="brand" href="https://github.com/sidodtv/public-music-score"><svg viewBox="0 0 34 32" aria-hidden="true"><path d="M2 12v8m6-14v20M14 2v28m6-23v18m6-15v12m6-8v4" stroke="currentColor" stroke-width="2.6"/></svg>Public Music Score</a>
-<nav aria-label="ページ内の目次"><a href="#listen">聴く</a><a href="#model">仕組み</a><a href="#meter">分析</a><a href="#source">資料</a><a class="github" href="https://github.com/sidodtv/public-music-score">GitHub ↗</a></nav></div></header>
+<nav aria-label="ページ内の目次"><a href="#listen">聴く</a><a href="#model">仕組み</a><a href="#meter">分析</a><a href="#source">資料</a><a class="github" href="https://github.com/sidodtv/public-music-score">GitHub ↗</a></nav>
+<div class="languages" role="group" aria-label="言語"><a href="./" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="en.html" hreflang="en" lang="en">English</a><a href="zh-CN.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></div>
+</div></header>
 <main class="wrap">
 <div class="hero">
  <div><div class="eyebrow"><i></i>ひなタウン仮想オーケストラ　 /　演奏ノート</div>
@@ -306,11 +129,13 @@ footer a{color:var(--gold)}
   </div>
  </div>
  <p id="volumeHint" role="status" hidden>このブラウザでは端末の音量ボタンで調整してください。</p>
- <audio id="audio" preload="metadata" src="promenade.m4a"></audio>
+
  <p id="issue" role="alert" hidden>音声を開けませんでした。ページを再読込するか、<a href="https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0">公開映像</a>でお聴きください。</p>
  <div class="cues" id="cues" aria-label="聴きどころから再生"></div>
 </section>
 <p class="caption">座席図は指揮・楽器解説版の演奏記録に合わせて毎秒24コマで更新します。強弱の指示は演奏の基準からの変化量です。再生音量とは異なります。<br>音声は制作時に物理演算を行い、公開映像のAAC音声を再圧縮せずに使いました。ブラウザでは音声と図を同期させています。</p>
+<aside class="compare"><strong>Windows GS音源と聴き比べる</strong><p>同じ楽譜のMIDIをWindowsのMicrosoft GS Wavetable Synthで演奏しました。最初の音はGS版が約0.08秒、上の物理音源版が約3.48秒です。テンポも異なります。</p>
+<a class="gs" target="_blank" rel="noopener" href="Promenade-Ravel-Windows-GS.mp3">GS版を聴く</a><a href="Promenade-Ravel-Windows-GS.mp3" download>MP3を保存 · 48 kHz・ステレオ・320 kbps</a></aside>
 <section id="score" class="chapter">
 <div class="eyebrow"><i></i>01　 /　 SCORE</div>
 <h2>同じ音符でも、奏者ごとに少し違う。</h2>
@@ -379,217 +204,179 @@ footer a{color:var(--gold)}
  </div>
  <p class="credits">作曲　モデスト・ムソルグスキー　／　管弦楽編曲　モーリス・ラヴェル<br>採譜　sidodtv　／　演奏　ひなタウン仮想オーケストラ　／　演奏会映像　MiniMax H3（GenAPI）<br>この解説と採譜データは <a href="https://github.com/sidodtv/public-music-score/blob/main/LICENSE">CC BY 4.0</a> で公開しています。演奏音源と映像は許諾の対象外です。</p>
 </section>
+<script type="application/json" id="words">
+{
+  "player": "{instrument} {n}番奏者",
+  "mute": "ミュート",
+  "unmute": "ミュートを解除",
+  "play": "演奏を再生",
+  "pause": "一時停止",
+  "separator": "、",
+  "before": "演奏前",
+  "after": "演奏後",
+  "silence": "冒頭の約3.5秒は無音です。最初に光るのはトランペットの首席です。",
+  "rest": "次の音までの短い休みです。",
+  "fade": "奏者が音を止めたあと、ホールに残る響きを聴いてみてください。",
+  "bar": "第{bar}小節",
+  "position": "第{bar}小節　{beat} / {meter} 拍",
+  "waiting": "最初の一音を待つ",
+  "decay": "ホールの余韻",
+  "pluck": "コントラバス　{n} / 8 回",
+  "diagram": "{name}の模式図　{title}",
+  "hear": "{part}を聴く",
+  "fundamental": "基音",
+  "harmonic": "第{n}倍音",
+  "family": {
+    "vn": "第1ヴァイオリン",
+    "v2": "第2ヴァイオリン",
+    "va": "ヴィオラ",
+    "vc": "チェロ",
+    "cb": "コントラバス",
+    "fl": "フルート",
+    "pi": "ピッコロ",
+    "ob": "オーボエ",
+    "cl": "クラリネット",
+    "bcl": "バスクラリネット",
+    "bn": "ファゴット",
+    "bnx": "コントラファゴット",
+    "hn": "ホルン",
+    "tp": "トランペット",
+    "tb": "トロンボーン",
+    "tu": "テューバ"
+  },
+  "scenes": [
+    "トランペット独奏",
+    "トランペット独奏",
+    "金管の応答",
+    "金管の応答",
+    "トランペット独奏",
+    "金管の応答",
+    "トランペット独奏",
+    "金管の応答",
+    "弦楽器が主題を受け継ぐ",
+    "低弦のピッツィカート",
+    "弦の主題",
+    "木管と弦の対話",
+    "ピッコロが加わる",
+    "木管と低弦",
+    "木管の旋律",
+    "オーボエと低弦",
+    "静かな受け渡し",
+    "弦と木管の合奏",
+    "ホルンと弦",
+    "ヴァイオリンの重音",
+    "ヴァイオリンの重音",
+    "金管とファゴット",
+    "全奏へ",
+    "最後の「ため」"
+  ],
+  "chapters": [
+    "独奏",
+    "金管の応答",
+    "42人の弦",
+    "8回の撥弦",
+    "重音",
+    "終止と余韻"
+  ],
+  "models": [
+    {
+      "name": "金管",
+      "title": "唇と空気が互いを動かす",
+      "rate": "毎秒 192,000 回",
+      "foot": "トランペット・ホルンなど",
+      "part": "トランペット独奏",
+      "text": [
+        "口の中とマウスピースの圧力差で、唇のすき間が開閉します。すき間を通る息と、唇が動いて押し出す空気を別々に求めます。",
+        "空気が管の中を揺らし、戻ってきた圧力が次の瞬間の唇を動かします。唇の質量や弾力、閉じたときの接触まで計算することで、吹き始めの揺らぎが生まれます。",
+        "バルブやスライドを動かす間も、管の響きを引き継ぎます。音が切り替わる一瞬に注目してください。"
+      ],
+      "labels": [
+        "唇",
+        "管の共鳴",
+        "ベル",
+        "息",
+        "戻ってくる圧力"
+      ]
+    },
+    {
+      "name": "木管",
+      "title": "吹き口の違いを音にする",
+      "rate": "毎秒 192,000 回",
+      "foot": "息の流れと気柱の振動",
+      "part": "木管の入り",
+      "text": [
+        "フルートとピッコロでは、細い息の帯が歌口の縁に届くまでに時間がかかります。管の中の圧力が変わると息の向きも変わり、音が続きます。",
+        "クラリネットでは1枚のリードが、オーボエやファゴットでは向かい合う2枚が動きます。リードが開く広さによって、管に入る空気の量も変わります。",
+        "指が音孔を開け閉めすると共鳴の条件が変わります。スラーでは前の音の振動を残すことで、次の音へつなげました。"
+      ],
+      "labels": [
+        "息の帯",
+        "1枚リード",
+        "2枚リード",
+        "歌口の縁"
+      ]
+    },
+    {
+      "name": "弓と弦",
+      "title": "弓が弦をつかみ、離す",
+      "rate": "毎秒 768,000 回",
+      "foot": "第1ヴァイオリン12人",
+      "part": "第20小節の重音",
+      "text": [
+        "松脂を塗った弓毛が弦を引き、支えられる力を超えると弦が滑ります。毛の幅に沿って複数の接触点を設け、滑る速さや摩擦で生じた熱を追います。",
+        "弦は駒を動かし、動いた駒も弦に力を返します。胴の響きは、それぞれに周波数と減衰の異なる674個の振動パターンで近似しました。",
+        "第20・21小節では、2本の弦を同時に弾いた直後に高い音へ移ります。低い方の弦に約92ミリ秒だけ指腹を残して、次の音に重なる響きを抑えました。"
+      ],
+      "labels": [
+        "弦",
+        "弓の動き",
+        "駒",
+        "胴の振動"
+      ]
+    },
+    {
+      "name": "ピッツィカート",
+      "title": "弦を引いた形から始める",
+      "rate": "毎秒 96,000 回",
+      "foot": "コントラバスなどの弦モデル",
+      "part": "8回のピッツィカート",
+      "text": [
+        "第10小節で、コントラバスは6拍の間に8回、弦をはじきます。指で弦を引くと、引いた点が頂点の三角形になります。そこから初速度をゼロにして弦を放します。",
+        "折れ曲がりが左右に分かれて進み、弦の両端から返ってきます。往復する間の振動の損失と、周波数による伝わり方の違いを計算します。",
+        "はじいた直後の短い音に続いて低い響きが残ります。低音の上から木管が聴こえてくる瞬間を追ってみてください。"
+      ],
+      "labels": [
+        "指を離す位置",
+        "離す直前",
+        "直後に両側へ伝わる波"
+      ]
+    },
+    {
+      "name": "ホール",
+      "title": "壁から戻る音を重ねる",
+      "rate": "最初の 62 ミリ秒",
+      "foot": "初期反射と残響を分ける境界",
+      "part": "最後の和音と余韻",
+      "text": [
+        "客席には楽器から届く直接音と、壁や天井で反射した音が届きます。座席と楽器群に応じて、左右の耳に届く音の強さや時間が変わります。",
+        "仮想のホールで短い音を鳴らしたときの応答を計算し、楽器の音に重ねる「畳み込み」を使いました。この曲では最初の62ミリ秒の反射と、その後の残響の量を別々に調整しています。",
+        "最後の和音で奏者の点が消えたあとも、音がわずかに残ります。楽器から出た音と、空間に残った音の違いを聴き取れるところです。"
+      ],
+      "labels": [
+        "楽器",
+        "客席",
+        "直接音",
+        "天井からの反射",
+        "複数回の反射"
+      ]
+    }
+  ]
+}
+</script>
 </main>
 <footer><div class="wrap line"><span>ひなタウン仮想オーケストラ</span><a href="https://hinatown.com/">hinatown.com ↗</a></div></footer>
+<audio id="audio" preload="metadata" src="promenade.m4a"></audio>
 <script src="performance.js"></script>
-<script>
-'use strict';
-const $=id=>document.getElementById(id);
-const svg=(parent,name,attrs={},label='')=>{
- const el=document.createElementNS('http://www.w3.org/2000/svg',name);
- for (const [k,v] of Object.entries(attrs)) el.setAttribute(k,v);
- if(label)el.textContent=label;
- parent.appendChild(el);return el;
-};
-const song=$('audio'), data=concertData, FPS=24;
-const family={vn:'第1ヴァイオリン',v2:'第2ヴァイオリン',va:'ヴィオラ',vc:'チェロ',cb:'コントラバス',fl:'フルート',pi:'ピッコロ',ob:'オーボエ',cl:'クラリネット',bcl:'バスクラリネット',bn:'ファゴット',bnx:'コントラファゴット',hn:'ホルン',tp:'トランペット',tb:'トロンボーン',tu:'テューバ'};
-const kind=k=>['vn','v2','va','vc','cb'].includes(k)?'strings':['tp','tb','hn','tu'].includes(k)?'brasses':'woods';
-const chairs=data.seats.map(([id,k,x,y])=>{
- const token=svg($('dots'),'g',{class:'seat '+kind(k),transform:'translate('+x+' '+(y+4)+')'});
- svg(token,'title',{},family[k]+' '+Number(id.slice(-2))+'番奏者');
- svg(token,'circle',{r:8.7});
- svg(token,'path',{class:'diamond',d:'M0 -6L5 0 0 6 -5 0Z'});
- return {token,k,voice:kind(k)};
-});
-const scenes=['トランペット独奏','トランペット独奏','金管の応答','金管の応答','トランペット独奏','金管の応答','トランペット独奏','金管の応答','弦楽器が主題を受け継ぐ','低弦のピッツィカート','弦の主題','木管と弦の対話','ピッコロが加わる','木管と低弦','木管の旋律','オーボエと低弦','静かな受け渡し','弦と木管の合奏','ホルンと弦','ヴァイオリンの重音','ヴァイオリンの重音','金管とファゴット','全奏へ','最後の「ため」'];
-const chapters=[[3.48,'独奏'],[10.08,'金管の応答'],[30.03,'42人の弦'],[33.65,'8回の撥弦'],[68.54,'重音'],[82.62,'終止と余韻']];
-const timeStr=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
-const clamp=(x,l,r)=>Math.min(r,Math.max(l,x));
-const volumeControl=$('volume');
-let lastAudible=100;
-function showVolume(){
- const level=song.muted?0:Math.round(song.volume*100);
- if(level>0)lastAudible=level;
- volumeControl.value=level;
- volumeControl.style.setProperty('--level',level+'%');
- volumeControl.setAttribute('aria-valuetext',level+'%');
- $('volumeReadout').value=level+'%';
- $('quieter').disabled=level===0;
- $('louder').disabled=level===100;
- const label=level?'ミュート':'ミュートを解除';
- $('mute').title=label;
- $('mute').setAttribute('aria-label',label);
- $('soundWaves').setAttribute('d',level===0?'M16 9l6 6m0-6-6 6':level<=50?'M16 9q3 3 0 6':'M16 9q3 3 0 6M19 6q5 6 0 12');
-}
-function setLevel(value){
- const level=clamp(value,0,100);
- if(level===0){
-  song.muted=true;
- }else{
-  try{song.volume=level/100}catch{ /* Some devices reserve level control for hardware buttons. */ }
-  const accepted=Math.round(song.volume*100)===level;
-  $('volumeHint').hidden=accepted;
-  if(accepted)song.muted=false;
- }
- showVolume();
-}
-volumeControl.oninput=()=>setLevel(volumeControl.valueAsNumber);
-$('quieter').onclick=()=>setLevel(volumeControl.valueAsNumber-5);
-$('louder').onclick=()=>setLevel(volumeControl.valueAsNumber+5);
-$('mute').onclick=()=>setLevel(volumeControl.valueAsNumber?0:lastAudible);
-song.addEventListener('volumechange',showVolume);
-showVolume();
-function lastIndexAt(list,t,point=x=>x) {
- let lo=0,hi=list.length;
- while(lo<hi){const m=(lo+hi)>>1;if(point(list[m])<=t)lo=m+1;else hi=m}
- return lo-1;
-}
-function button(target,html,click){
- const b=document.createElement('button');b.type='button';b.innerHTML=html;b.onclick=click;$(target).appendChild(b);return b
-}
-const cueButtons=chapters.map(([at,title])=>button('cues','<span>▶ '+timeStr(at)+'</span>'+title,()=>jump(at)));
-const beats=data.meters.map((_,i)=>data.meters.slice(0,i).reduce((a,b)=>a+b,0));
-const wavePath=data.wave.map((v,i)=>'M'+(i*2.4+1.2).toFixed(1)+' '+(24-Math.max(.9,v*.23)).toFixed(1)+'v'+Math.max(1.8,v*.46).toFixed(1)).join('');
-$('wave').setAttribute('d',wavePath);
-$('played').setAttribute('d',wavePath);
-let last=-1,animation=0;
-function render(t,force){
- const length=song.duration||90.154,frame=clamp(Math.round(t*FPS),0,2163);
- if(frame===last&&!force)return;
- last=frame;
- const state=data.frames[Math.max(0,lastIndexAt(data.frames,frame,r=>r[0]))];
- const [,bar,beat,bpm,dB,players]=state;
- const pre=frame<83,tail=frame>=2092,live=!pre&&!tail;
- const count={strings:0,woods:0,brasses:0},names=new Set();
- chairs.forEach(({token,k,voice},i)=>{
-  const on=players[i]!=='0';
-  if(on){names.add(family[k]);count[voice]++}
-  token.classList.toggle('playing',on);token.classList.toggle('vibrating',players[i]==='2');
- });
- $('active').textContent=count.strings+count.woods+count.brasses;
- $('nString').textContent=count.strings;$('nWood').textContent=count.woods;$('nBrass').textContent=count.brasses;
- $('voices').textContent=pre?'冒頭の約3.5秒は無音です。最初に光るのはトランペットの首席です。':names.size?[...names].join('、'):tail?'奏者が音を止めたあと、ホールに残る響きを聴いてみてください。':'次の音までの短い休みです。';
- $('barpos').textContent=live?'第'+bar+'小節　'+beat+' / '+data.meters[bar-1]+' 拍':pre?'演奏前':'演奏後';
- let title=pre?'最初の一音を待つ':tail?'ホールの余韻':scenes[bar-1];
- if(live&&bar===10)title='コントラバス　'+(lastIndexAt(data.pluck,frame)+1)+' / 8 回';
- $('phrase').textContent=title;
- $('tempo').textContent=live?bpm.toFixed(1):'—';
- $('db').textContent=live?((dB>0?'+':'')+dB.toFixed(1)):'—';
- if($('beatdots').dataset.key!==bar+' '+beat+' '+live){
-   $('beatdots').innerHTML=live?Array.from({length:data.meters[bar-1]},(_,i)=>'<span class="'+(i===beat-1?'here':'')+'"></span>').join(''):'';
-   $('beatdots').dataset.key=bar+' '+beat+' '+live;
- }
- const idx=beats[bar-1]+beat-1,a=data.clock[idx],b=data.clock[idx+1];
- const angle=live?15+36*Math.cos(2*Math.PI*clamp((t-a)/(b-a),0,1)):-10;
- $('baton').setAttribute('transform','rotate('+angle+' 16 1)');
- const cur=lastIndexAt(chapters,t+.025,c=>c[0]);
- cueButtons.forEach((btn,j)=>btn.classList.toggle('current',j===cur));
- $('elapsed').textContent=timeStr(t);$('duration').textContent=timeStr(length);
- const f=1008*clamp(t/length,0,1);
- $('cursor').setAttribute('transform','translate('+f+' 0)');$('cover').setAttribute('width',f);
- $('seek').value=t;$('seek').setAttribute('aria-valuetext',timeStr(t)+' / '+timeStr(length));
-}
-function tick(){render(song.currentTime);if(!song.paused)animation=requestAnimationFrame(tick)}
-function sync(){
- const paused=song.paused;
- $('play').setAttribute('aria-label',paused?'演奏を再生':'一時停止');
- $('playGlyph').setAttribute('d',paused?'M7 4L21 12 7 20Z':'M5 4H10V20H5ZM14 4H19V20H14Z');
- cancelAnimationFrame(animation);render(song.currentTime,true);if(!paused)animation=requestAnimationFrame(tick);
-}
-async function start(){try{await song.play();$('issue').hidden=true}catch(e){if(e.name!=='AbortError')$('issue').hidden=false}}
-function jump(t,show=false){
- song.currentTime=Math.max(0,t-.25);render(song.currentTime,true);start();
- if(show)$('listen').scrollIntoView({block:'start'});
-}
-$('play').onclick=()=>{if(song.paused)start();else song.pause()};
-$('replay').onclick=()=>jump(0);
-$('trumpet').onclick=()=>jump(3.48,true);
-$('seek').oninput=e=>{const t=Number(e.target.value);song.currentTime=t;render(t,true)};
-song.onloadedmetadata=()=>{$('seek').max=song.duration;render(song.currentTime,true)};
-if(song.readyState>=1)song.onloadedmetadata();
-song.onplay=song.onpause=song.onended=sync;
-song.onseeked=()=>render(song.currentTime,true);
-song.onerror=()=>{$('issue').hidden=false};
-if(song.error)$('issue').hidden=false;
-render(0,true);
-
-// Bar widths are in seconds. The guide log uses the nearest 24 fps film frame.
-const ruler=$('ruler');
-[0,1,23].forEach((bar,i)=>{
- const y=14+45*i,offset=beats[bar],x=73,scale=67;
- svg(ruler,'text',{x:1,y:y+17,fill:'#435953','font-size':13},'第'+(bar+1)+'小節');
- for(let j=0;j<data.meters[bar];j++){
-   const left=x+(data.clock[offset+j]-data.clock[offset])*scale;
-   const w=(data.clock[offset+j+1]-data.clock[offset+j])*scale;
-   const color=bar===23?'#a85c2a':'#1a5a51';
-   svg(ruler,'rect',{x:left,y,width:w-2,height:25,rx:3,fill:color,opacity:j%2?.84:1});
-   svg(ruler,'text',{x:left+w/2-1,y:y+17,'text-anchor':'middle','font-size':13,fill:'white'},j+1);
- }
-});
-const models=[
- {name:'金管',title:'唇と空気が互いを動かす',rate:'毎秒 192,000 回',foot:'トランペット・ホルンなど',at:3.48,part:'トランペット独奏',key:'BRASS',
-  text:['口の中とマウスピースの圧力差で、唇のすき間が開閉します。すき間を通る息と、唇が動いて押し出す空気を別々に求めます。','空気が管の中を揺らし、戻ってきた圧力が次の瞬間の唇を動かします。唇の質量や弾力、閉じたときの接触まで計算することで、吹き始めの揺らぎが生まれます。','バルブやスライドを動かす間も、管の響きを引き継ぎます。音が切り替わる一瞬に注目してください。'],
-  art:'<path fill="#e9ac8a" d="M10 54 Q70 40 128 94 L142 116 Q105 98 10 91Z M10 196Q77 205 137 134L143 126 Q82 151 10 158Z"/><path class="metal" d="M120 60Q155 68 192 96H312Q365 94 412 48 M120 184Q155 176 192 148H312Q365 150 412 196"/><path d="M170 119Q207 89 250 119T332 119T410 119" stroke="#b16b29"/><path class="flow" d="M25 121H160"/><path class="flow" d="M216 121H292"/><path class="flow" d="M377 131H320"/><path class="back" d="M334 161Q237 220 151 152"/><text x="20" y="37">唇</text><text x="193" y="66">管の共鳴</text><text x="356" y="28">ベル</text><text x="12" y="144">息</text><text x="191" y="224">戻ってくる圧力</text>'},
- {name:'木管',title:'吹き口の違いを音にする',rate:'毎秒 192,000 回',foot:'息の流れと気柱の振動',at:33.65,part:'木管の入り',key:'WOODWINDS',
-  text:['フルートとピッコロでは、細い息の帯が歌口の縁に届くまでに時間がかかります。管の中の圧力が変わると息の向きも変わり、音が続きます。','クラリネットでは1枚のリードが、オーボエやファゴットでは向かい合う2枚が動きます。リードが開く広さによって、管に入る空気の量も変わります。','指が音孔を開け閉めすると共鳴の条件が変わります。スラーでは前の音の振動を残すことで、次の音へつなげました。'],
-  art:'<path d="M193 54H234L197 67V77H416M251 54H416M195 136H417M196 209H416" stroke-width="5"/><path d="M147 41Q191 35 213 49T259 46" stroke="#178477" stroke-width="6"/><path d="M145 121Q205 102 256 114H417M150 185Q235 170 263 181H417M150 193Q193 195 251 209" stroke="#b07130" stroke-width="5"/><path class="flow" d="M147 128H234"/><path class="flow" d="M153 189H249"/><g class="waves"><path d="M274 66q15 -17 30 0t30 0t30 0t30 0M274 124q15 -17 30 0t30 0t30 0t30 0M274 195q15 -17 30 0t30 0t30 0t30 0"/></g><text x="4" y="55">息の帯</text><text x="4" y="126">1枚リード</text><text x="4" y="198">2枚リード</text><text x="190" y="22">歌口の縁</text>'},
- {name:'弓と弦',title:'弓が弦をつかみ、離す',rate:'毎秒 768,000 回',foot:'第1ヴァイオリン12人',at:68.54,part:'第20小節の重音',key:'BOWED STRINGS',
-  text:['松脂を塗った弓毛が弦を引き、支えられる力を超えると弦が滑ります。毛の幅に沿って複数の接触点を設け、滑る速さや摩擦で生じた熱を追います。','弦は駒を動かし、動いた駒も弦に力を返します。胴の響きは、それぞれに周波数と減衰の異なる674個の振動パターンで近似しました。','第20・21小節では、2本の弦を同時に弾いた直後に高い音へ移ります。低い方の弦に約92ミリ秒だけ指腹を残して、次の音に重なる響きを抑えました。'],
-  art:'<path d="M17 169Q219 122 420 169L416 202Q209 235 20 202Z" fill="#ce824f" opacity=".47"/><path d="M18 169Q220 122 420 169"/><path d="M293 150L303 85H323L340 151H324L315 123L308 151Z" fill="#c68d44"/><path stroke-width="3" d="M20 90H396M42 90L192 65L312 90"/><path d="M164 18L215 101M187 17L235 95" stroke="#87471c" stroke-width="7"/><path class="flow" d="M132 21L167 81"/><path class="flow" d="M286 95V141"/><path class="back" d="M353 147V91"/><path class="waves" d="M75 183Q105 153 135 183T195 183T255 183T315 183T375 183"/><text x="25" y="78">弦</text><text x="28" y="34">弓の動き</text><text x="308" y="74">駒</text><text x="202" y="237">胴の振動</text>'},
-
- {name:'ピッツィカート',title:'弦を引いた形から始める',rate:'毎秒 96,000 回',foot:'コントラバスなどの弦モデル',at:33.65,part:'8回のピッツィカート',key:'PIZZICATO',
-  text:['第10小節で、コントラバスは6拍の間に8回、弦をはじきます。指で弦を引くと、引いた点が頂点の三角形になります。そこから初速度をゼロにして弦を放します。','折れ曲がりが左右に分かれて進み、弦の両端から返ってきます。往復する間の振動の損失と、周波数による伝わり方の違いを計算します。','はじいた直後の短い音に続いて低い響きが残ります。低音の上から木管が聴こえてくる瞬間を追ってみてください。'],
-  art:'<path d="M40 97H400M40 191H400" stroke-dasharray="4 5" opacity=".4"/><path d="M40 97L124 38L400 97" stroke="#b0692b" stroke-width="3"/><path d="M40 191L72 169L176 169L400 191" stroke="#247768" stroke-width="3"/><g fill="#173a32"><circle cx="40" cy="97" r="5"/><circle cx="400" cy="97" r="5"/><circle cx="40" cy="191" r="5"/><circle cx="400" cy="191" r="5"/></g><circle cx="124" cy="38" r="5" fill="#aa521c"/><path class="flow" d="M115 153H56"/><path class="flow" d="M135 153H195"/><path d="M124 56V142" stroke-dasharray="2 7" opacity=".4"/><text x="139" y="35">指を離す位置</text><text x="65" y="122">離す直前</text><text x="65" y="227">直後に両側へ伝わる波</text>'},
- {name:'ホール',title:'壁から戻る音を重ねる',rate:'最初の 62 ミリ秒',foot:'初期反射と残響を分ける境界',at:82.62,part:'最後の和音と余韻',key:'CONCERT HALL',
-  text:['客席には楽器から届く直接音と、壁や天井で反射した音が届きます。座席と楽器群に応じて、左右の耳に届く音の強さや時間が変わります。','仮想のホールで短い音を鳴らしたときの応答を計算し、楽器の音に重ねる「畳み込み」を使いました。この曲では最初の62ミリ秒の反射と、その後の残響の量を別々に調整しています。','最後の和音で奏者の点が消えたあとも、音がわずかに残ります。楽器から出た音と、空間に残った音の違いを聴き取れるところです。'],
-  art:'<path d="M20 205V36H420V205Z" fill="#e5e3d5"/><path d="M82 156L207 36L352 165" stroke="#ae621f" stroke-width="3"/><path d="M82 156L352 165" stroke="#0e796a" stroke-width="3"/><path d="M82 156L20 95L128 36L420 110L352 165" stroke="#5b7b80" stroke-dasharray="6 5"/><circle cx="82" cy="156" r="8" fill="#154539"/><circle cx="352" cy="165" r="8" fill="#154539"/><text x="60" y="191">楽器</text><text x="334" y="191">客席</text><text x="165" y="149">直接音</text><text x="151" y="25">天井からの反射</text><text x="254" y="94">複数回の反射</text>'}
-];
-const buttons=models.map((m,i)=>button('tabs',m.name,()=>showModel(i)));
-function showModel(i){
- const m=models[i];
- buttons.forEach((b,n)=>b.setAttribute('aria-pressed',n===i));
- $('lessonTitle').textContent=m.title;
- $('figid').textContent='FIG. 0'+(i+1)+'　'+m.key;
- $('diagram').setAttribute('aria-label',m.name+'の模式図　'+m.title);
- $('diagram').innerHTML='<defs><marker id="to" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#147066"/></marker><marker id="return" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#a0562d"/></marker></defs><g fill="none" stroke="#173a32" stroke-width="2" stroke-linejoin="round">'+m.art+'</g>';
- $('engineRate').textContent=m.rate;$('rateNote').textContent=m.foot;
- $('lessonBody').innerHTML=m.text.map(t=>'<p>'+t+'</p>').join('');
- $('hear').textContent='▶　'+timeStr(m.at)+'　'+m.part+'を聴く';
- $('hear').onclick=()=>jump(m.at,true);
-}
-showModel(0);
-
-let selected=1;
-const tips=data.peaks.map(([f,d],i)=>button('peaks',i?'第'+(i+1)+'倍音':'基音',()=>{selected=i;drawSpectrum()}));
-function drawSpectrum(){
- const el=$('fft'),w=el.clientWidth,h=el.clientHeight;
- if(!w||!h)return;
- el.setAttribute('viewBox','0 0 '+w+' '+h);el.replaceChildren();
- const left=38,right=w-14,top=38,bottom=h-26;
- const X=f=>left+(right-left)*f/3000,Y=d=>top-(bottom-top)*d/64;
- const txt=(x,y,label,anchor='middle',fill='#486059')=>svg(el,'text',{x,y,'text-anchor':anchor,fill,'font-size':12,'font-family':'Consolas,monospace'},label);
- for (let j=0;j<=60;j+=20){
-  const y=Y(-j);
-  svg(el,'line',{x1:left,x2:right,y1:y,y2:y,stroke:'#d4dacf'});
-  txt(left-6,y+4,String(-j),'end');
- }
- txt(9,17,'dB','start');
- for(let f=0;f<3000;f+=w<550?1000:500)txt(X(f),h-6,String(f));
- txt(right,h-6,'3000 Hz','end');
- const trace=data.spectrum.map((d,i)=>(i?'L':'M')+X(5*i+2.5).toFixed(1)+' '+Y(d).toFixed(1)).join('');
- svg(el,'path',{d:trace+' L'+right+' '+bottom+'H'+left+'Z',fill:'#dbe9df'});
- svg(el,'path',{d:trace,stroke:'#1c6059','stroke-width':1.65,fill:'none'});
- const [f,db]=data.peaks[selected];
- svg(el,'line',{x1:X(f),x2:X(f),y1:Y(db),y2:bottom,stroke:'#ac521e','stroke-width':1.7,'stroke-dasharray':'5 3'});
- data.peaks.forEach(([p,d],i)=>{
-  svg(el,'circle',{cx:X(p),cy:Y(d),r:i===selected?5:3.5,fill:i===selected?'#ac521e':'#215850'});
-  if(i===selected||(w>=640&&i<2))txt(clamp(X(p),left+26,right-30),Y(d)-12,p.toFixed(1)+' Hz','middle',i===selected?'#9c401c':'#184739');
- });
- tips.forEach((b,i)=>b.setAttribute('aria-pressed',i===selected));
- $('peakInfo').textContent=tips[selected].textContent+'　'+f.toFixed(1)+' Hz　'+db.toFixed(1)+' dB';
-}
-drawSpectrum();new ResizeObserver(drawSpectrum).observe($('fft'));
-
-</script>
+<script src="guide.js"></script>
 </body>
 </html>

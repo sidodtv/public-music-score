@@ -2,7 +2,11 @@
 
 [English](SOUND.md) · [日本語](SOUND.ja.md) · [简体中文](SOUND.zh-CN.md)
 
-**[Listen with the 68-player seating chart and explore the physical models (in Japanese)](https://sidodtv.github.io/public-music-score/)**
+**[Listen with the 68-player seating chart and explore the physical models](https://sidodtv.github.io/public-music-score/en.html)**
+
+[Compare with Microsoft GS Wavetable Synth on Windows · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3) · [Download MP3](https://raw.githubusercontent.com/sidodtv/public-music-score/main/docs/Promenade-Ravel-Windows-GS.mp3)
+
+We recorded the 28 parts of [the same MIDI file](midi/01.mid) in two passes of 14 parts each and mixed the recordings. The first note starts at about 0.08 seconds in the GS recording and 3.48 seconds in the physical model. The tempo also differs. We kept the original timing of both performances.
 
 **Concert film · 720p**　Turn on sound in the player to hear the orchestra.
 

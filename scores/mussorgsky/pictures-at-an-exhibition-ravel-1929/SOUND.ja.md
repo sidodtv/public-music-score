@@ -4,6 +4,10 @@
 
 **[演奏を聴きながら、68人の座席図と物理音源の仕組みを見る](https://sidodtv.github.io/public-music-score/)**
 
+[WindowsのMicrosoft GS Wavetable Synthによる比較用演奏 · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3) · [MP3をダウンロード](https://raw.githubusercontent.com/sidodtv/public-music-score/main/docs/Promenade-Ravel-Windows-GS.mp3)
+
+[同じ楽譜から書き出したMIDI](midi/01.mid)の28パートを14パートずつ2回に分けて録音し、重ねました。最初の音はGS版が約0.08秒、物理音源版が約3.48秒です。テンポにも違いがあり、それぞれの演奏の速さを保っています。
+
 **通常版 · 720p**　プレーヤーのスピーカーを押すと音が出ます。
 
 https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b
