@@ -299,5 +299,37 @@
         "JSON": "data/15.json"
       }
     }
+  ],
+  "performances": [
+    {
+      "section": 1,
+      "title": {
+        "en": "Promenade I · Pictures at an Exhibition",
+        "ja": "《展覧会の絵》プロムナード I",
+        "zh-CN": "《图画展览会》漫步 I"
+      },
+      "summary": {
+        "en": "The HinaTown Virtual Orchestra performs the opening 24 bars using physical modeling instruments we built. We created the concert footage with MiniMax H3 through GenAPI.",
+        "ja": "冒頭24小節を、ひなタウン仮想オーケストラが自作の物理モデリング音源で演奏しました。演奏会の映像はGenAPIを通じてMiniMax H3で制作しました。",
+        "zh-CN": "日向小镇虚拟管弦乐团用自行开发的物理建模音源演奏开头24小节。音乐会画面通过 GenAPI 调用 MiniMax H3 制作。"
+      },
+      "guide": {
+        "en": "SOUND.md",
+        "ja": "SOUND.ja.md",
+        "zh-CN": "SOUND.zh-CN.md"
+      },
+      "video_generator": "MiniMax H3 (GenAPI)",
+      "release_url": "https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0",
+      "download_url": "https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4",
+      "file": "Promenade-Ravel-1080p.mp4",
+      "sha256": "c20dea565b64acaa95bb32495e5616eaa127cbc0c1e9a0a96eaf734ff86cd3d2",
+      "bytes": 112121115,
+      "fps": 24,
+      "frames": 2164,
+      "width": 1920,
+      "height": 1080,
+      "audio": "AAC LC, 48 kHz stereo",
+      "covered_by_score_license": false
+    }
   ]
 }

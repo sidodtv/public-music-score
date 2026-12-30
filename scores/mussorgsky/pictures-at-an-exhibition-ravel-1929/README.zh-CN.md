@@ -6,6 +6,14 @@
 
 **莫杰斯特·穆索尔斯基 · 莫里斯·拉威尔**
 
+**演奏视频　《图画展览会》漫步 I** · 1:30 · 1080p · 24 fps
+
+日向小镇虚拟管弦乐团用自行开发的物理建模音源演奏开头24小节。音乐会画面通过 GenAPI 调用 MiniMax H3 制作。
+
+[下载MP4 · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理建模音源与聆听指南](SOUND.zh-CN.md) · [发布页](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+录谱数据的 CC BY 4.0 许可不涵盖视频和演奏音频。
+
 **全曲**　[MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid)
 
 **共982小节，15个段落，40,334次发音。** 按演奏顺序，以实际音高录入拉威尔的管弦乐总谱。反复段已展开，包括第9曲中重复的22小节。四段《漫步》按出现顺序列出。

@@ -6,6 +6,14 @@
 
 **Modest Mussorgsky · Maurice Ravel**
 
+**Performance　Promenade I · Pictures at an Exhibition** · 1:30 · 1080p · 24 fps
+
+The HinaTown Virtual Orchestra performs the opening 24 bars using physical modeling instruments we built. We created the concert footage with MiniMax H3 through GenAPI.
+
+[Download MP4 · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [How we built the instruments](SOUND.md) · [Release notes](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+The video and soundtrack are outside the score’s CC BY 4.0 grant.
+
 **Full score**　[MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid)
 
 **982 bars · 15 sections · 40,334 attacks.** The orchestral score was transcribed at concert pitch. Repeats are written out, including 22 repeated bars in section 9. The four Promenades are listed where they occur in performance.

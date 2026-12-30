@@ -10,6 +10,18 @@ Choose a work to find individual movements, the source edition and the revision 
 
 Open the compressed MusicXML file (.mxl) in a notation editor, or import the MIDI file (.mid) into a DAW. Each work page explains the playback settings and any editorial decisions.
 
+## Performances
+
+**Promenade I · Pictures at an Exhibition**
+
+The HinaTown Virtual Orchestra performs the opening 24 bars using physical modeling instruments we built. We created the concert footage with MiniMax H3 through GenAPI.
+
+[Download MP4 · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [How the instruments work](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.md) · [Release notes](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+The score’s CC BY 4.0 grant does not cover the linked video or its soundtrack.
+
+## Catalog data
+
 [Add or revise a work](CONTRIBUTING.md) · [Catalog data](catalog.json) · [Download the collection](https://github.com/sidodtv/public-music-score/archive/refs/heads/main.zip)
 
 ## License
