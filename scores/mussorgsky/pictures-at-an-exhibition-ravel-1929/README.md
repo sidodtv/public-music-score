@@ -12,6 +12,10 @@ The HinaTown Virtual Orchestra performs the opening 24 bars using physical model
 
 [Download MP4 · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [How we built the instruments](SOUND.md) · [Release notes](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
 
+[Promenade I · Conductor and instrument guide (Japanese) · MP4 · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
+
+Follow the conductor’s tempo and dynamics alongside a seating chart of 68 players. The instrument names light up as each section plays. At 0:34, watch the eight double bass plucks in bar 10. The audio is identical to the original film.
+
 The video and soundtrack are outside the score’s CC BY 4.0 grant.
 
 **Full score**　[MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid)

@@ -332,6 +332,36 @@
         "height": 1080,
         "audio": "AAC LC, 48 kHz stereo",
         "covered_by_score_license": false
+      },
+      {
+        "section": 1,
+        "title": {
+          "en": "Promenade I · Conductor and instrument guide (Japanese)",
+          "ja": "プロムナード I　指揮・楽器解説版",
+          "zh-CN": "《漫步 I》指挥与乐器导览版（日文字幕）"
+        },
+        "summary": {
+          "en": "Follow the conductor’s tempo and dynamics alongside a seating chart of 68 players. The instrument names light up as each section plays. At 0:34, watch the eight double bass plucks in bar 10. The audio is identical to the original film.",
+          "ja": "指揮者のテンポと強弱に合わせて、68人の座席図と演奏中の楽器名が点灯します。0:34ごろからは、第10小節でコントラバスが弦を8回はじく様子をカウンターで追えます。音声は通常版と同じです。",
+          "zh-CN": "画面显示指挥的速度与力度、68名乐手的座位和正在演奏的乐器。约在0:34，跟着计数器观察第10小节低音提琴的8次拨弦。音轨与原版相同。"
+        },
+        "guide": {
+          "en": "SOUND.md",
+          "ja": "SOUND.ja.md",
+          "zh-CN": "SOUND.zh-CN.md"
+        },
+        "video_generator": "MiniMax H3 (GenAPI)",
+        "release_url": "https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0",
+        "download_url": "https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4",
+        "file": "Promenade-Ravel-Conductor-1080p.mp4",
+        "sha256": "17ad79776e69961bdf6bcd93e86a4b296f1099b9dbef37a8be015d44e19d872c",
+        "bytes": 108936617,
+        "fps": 24,
+        "frames": 2164,
+        "width": 1920,
+        "height": 1080,
+        "audio": "AAC LC, 48 kHz stereo",
+        "covered_by_score_license": false
       }
     ]
   }

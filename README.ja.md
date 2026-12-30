@@ -20,6 +20,14 @@
 
 楽譜のCC BY 4.0は、リンク先の映像と演奏音源には適用されません。
 
+**プロムナード I　指揮・楽器解説版**
+
+指揮者のテンポと強弱に合わせて、68人の座席図と演奏中の楽器名が点灯します。0:34ごろからは、第10小節でコントラバスが弦を8回はじく様子をカウンターで追えます。音声は通常版と同じです。
+
+[MP4をダウンロード · 1080p · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4) · [物理音源の仕組みと聴きどころ](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.ja.md) · [公開ページ](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+楽譜のCC BY 4.0は、リンク先の映像と演奏音源には適用されません。
+
 ## 作品一覧データ
 
 [作品の追加・修正](CONTRIBUTING.md) · [作品一覧データ](catalog.json) · [全作品をまとめてダウンロード](https://github.com/sidodtv/public-music-score/archive/refs/heads/main.zip)

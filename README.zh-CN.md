@@ -20,6 +20,14 @@
 
 乐谱的 CC BY 4.0 许可不涵盖链接中的视频和演奏音频。
 
+**《漫步 I》指挥与乐器导览版（日文字幕）**
+
+画面显示指挥的速度与力度、68名乐手的座位和正在演奏的乐器。约在0:34，跟着计数器观察第10小节低音提琴的8次拨弦。音轨与原版相同。
+
+[下载MP4 · 1080p · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4) · [物理建模音源与聆听指南](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.zh-CN.md) · [发布页](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+乐谱的 CC BY 4.0 许可不涵盖链接中的视频和演奏音频。
+
 ## 作品目录数据
 
 [添加或修订作品](CONTRIBUTING.md) · [作品目录数据](catalog.json) · [下载全部作品](https://github.com/sidodtv/public-music-score/archive/refs/heads/main.zip)
