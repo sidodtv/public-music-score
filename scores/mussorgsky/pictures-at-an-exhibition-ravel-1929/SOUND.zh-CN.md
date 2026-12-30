@@ -2,11 +2,19 @@
 
 [English](SOUND.md) · [日本語](SOUND.ja.md) · [简体中文](SOUND.zh-CN.md)
 
-[下载视频（MP4，约90秒）](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [发布页](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0) · [乐谱与下载](README.zh-CN.md)
+**原版 · 720p**　点击播放器的扬声器图标即可听到演奏。
 
-[《漫步 I》指挥与乐器导览版（日文字幕） · MP4 · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
+https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b
+
+[下载 MP4 · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [发布页](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0) · [乐谱与下载](README.zh-CN.md)
+
+**指挥与乐器导览版（日文字幕） · 720p**
 
 座位图依据虚拟乐手的演奏数据绘制。空心圆表示休止，实心圆表示演奏，菱形表示颤音。金色代表弦乐，青绿色代表木管，橙色代表铜管。
+
+https://github.com/user-attachments/assets/4c821561-9b56-494c-b01d-6cf8bb647756
+
+[下载 MP4 · 1080p · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
 
 日向小镇虚拟管弦乐团演奏穆索尔斯基《图画展览会》的开篇24小节，管弦乐改编为莫里斯·拉威尔。**我们用自行开发的物理建模音源合成演奏，并通过 GenAPI 调用 MiniMax H3 制作音乐会画面。**
 

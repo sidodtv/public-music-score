@@ -6,15 +6,23 @@
 
 **莫杰斯特·穆索尔斯基 · 莫里斯·拉威尔**
 
-**演奏视频　《图画展览会》漫步 I** · 1:30 · 1080p · 24 fps
+**演奏视频　《图画展览会》漫步 I** · 1:30 · 24 fps
 
 日向小镇虚拟管弦乐团用自行开发的物理建模音源演奏开头24小节。音乐会画面通过 GenAPI 调用 MiniMax H3 制作。
 
-[下载MP4 · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理建模音源与聆听指南](SOUND.zh-CN.md) · [发布页](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+**原版 · 720p**　点击播放器的扬声器图标即可听到演奏。
 
-[《漫步 I》指挥与乐器导览版（日文字幕） · MP4 · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
+https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b
+
+[下载 MP4 · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理建模音源与聆听指南](SOUND.zh-CN.md) · [发布页](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+**指挥与乐器导览版（日文字幕） · 720p**
 
 画面显示指挥的速度与力度、68名乐手的座位和正在演奏的乐器。约在0:34，跟着计数器观察第10小节低音提琴的8次拨弦。音轨与原版相同。
+
+https://github.com/user-attachments/assets/4c821561-9b56-494c-b01d-6cf8bb647756
+
+[下载 MP4 · 1080p · 109 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-Conductor-1080p.mp4)
 
 录谱数据的 CC BY 4.0 许可不涵盖视频和演奏音频。
 

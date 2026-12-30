@@ -10,6 +10,11 @@ RAW = "https://raw.githubusercontent.com/sidodtv/public-music-score/main"
 LANG = {"en": "README.md", "ja": "README.ja.md", "zh-CN": "README.zh-CN.md"}
 NAV = "[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)\n\n"
 METHOD = {"en": "Transcription", "ja": "採譜方法", "zh-CN": "录谱方法"}
+PLAYBACK = {
+    "en": "Turn on sound in the player to hear the orchestra.",
+    "ja": "プレーヤーのスピーカーを押すと音が出ます。",
+    "zh-CN": "点击播放器的扬声器图标即可听到演奏。",
+}
 PERFORMANCE = {
     "en": ("Performances", "Download MP4", "How the instruments work", "Release notes",
            "The score’s CC BY 4.0 grant does not cover the linked video or its soundtrack."),
@@ -89,8 +94,14 @@ def catalog(check):
                     raise ValueError(f"{rel}: invalid performance guide {guide}")
                 _, download_film, more, release, rights = PERFORMANCE[lang]
                 mb = round(film["bytes"] / 1_000_000)
-                caption = (
-                    f'**{film["title"][lang]}**\n\n{film["summary"][lang]}\n\n'
+                preview = film.get("preview")
+                caption = f'**{film["title"][lang]}**'
+                if preview:
+                    caption += f' · {preview["height"]}p'
+                caption += f'\n\n{film["summary"][lang]}\n\n'
+                if preview:
+                    caption += f'{preview["url"]}\n\n'
+                caption += (
                     f'[{download_film} · {film["height"]}p · {mb} MB]({film["download_url"]}) · '
                     f'[{more}]({rel}/{guide}) · [{release}]({film["release_url"]})\n\n'
                 )
@@ -120,7 +131,10 @@ def catalog(check):
         page = f"# {title}\n\n{NAV}{intro}\n\n| {table} |\n|---|---|---|---:|---|---|\n"
         page += "".join(lines[lang]) + "\n" + usage + "\n\n"
         if films[lang]:
-            page += f"## {PERFORMANCE[lang][0]}\n\n" + "".join(films[lang])
+            page += f"## {PERFORMANCE[lang][0]}\n\n"
+            if any(film.get("preview") for item in data for film in item.get("performances", [])):
+                page += PLAYBACK[lang] + "\n\n"
+            page += "".join(films[lang])
             page += f"## {machine}\n\n"
         page += f"[{howto}](CONTRIBUTING.md) · [{machine}](catalog.json) · [{download}]({REPO}/archive/refs/heads/main.zip)\n\n"
         output(ROOT / filename, page + f"## {license}\n\n{notice}\n")
