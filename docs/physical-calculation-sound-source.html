@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>オーケストラを物理演算で鳴らす｜《展覧会の絵》プロムナード I</title>
+<meta name="description" content="ひなタウン仮想オーケストラの演奏と68人の座席図で、楽器の振動が音になるまでをたどる。自作音源の仕組みと公開音声の周波数分析。">
+<meta name="theme-color" content="#102f2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23163736'/%3E%3Cpath d='M8 16v8m6-14v20M20 6v28m6-21v14m6-10v6' stroke='%23f5cf83' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="guide.css">
+<link rel="canonical" href="https://sidodtv.github.io/public-music-score/physical-calculation-sound-source">
+<link rel="alternate" hreflang="ja" href="physical-calculation-sound-source">
+<link rel="alternate" hreflang="en" href="physical-calculation-sound-source-en">
+<link rel="alternate" hreflang="zh-CN" href="physical-calculation-sound-source-zh-cn">
+</head>
+<body>
+<header><div class="wrap line">
+<a class="brand" href="https://github.com/sidodtv/public-music-score"><svg viewBox="0 0 34 32" aria-hidden="true"><path d="M2 12v8m6-14v20M14 2v28m6-23v18m6-15v12m6-8v4" stroke="currentColor" stroke-width="2.6"/></svg>Public Music Score</a>
+<nav aria-label="ページ内の目次"><a href="#listen">聴く</a><a href="#model">仕組み</a><a href="#meter">分析</a><a href="#source">資料</a><a class="github" href="https://github.com/sidodtv/public-music-score">GitHub ↗</a></nav>
+<div class="languages" role="group" aria-label="言語"><a href="physical-calculation-sound-source" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="physical-calculation-sound-source-en" hreflang="en" lang="en">English</a><a href="physical-calculation-sound-source-zh-cn" hreflang="zh-CN" lang="zh-CN">简体中文</a></div>
+</div></header>
+<main class="wrap">
+<div class="hero">
+ <div><div class="eyebrow"><i></i>ひなタウン仮想オーケストラ　 /　演奏ノート</div>
+ <h1>オーケストラを<br>物理演算で鳴らす</h1>
+ <p class="dek">唇が動き、管の中の空気が揺れ、その圧力がまた唇を動かす。<br class="wide">この往復を1秒に19万2千回計算すると、どんな音が生まれるでしょうか。</p>
+ </div>
+ <div class="art"><svg class="instrument" viewBox="0 0 560 246" aria-labelledby="hornTitle" role="img">
+<title id="hornTitle">トランペットの側面と、ベルから出る波の模式図</title>
+<defs>
+  <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#815123"/><stop offset=".12" stop-color="#d99a4b"/><stop offset=".24" stop-color="#fff4bf"/><stop offset=".38" stop-color="#e6aa51"/><stop offset=".52" stop-color="#965121"/><stop offset=".67" stop-color="#e9b761"/><stop offset=".86" stop-color="#ffdc8b"/><stop offset="1" stop-color="#865125"/></linearGradient>
+  <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#643918"/><stop offset=".17" stop-color="#e7ab53"/><stop offset=".36" stop-color="#ffefb0"/><stop offset=".52" stop-color="#c98436"/><stop offset=".79" stop-color="#f9c769"/><stop offset="1" stop-color="#76451e"/></linearGradient>
+  <linearGradient id="cup"><stop stop-color="#492813"/><stop offset=".63" stop-color="#915325"/><stop offset=".97" stop-color="#f7ca73"/></linearGradient>
+  <pattern id="printGrid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".85" fill="#aa8a53" opacity=".45"/></pattern>
+  <path id="pipes" d="M71 93H338A27 27 0 0 1 365 120V137A26 26 0 0 1 339 163H242 M178 146H110A14 14 0 0 0 110 174H178 M242 135H290A10 10 0 0 0 290 155H242 M177 115H113Q54 115 54 156T101 198H287Q327 198 327 181V163"/>
+  <g id="piston" stroke="#573a20" stroke-width="1">
+   <rect x="-4.5" y="36" width="9" height="31" fill="url(#brass)"/>
+   <rect x="-11" y="57" width="22" height="139" rx="5" fill="url(#brass)"/>
+   <rect x="-13" y="55" width="26" height="10" rx="2" fill="url(#gold)"/>
+   <rect x="-12" y="186" width="24" height="10" rx="2" fill="url(#gold)"/>
+   <rect x="-11" y="33" width="22" height="7" rx="3" fill="url(#gold)"/>
+   <ellipse rx="10.5" ry="3" cy="33" fill="#fcf3db"/>
+   <path d="M-10 78H10M-10 80H10M-10 169H10M-10 172H10" fill="none"/>
+  </g>
+</defs>
+<path d="M24 123H546 M444 8V221" fill="none" stroke="#9e814f" stroke-dasharray="4 4" opacity=".6"/>
+<path fill="url(#printGrid)" d="M53 46H487V222H53z"/>
+<g fill="none" stroke="#b98145" opacity=".7">
+ <path stroke-dasharray="2 5" d="M129 13V230M295 13V230M23 60H530M23 200H530"/>
+ <path d="M466 79Q492 121 466 163 M481 65Q520 121 481 177 M497 51Q548 121 497 191 M514 37Q575 121 514 205"/>
+</g>
+<g fill="none" stroke-linejoin="round">
+ <use href="#pipes" stroke="#67421e" stroke-width="13"/>
+ <use href="#pipes" stroke="#d4913c" stroke-width="11"/>
+ <use href="#pipes" stroke="#ffe8a0" stroke-width="4" transform="translate(0 -2.6)"/>
+ <use href="#pipes" stroke="#f8c664" stroke-width="2" transform="translate(0 3)"/>
+</g>
+<g fill="url(#gold)" stroke="#6f4826">
+ <path d="M34 80Q45 80 50 86L88 88V98L50 100Q44 106 34 106Z"/>
+ <rect x="28" y="79" width="7" height="28" rx="3"/><rect x="76" y="86" width="6" height="14"/>
+ <path d="M118 87H124V124H118ZM296 87H302V120H296ZM308 162H314V192H308Z"/>
+ <rect x="318" y="85" width="6" height="16"/><rect x="319" y="155" width="6" height="16"/>
+ <path d="M121 148v-6h-12v-4h18v10z"/>
+</g>
+<g fill="none" stroke="#92652f" stroke-width="4">
+ <circle cx="127" cy="72" r="10"/><path d="M132 84V89 M263 86V68Q263 57 276 64"/>
+ <circle cx="284" cy="116" r="12"/>
+</g>
+<use href="#piston" x="178"/><use href="#piston" x="210"/><use href="#piston" x="242"/>
+<path d="M130 110C270 110 320 112 383 87Q428 69 441 36L441 205C425 172 393 154 365 147C295 127 216 127 130 127Z" fill="url(#gold)" stroke="#734924" stroke-width="1.4"/>
+<path d="M137 116 C312 116 386 111 433 64 M137 122 C302 122 395 132 432 178" stroke="#fff0bc" fill="none" opacity=".85" stroke-width="2.2"/>
+<path d="M130 110L130 127M137 110V127M142 110V127" stroke="#84491b" fill="none"/>
+<ellipse cx="441" cy="120" rx="12.8" ry="86" fill="url(#cup)" stroke="#77461c" stroke-width="2"/>
+<ellipse cx="441" cy="120" rx="11" ry="84" fill="none" stroke="#ffda84" stroke-width="3.5"/>
+<path d="M78 69V35H33M258 39H345V23M475 189V218H500" stroke="#42645f" fill="none"/>
+<g fill="#224d48" font-size="12" letter-spacing="1"><text x="33" y="27">吹き口</text><text x="353" y="26">ピストン</text><text x="505" y="222">音波</text></g>
+</svg></div>
+</div>
+<section class="stage" id="listen" aria-labelledby="concertTitle">
+ <div class="stageTitle line">
+  <div><div class="en">LISTENING ROOM　 /　01</div>
+  <h2 id="concertTitle">展覧会の絵 <span>プロムナード I</span></h2>
+  <p>ムソルグスキー 作曲　·　ラヴェル 管弦楽編曲</p></div>
+  <a class="film" href="https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0">演奏映像を見る ↗</a>
+ </div>
+ <div class="stageGrid">
+  <div class="floor">
+   <svg viewBox="0 0 624 276" id="orchestra" role="img" aria-label="客席から見た68人の仮想奏者。音を出している奏者に色が付きます。">
+   <defs><radialGradient id="halo"><stop stop-color="#91c6b6" stop-opacity=".11"/><stop offset="1" stop-color="#214844" stop-opacity="0"/></radialGradient></defs>
+   <ellipse cx="311" cy="160" rx="300" ry="130" fill="url(#halo)"/>
+   <g fill="none" stroke="#86b4a5" stroke-width="1" opacity=".16">
+    <path d="M27 172 Q312 292 594 172 M45 145 Q312 258 579 145 M63 118 Q312 229 561 118 M81 91 Q312 199 543 91 M95 64 Q312 169 529 64 M113 37 Q312 139 511 37 M131 10 Q312 112 493 10"/>
+    <path stroke-dasharray="2 6" d="M293 223L101 18M325 222L500 10M310 214V20"/>
+   </g>
+   <g id="dots"></g>
+   <g transform="translate(288 237)"><path d="M-13 0q13 -8 26 0l4 14q-17 -8 -34 0z" fill="#e4cd98"/><path id="baton" stroke="#fae6ae" stroke-width="2.4" stroke-linecap="round" d="M16 1L18 -21"/><text x="0" y="32" font-size="13" text-anchor="middle" fill="#b4ccbf">指揮</text></g>
+   </svg>
+   <div class="key"><span class="strings">弦楽器 <b id="nString"></b></span><span class="woods">木管 <b id="nWood"></b></span><span class="brasses">金管 <b id="nBrass"></b></span><span class="rest">休み</span><span class="vib">ビブラート</span></div>
+  </div>
+  <div class="monitor">
+   <div class="line"><span id="barpos">演奏前</span><div id="beatdots" aria-hidden="true"></div></div>
+   <h3 id="phrase">トランペット独奏</h3>
+   <div class="readouts">
+    <div><small>演奏中</small><div><b id="active">0</b><span> / 68人</span></div></div>
+    <div><small>テンポ</small><div><b id="tempo">—</b><span> BPM</span></div></div>
+    <div><small>強弱の指示</small><div><b id="db">—</b><span> dB</span></div></div>
+   </div>
+   <p id="voices">冒頭の約3.5秒は無音です。最初に光るのはトランペットの首席です。</p>
+  </div>
+ </div>
+ <div class="transport">
+  <button type="button" id="play" aria-label="演奏を再生"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path id="playGlyph" d="M7 4L21 12 7 20Z"/></svg></button>
+  <span id="elapsed">0:00</span>
+  <div class="track">
+   <svg viewBox="0 0 1008 48" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="crop"><rect width="0" height="48" id="cover"/></clipPath></defs><path id="wave" stroke="#73928a" stroke-width="1.45"/><path clip-path="url(#crop)" stroke="#f6cf89" stroke-width="1.5" id="played"/><path id="cursor" d="M0 0V48" stroke="#f6cf89" stroke-width="3"/></svg>
+   <input id="seek" aria-label="演奏位置" type="range" min="0" max="90.154" step="0.01" value="0">
+  </div>
+  <span id="duration">1:30</span>
+  <button id="replay" aria-label="最初から再生" title="最初から再生"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M4 11a8 8 0 1 1 3 7M4 4v7h7"/></svg></button>
+  <div class="volume" role="group" aria-label="再生音量">
+   <button type="button" id="mute" aria-label="ミュート" title="ミュート">
+    <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+     <path d="M3 9h4l5-4v14l-5-4H3z"/><path id="soundWaves" d="M16 9q3 3 0 6M19 6q5 6 0 12"/>
+    </svg>
+   </button>
+   <button type="button" class="step" id="quieter" aria-label="音量を5%下げる" title="音量を5%下げる">−</button>
+   <input id="volume" type="range" min="0" max="100" step="1" value="100" aria-label="音量">
+   <button type="button" class="step" id="louder" aria-label="音量を5%上げる" title="音量を5%上げる">＋</button>
+   <output id="volumeReadout" for="volume">100%</output>
+  </div>
+ </div>
+ <p id="volumeHint" role="status" hidden>このブラウザでは端末の音量ボタンで調整してください。</p>
+
+ <p id="issue" role="alert" hidden>音声を開けませんでした。ページを再読込するか、<a href="https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0">公開映像</a>でお聴きください。</p>
+ <div class="cues" id="cues" aria-label="聴きどころから再生"></div>
+</section>
+<p class="caption">座席図は指揮・楽器解説版の演奏記録に合わせて毎秒24コマで更新します。強弱の指示は演奏の基準からの変化量です。再生音量とは異なります。<br>音声は制作時に物理演算を行い、公開映像のAAC音声を再圧縮せずに使いました。ブラウザでは音声と図を同期させています。</p>
+<aside class="compare"><strong>Windows GS音源と聴き比べる</strong><p>同じ楽譜のMIDIをWindowsのMicrosoft GS Wavetable Synthで演奏しました。最初の音はGS版が約0.08秒、上の物理音源版が約3.48秒です。テンポも異なります。</p>
+<a class="gs" target="_blank" rel="noopener" href="Promenade-Ravel-Windows-GS.mp3">GS版を聴く</a><a href="Promenade-Ravel-Windows-GS.mp3" download>MP3を保存 · 48 kHz・ステレオ・320 kbps</a></aside>
+<section id="score" class="chapter">
+<div class="eyebrow"><i></i>01　 /　 SCORE</div>
+<h2>同じ音符でも、奏者ごとに少し違う。</h2>
+<div class="scoregrid">
+ <div><p>楽譜が示すのは音の高さや長さ、強弱、奏法です。仮想指揮者がまず拍の時刻を決め、それぞれの奏者が息を吸い、弓を動かすタイミングを決めます。</p>
+ <p>冒頭は5拍子と6拍子が交互に現れます。第1小節が始まるのは映像の3.500秒、第2小節は6.475秒。1拍の長さは曲中で少しずつ変わり、終わりには最後の2拍の間を約0.88秒まで広げました。</p></div>
+ <div class="paper">
+  <div class="line"><strong>指揮者が決めた拍の間隔</strong><small>横の長さ ＝ 時間</small></div>
+  <svg id="ruler" viewBox="0 0 400 148" role="img" aria-label="第1、2、24小節の各拍の間隔。終わりに向けて間隔が広がります"></svg>
+  <p class="fignote">同じ縮尺で3つの小節を比べています。終盤の幅の広がりが「ため」です。</p>
+ </div>
+</div>
+<div class="process"><div><em>01</em><b>楽譜</b><p>24小節、139拍。音符1,665件を、同じ時刻に始まる183か所に整理します。</p></div><div><em>02</em><b>指揮</b><p>拍の時刻と強弱の変化を決めます。拍の途中にある音の位置も、この時間軸に合わせます。</p></div><div><em>03</em><b>68人の奏者</b><p>反応の速さ、息の続き方、音程の癖やビブラートに一人ずつ違いを持たせます。</p></div><div><em>04</em><b>楽器と客席</b><p>弦や気柱の振動を求め、左右の座席位置やホールの反射を加えて音を仕上げます。</p></div></div>
+</section>
+<section class="chapter" id="model">
+ <div class="eyebrow"><i></i>02　 /　 PHYSICAL MODELING</div>
+ <h2>何が振動すると、音になるのか。</h2>
+ <p class="intro">この演奏では、録音した単音を使わず、楽器の内部でやり取りされる力や圧力を短い時間ごとに計算しました。図を切り替えて「聴く」を押すと、その楽器がよく聞こえるところから演奏が始まります。</p>
+ <div class="tabs" role="group" aria-label="楽器の仕組みを選ぶ" id="tabs"></div>
+ <div class="lab">
+   <div class="diagram">
+    <div class="line"><span class="en" id="figid"></span><small>仕組みの模式図</small></div>
+    <svg viewBox="0 0 440 248" id="diagram" role="img"></svg>
+    <div class="line"><strong id="engineRate"></strong><small id="rateNote"></small></div>
+   </div>
+   <div class="lesson">
+    <h3 id="lessonTitle"></h3>
+    <div id="lessonBody"></div>
+    <button class="hear" id="hear"></button>
+   </div>
+ </div>
+ <details>
+ <summary>計算の細かさと、音源の48 kHzはどう違う？</summary>
+ <div><p>48 kHzの音声では、左右それぞれ1秒間に48,000個の値を保存します。この1個の間に、金管と木管は4回、第1ヴァイオリンの弦と駒は16回、ほかの弦のモデルは2回ずつ状態を更新します。</p>
+ <p>激しく変化する接触や圧力を細かく追った後、出力時に不要な高い周波数を抑えて48 kHzに変換します。ここでいう回数は楽器の内部の計算頻度です。録音の音質を一つの数字で表すものではありません。</p></div>
+ </details>
+</section>
+<section class="chapter" id="meter">
+ <div class="eyebrow"><i></i>03　 /　 SPECTRUM</div>
+ <h2>一番高い山は、最初の音の高さ？</h2>
+ <p class="intro">冒頭のトランペットを0.35秒だけ切り出しました。最も強い成分は782.6 Hz。耳で音の高さを感じる手がかりになる基音は、その半分の391.3 Hzです。</p>
+ <div class="spectrum">
+ <div class="line"><strong>トランペットの周波数分析</strong><span>0:03.600 – 0:03.950</span></div>
+ <svg id="fft" role="img" aria-label="公開音源のFFT分析。391.3 Hzが基音、782.6 Hzの第2倍音が最大です"></svg>
+ <div id="peaks" class="chips" role="group" aria-label="倍音を調べる"></div>
+ <div class="line fftinfo"><div id="peakInfo" aria-live="polite"></div><button id="trumpet" class="hear">▶　冒頭の独奏を聴く</button></div>
+ </div>
+ <p class="caption">倍音ボタンでグラフ上の位置と相対振幅を確認できます。演奏は合奏のまま再生します。</p>
+ <details><summary>なぜ1オクターブ高く読み違えるのか</summary>
+ <div><p>基音が391.3 Hzなら、1周期は約2.56ミリ秒です。第2倍音だけを見ると、その半分の時間で波が繰り返すように見えます。ほかの山が約391 Hzおきに並ぶことと、波形全体の繰り返しを合わせて判断します。</p>
+ <p>公開したMP4のステレオ音声を48 kHzで復号し、左右を平均しました。16,800サンプルの平均値を引いてハン窓を掛け、ゼロを補った262,144点のFFTで振幅を計算しました。縦軸は最大値を0 dBにした相対振幅で、グラフには5 Hzごとの最大値を描いています。測定にはホールの反射とAAC圧縮の影響が含まれます。</p></div></details>
+</section>
+<section class="chapter" id="source">
+ <div class="eyebrow"><i></i>04　 /　 SOURCES</div>
+ <h2>演奏と資料</h2>
+ <p class="intro">ここで聴けるのは、1929年刊のラヴェル管弦楽版を底本にした第1曲「プロムナード」です。68人の表示と計算設定はこの冒頭曲のものです。全15曲では、曲に合わせて編成や音源の構成が変わります。</p>
+ <details><summary>全曲ではどう演奏したか</summary><div>
+ <p>第1曲では、第1ヴァイオリン12人の弦と弓の接触を特に細かく計算しました。第2曲以降では、弦は共通の96 kHzのモデルで演奏し、トレモロや音程の滑らかな移動に対応しています。木管と金管は、音をつなぐ際に管内の振動を引き継ぎます。</p>
+ <p>打楽器などの発音には、楽器に応じた減衰振動や雑音も使いました。たとえば鉄琴は複数の周波数の成分が別々の速さで弱まる音を合成し、むちは短い雑音の中に減衰する振動を混ぜています。全曲を通して、複雑な立体を丸ごと計算する代わりに、音に効く振動や損失を選んで近似しています。</p>
+ <p>採譜した音の高さや長さに加えて、テンポ、息継ぎ、弓の動きや各楽器の音量には制作上の判断が入っています。公開MIDIだけでこの演奏のすべてを再現することはできません。</p>
+ </div></details>
+ <div class="resources">
+ <a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.ja.md">物理音源の詳細と動画 <span>↗</span></a>
+ <a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/TRANSCRIPTION.ja.md">底本と採譜方法 <span>↗</span></a>
+ <a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/README.ja.md">全15曲の楽譜・MIDI <span>↗</span></a>
+ </div>
+ <p class="credits">作曲　モデスト・ムソルグスキー　／　管弦楽編曲　モーリス・ラヴェル<br>採譜　sidodtv　／　演奏　ひなタウン仮想オーケストラ　／　演奏会映像　MiniMax H3（GenAPI）<br>この解説と採譜データは <a href="https://github.com/sidodtv/public-music-score/blob/main/LICENSE">CC BY 4.0</a> で公開しています。演奏音源と映像は許諾の対象外です。</p>
+</section>
+<script type="application/json" id="words">
+{
+  "player": "{instrument} {n}番奏者",
+  "mute": "ミュート",
+  "unmute": "ミュートを解除",
+  "play": "演奏を再生",
+  "pause": "一時停止",
+  "separator": "、",
+  "before": "演奏前",
+  "after": "演奏後",
+  "silence": "冒頭の約3.5秒は無音です。最初に光るのはトランペットの首席です。",
+  "rest": "次の音までの短い休みです。",
+  "fade": "奏者が音を止めたあと、ホールに残る響きを聴いてみてください。",
+  "bar": "第{bar}小節",
+  "position": "第{bar}小節　{beat} / {meter} 拍",
+  "waiting": "最初の一音を待つ",
+  "decay": "ホールの余韻",
+  "pluck": "コントラバス　{n} / 8 回",
+  "diagram": "{name}の模式図　{title}",
+  "hear": "{part}を聴く",
+  "fundamental": "基音",
+  "harmonic": "第{n}倍音",
+  "family": {
+    "vn": "第1ヴァイオリン",
+    "v2": "第2ヴァイオリン",
+    "va": "ヴィオラ",
+    "vc": "チェロ",
+    "cb": "コントラバス",
+    "fl": "フルート",
+    "pi": "ピッコロ",
+    "ob": "オーボエ",
+    "cl": "クラリネット",
+    "bcl": "バスクラリネット",
+    "bn": "ファゴット",
+    "bnx": "コントラファゴット",
+    "hn": "ホルン",
+    "tp": "トランペット",
+    "tb": "トロンボーン",
+    "tu": "テューバ"
+  },
+  "scenes": [
+    "トランペット独奏",
+    "トランペット独奏",
+    "金管の応答",
+    "金管の応答",
+    "トランペット独奏",
+    "金管の応答",
+    "トランペット独奏",
+    "金管の応答",
+    "弦楽器が主題を受け継ぐ",
+    "低弦のピッツィカート",
+    "弦の主題",
+    "木管と弦の対話",
+    "ピッコロが加わる",
+    "木管と低弦",
+    "木管の旋律",
+    "オーボエと低弦",
+    "静かな受け渡し",
+    "弦と木管の合奏",
+    "ホルンと弦",
+    "ヴァイオリンの重音",
+    "ヴァイオリンの重音",
+    "金管とファゴット",
+    "全奏へ",
+    "最後の「ため」"
+  ],
+  "chapters": [
+    "独奏",
+    "金管の応答",
+    "42人の弦",
+    "8回の撥弦",
+    "重音",
+    "終止と余韻"
+  ],
+  "models": [
+    {
+      "name": "金管",
+      "title": "唇と空気が互いを動かす",
+      "rate": "毎秒 192,000 回",
+      "foot": "トランペット・ホルンなど",
+      "part": "トランペット独奏",
+      "text": [
+        "口の中とマウスピースの圧力差で、唇のすき間が開閉します。すき間を通る息と、唇が動いて押し出す空気を別々に求めます。",
+        "空気が管の中を揺らし、戻ってきた圧力が次の瞬間の唇を動かします。唇の質量や弾力、閉じたときの接触まで計算することで、吹き始めの揺らぎが生まれます。",
+        "バルブやスライドを動かす間も、管の響きを引き継ぎます。音が切り替わる一瞬に注目してください。"
+      ],
+      "labels": [
+        "唇",
+        "管の共鳴",
+        "ベル",
+        "息",
+        "戻ってくる圧力"
+      ]
+    },
+    {
+      "name": "木管",
+      "title": "吹き口の違いを音にする",
+      "rate": "毎秒 192,000 回",
+      "foot": "息の流れと気柱の振動",
+      "part": "木管の入り",
+      "text": [
+        "フルートとピッコロでは、細い息の帯が歌口の縁に届くまでに時間がかかります。管の中の圧力が変わると息の向きも変わり、音が続きます。",
+        "クラリネットでは1枚のリードが、オーボエやファゴットでは向かい合う2枚が動きます。リードが開く広さによって、管に入る空気の量も変わります。",
+        "指が音孔を開け閉めすると共鳴の条件が変わります。スラーでは前の音の振動を残すことで、次の音へつなげました。"
+      ],
+      "labels": [
+        "息の帯",
+        "1枚リード",
+        "2枚リード",
+        "歌口の縁"
+      ]
+    },
+    {
+      "name": "弓と弦",
+      "title": "弓が弦をつかみ、離す",
+      "rate": "毎秒 768,000 回",
+      "foot": "第1ヴァイオリン12人",
+      "part": "第20小節の重音",
+      "text": [
+        "松脂を塗った弓毛が弦を引き、支えられる力を超えると弦が滑ります。毛の幅に沿って複数の接触点を設け、滑る速さや摩擦で生じた熱を追います。",
+        "弦は駒を動かし、動いた駒も弦に力を返します。胴の響きは、それぞれに周波数と減衰の異なる674個の振動パターンで近似しました。",
+        "第20・21小節では、2本の弦を同時に弾いた直後に高い音へ移ります。低い方の弦に約92ミリ秒だけ指腹を残して、次の音に重なる響きを抑えました。"
+      ],
+      "labels": [
+        "弦",
+        "弓の動き",
+        "駒",
+        "胴の振動"
+      ]
+    },
+    {
+      "name": "ピッツィカート",
+      "title": "弦を引いた形から始める",
+      "rate": "毎秒 96,000 回",
+      "foot": "コントラバスなどの弦モデル",
+      "part": "8回のピッツィカート",
+      "text": [
+        "第10小節で、コントラバスは6拍の間に8回、弦をはじきます。指で弦を引くと、引いた点が頂点の三角形になります。そこから初速度をゼロにして弦を放します。",
+        "折れ曲がりが左右に分かれて進み、弦の両端から返ってきます。往復する間の振動の損失と、周波数による伝わり方の違いを計算します。",
+        "はじいた直後の短い音に続いて低い響きが残ります。低音の上から木管が聴こえてくる瞬間を追ってみてください。"
+      ],
+      "labels": [
+        "指を離す位置",
+        "離す直前",
+        "直後に両側へ伝わる波"
+      ]
+    },
+    {
+      "name": "ホール",
+      "title": "壁から戻る音を重ねる",
+      "rate": "最初の 62 ミリ秒",
+      "foot": "初期反射と残響を分ける境界",
+      "part": "最後の和音と余韻",
+      "text": [
+        "客席には楽器から届く直接音と、壁や天井で反射した音が届きます。座席と楽器群に応じて、左右の耳に届く音の強さや時間が変わります。",
+        "仮想のホールで短い音を鳴らしたときの応答を計算し、楽器の音に重ねる「畳み込み」を使いました。この曲では最初の62ミリ秒の反射と、その後の残響の量を別々に調整しています。",
+        "最後の和音で奏者の点が消えたあとも、音がわずかに残ります。楽器から出た音と、空間に残った音の違いを聴き取れるところです。"
+      ],
+      "labels": [
+        "楽器",
+        "客席",
+        "直接音",
+        "天井からの反射",
+        "複数回の反射"
+      ]
+    }
+  ]
+}
+</script>
+</main>
+<footer><div class="wrap line"><span>ひなタウン仮想オーケストラ</span><a href="https://hinatown.com/">hinatown.com ↗</a></div></footer>
+<audio id="audio" preload="metadata" src="promenade.m4a"></audio>
+<script src="performance.js"></script>
+<script src="guide.js"></script>
+</body>
+</html>

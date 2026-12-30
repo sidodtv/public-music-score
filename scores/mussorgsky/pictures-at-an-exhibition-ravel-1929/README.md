@@ -8,7 +8,7 @@
 
 **Performance　Promenade I · Pictures at an Exhibition** · 1:30 · 24 fps
 
-**[Listen with the 68-player seating chart and explore the physical models](https://sidodtv.github.io/public-music-score/en.html)**
+**[Listen with the 68-player seating chart and explore the physical models](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source-en)**
 
 [Compare with Microsoft GS Wavetable Synth on Windows · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3)
 

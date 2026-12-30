@@ -18,7 +18,7 @@
 
 冒頭24小節を、ひなタウン仮想オーケストラが自作の物理モデリング音源で演奏しました。演奏会の映像はGenAPIを通じてMiniMax H3で制作しました。
 
-**[演奏を聴きながら、68人の座席図と物理音源の仕組みを見る](https://sidodtv.github.io/public-music-score/)**
+**[演奏を聴きながら、68人の座席図と物理音源の仕組みを見る](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source)**
 
 [WindowsのMicrosoft GS Wavetable Synthによる比較用演奏 · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3)
 
