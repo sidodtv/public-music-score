@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用物理模型奏响管弦乐团 · 《图画展览会》漫步 I</title>
+<meta name="description" content="跟随日向小镇虚拟管弦乐团的68位乐手聆听《漫步 I》，了解嘴唇、簧片和琴弦的振动如何变成音乐，查看开场小号的频谱。">
+<meta name="theme-color" content="#102f2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23163736'/%3E%3Cpath d='M8 16v8m6-14v20M20 6v28m6-21v14m6-10v6' stroke='%23f5cf83' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="guide.css">
+<link rel="canonical" href="https://sidodtv.github.io/public-music-score/physical-calculation-sound-source-zh-cn">
+<link rel="alternate" hreflang="ja" href="physical-calculation-sound-source">
+<link rel="alternate" hreflang="en" href="physical-calculation-sound-source-en">
+<link rel="alternate" hreflang="zh-CN" href="physical-calculation-sound-source-zh-cn">
+</head>
+<body>
+<header><div class="wrap line">
+<a class="brand" href="https://github.com/sidodtv/public-music-score/blob/main/README.zh-CN.md"><svg viewBox="0 0 34 32" aria-hidden="true"><path d="M2 12v8m6-14v20M14 2v28m6-23v18m6-15v12m6-8v4" stroke="currentColor" stroke-width="2.6"/></svg>Public Music Score</a>
+<nav aria-label="本页目录"><a href="#listen">聆听</a><a href="#model">原理</a><a href="#meter">频谱</a><a href="#source">资料</a><a class="github" href="https://github.com/sidodtv/public-music-score">GitHub ↗</a></nav>
+<div class="languages" role="group" aria-label="语言"><a href="physical-calculation-sound-source" hreflang="ja" lang="ja">日本語</a><a href="physical-calculation-sound-source-en" hreflang="en" lang="en">English</a><a href="physical-calculation-sound-source-zh-cn" hreflang="zh-CN" lang="zh-CN" aria-current="page">简体中文</a></div>
+</div></header>
+<main class="wrap">
+<div class="hero">
+ <div><div class="eyebrow"><i></i>日向小镇虚拟管弦乐团　/　聆听笔记</div>
+ <h1>用物理模型<br>奏响管弦乐团</h1>
+ <p class="dek">小号手的嘴唇带动管内的空气振动，返回的压力波又让嘴唇振动。<br class="wide">如果每秒模拟这种相互作用19.2万次，会听到怎样的声音？</p>
+ </div>
+ <div class="art"><svg class="instrument" viewBox="0 0 560 246" aria-labelledby="hornTitle" role="img">
+<title id="hornTitle">小号侧面及声波从喇叭口向外传播的示意图</title>
+<defs>
+  <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#815123"/><stop offset=".12" stop-color="#d99a4b"/><stop offset=".24" stop-color="#fff4bf"/><stop offset=".38" stop-color="#e6aa51"/><stop offset=".52" stop-color="#965121"/><stop offset=".67" stop-color="#e9b761"/><stop offset=".86" stop-color="#ffdc8b"/><stop offset="1" stop-color="#865125"/></linearGradient>
+  <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#643918"/><stop offset=".17" stop-color="#e7ab53"/><stop offset=".36" stop-color="#ffefb0"/><stop offset=".52" stop-color="#c98436"/><stop offset=".79" stop-color="#f9c769"/><stop offset="1" stop-color="#76451e"/></linearGradient>
+  <linearGradient id="cup"><stop stop-color="#492813"/><stop offset=".63" stop-color="#915325"/><stop offset=".97" stop-color="#f7ca73"/></linearGradient>
+  <pattern id="printGrid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".85" fill="#aa8a53" opacity=".45"/></pattern>
+  <path id="pipes" d="M71 93H338A27 27 0 0 1 365 120V137A26 26 0 0 1 339 163H242 M178 146H110A14 14 0 0 0 110 174H178 M242 135H290A10 10 0 0 0 290 155H242 M177 115H113Q54 115 54 156T101 198H287Q327 198 327 181V163"/>
+  <g id="piston" stroke="#573a20" stroke-width="1">
+   <rect x="-4.5" y="36" width="9" height="31" fill="url(#brass)"/>
+   <rect x="-11" y="57" width="22" height="139" rx="5" fill="url(#brass)"/>
+   <rect x="-13" y="55" width="26" height="10" rx="2" fill="url(#gold)"/>
+   <rect x="-12" y="186" width="24" height="10" rx="2" fill="url(#gold)"/>
+   <rect x="-11" y="33" width="22" height="7" rx="3" fill="url(#gold)"/>
+   <ellipse rx="10.5" ry="3" cy="33" fill="#fcf3db"/>
+   <path d="M-10 78H10M-10 80H10M-10 169H10M-10 172H10" fill="none"/>
+  </g>
+</defs>
+<path d="M24 123H546 M444 8V221" fill="none" stroke="#9e814f" stroke-dasharray="4 4" opacity=".6"/>
+<path fill="url(#printGrid)" d="M53 46H487V222H53z"/>
+<g fill="none" stroke="#b98145" opacity=".7">
+ <path stroke-dasharray="2 5" d="M129 13V230M295 13V230M23 60H530M23 200H530"/>
+ <path d="M466 79Q492 121 466 163 M481 65Q520 121 481 177 M497 51Q548 121 497 191 M514 37Q575 121 514 205"/>
+</g>
+<g fill="none" stroke-linejoin="round">
+ <use href="#pipes" stroke="#67421e" stroke-width="13"/>
+ <use href="#pipes" stroke="#d4913c" stroke-width="11"/>
+ <use href="#pipes" stroke="#ffe8a0" stroke-width="4" transform="translate(0 -2.6)"/>
+ <use href="#pipes" stroke="#f8c664" stroke-width="2" transform="translate(0 3)"/>
+</g>
+<g fill="url(#gold)" stroke="#6f4826">
+ <path d="M34 80Q45 80 50 86L88 88V98L50 100Q44 106 34 106Z"/>
+ <rect x="28" y="79" width="7" height="28" rx="3"/><rect x="76" y="86" width="6" height="14"/>
+ <path d="M118 87H124V124H118ZM296 87H302V120H296ZM308 162H314V192H308Z"/>
+ <rect x="318" y="85" width="6" height="16"/><rect x="319" y="155" width="6" height="16"/>
+ <path d="M121 148v-6h-12v-4h18v10z"/>
+</g>
+<g fill="none" stroke="#92652f" stroke-width="4">
+ <circle cx="127" cy="72" r="10"/><path d="M132 84V89 M263 86V68Q263 57 276 64"/>
+ <circle cx="284" cy="116" r="12"/>
+</g>
+<use href="#piston" x="178"/><use href="#piston" x="210"/><use href="#piston" x="242"/>
+<path d="M130 110C270 110 320 112 383 87Q428 69 441 36L441 205C425 172 393 154 365 147C295 127 216 127 130 127Z" fill="url(#gold)" stroke="#734924" stroke-width="1.4"/>
+<path d="M137 116 C312 116 386 111 433 64 M137 122 C302 122 395 132 432 178" stroke="#fff0bc" fill="none" opacity=".85" stroke-width="2.2"/>
+<path d="M130 110L130 127M137 110V127M142 110V127" stroke="#84491b" fill="none"/>
+<ellipse cx="441" cy="120" rx="12.8" ry="86" fill="url(#cup)" stroke="#77461c" stroke-width="2"/>
+<ellipse cx="441" cy="120" rx="11" ry="84" fill="none" stroke="#ffda84" stroke-width="3.5"/>
+<path d="M78 69V35H33M258 39H345V23M475 189V218H500" stroke="#42645f" fill="none"/>
+<g fill="#224d48" font-size="12" letter-spacing="1"><text x="33" y="27">号嘴</text><text x="353" y="26">活塞</text><text x="505" y="222">声波</text></g>
+</svg></div>
+</div>
+<section class="stage" id="listen" aria-labelledby="concertTitle">
+ <div class="stageTitle line">
+  <div><div class="en">聆听室　 /　01</div>
+  <h2 id="concertTitle">图画展览会 <span>漫步 I</span></h2>
+  <p>穆索尔斯基作曲 · 拉威尔配器</p></div>
+  <a class="film" href="https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0">观看演奏视频 ↗</a>
+ </div>
+ <div class="stageGrid">
+  <div class="floor">
+   <svg viewBox="0 0 624 276" id="orchestra" role="img" aria-label="从观众席望向舞台上的68位虚拟乐手。正在演奏的乐手会亮起。">
+   <defs><radialGradient id="halo"><stop stop-color="#91c6b6" stop-opacity=".11"/><stop offset="1" stop-color="#214844" stop-opacity="0"/></radialGradient></defs>
+   <ellipse cx="311" cy="160" rx="300" ry="130" fill="url(#halo)"/>
+   <g fill="none" stroke="#86b4a5" stroke-width="1" opacity=".16">
+    <path d="M27 172 Q312 292 594 172 M45 145 Q312 258 579 145 M63 118 Q312 229 561 118 M81 91 Q312 199 543 91 M95 64 Q312 169 529 64 M113 37 Q312 139 511 37 M131 10 Q312 112 493 10"/>
+    <path stroke-dasharray="2 6" d="M293 223L101 18M325 222L500 10M310 214V20"/>
+   </g>
+   <g id="dots"></g>
+   <g transform="translate(288 237)"><path d="M-13 0q13 -8 26 0l4 14q-17 -8 -34 0z" fill="#e4cd98"/><path id="baton" stroke="#fae6ae" stroke-width="2.4" stroke-linecap="round" d="M16 1L18 -21"/><text x="0" y="32" font-size="13" text-anchor="middle" fill="#b4ccbf">指挥</text></g>
+   </svg>
+   <div class="key"><span class="strings">弦乐 <b id="nString"></b></span><span class="woods">木管 <b id="nWood"></b></span><span class="brasses">铜管 <b id="nBrass"></b></span><span class="rest">休止</span><span class="vib">颤音</span></div>
+  </div>
+  <div class="monitor">
+   <div class="line"><span id="barpos">演奏前</span><div id="beatdots" aria-hidden="true"></div></div>
+   <h3 id="phrase">小号独奏</h3>
+   <div class="readouts">
+    <div><small>演奏人数</small><div><b id="active">0</b><span> / 68人</span></div></div>
+    <div><small>速度</small><div><b id="tempo">—</b><span> BPM</span></div></div>
+    <div><small>力度指示</small><div><b id="db">—</b><span> dB</span></div></div>
+   </div>
+   <p id="voices">开头约3.5秒没有声音。最先亮起的是小号首席。</p>
+  </div>
+ </div>
+ <div class="transport">
+  <button type="button" id="play" aria-label="播放演奏"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path id="playGlyph" d="M7 4L21 12 7 20Z"/></svg></button>
+  <span id="elapsed">0:00</span>
+  <div class="track">
+   <svg viewBox="0 0 1008 48" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="crop"><rect width="0" height="48" id="cover"/></clipPath></defs><path id="wave" stroke="#73928a" stroke-width="1.45"/><path clip-path="url(#crop)" stroke="#f6cf89" stroke-width="1.5" id="played"/><path id="cursor" d="M0 0V48" stroke="#f6cf89" stroke-width="3"/></svg>
+   <input id="seek" aria-label="播放位置" type="range" min="0" max="90.154" step="0.01" value="0">
+  </div>
+  <span id="duration">1:30</span>
+  <button id="replay" aria-label="从头播放" title="从头播放"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7" aria-hidden="true"><path d="M4 11a8 8 0 1 1 3 7M4 4v7h7"/></svg></button>
+  <div class="volume" role="group" aria-label="播放音量">
+   <button type="button" id="mute" aria-label="静音" title="静音">
+    <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+     <path d="M3 9h4l5-4v14l-5-4H3z"/><path id="soundWaves" d="M16 9q3 3 0 6M19 6q5 6 0 12"/>
+    </svg>
+   </button>
+   <button type="button" class="step" id="quieter" aria-label="音量降低5%" title="音量降低5%">−</button>
+   <input id="volume" type="range" min="0" max="100" step="1" value="100" aria-label="音量">
+   <button type="button" class="step" id="louder" aria-label="音量提高5%" title="音量提高5%">＋</button>
+   <output id="volumeReadout" for="volume">100%</output>
+  </div>
+ </div>
+ <p id="volumeHint" role="status" hidden>使用此浏览器时，请用设备上的音量键调节音量。</p>
+
+ <p id="issue" role="alert" hidden>音频加载失败。请刷新页面，或通过<a href="https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0">演奏视频</a>收听。</p>
+ <div class="cues" id="cues" aria-label="从精彩片段开始播放"></div>
+</section>
+<p class="caption">座位图按指挥与乐器解说版视频的演奏记录每秒更新24次。力度指示表示指挥要求的音量相对于演奏基准的变化，播放器的音量可单独调节。<br>物理模拟在制作时完成。这里直接使用公开视频中的AAC音轨，没有再次压缩。浏览器负责让图示与声音同步。</p>
+<aside class="compare"><strong>对比两种音源</strong><p>我们在Windows上用Microsoft GS Wavetable Synth播放同一份乐谱导出的MIDI。GS版约在第0.08秒起音，上方的物理建模版约在第3.48秒起音，两个版本的速度也有差别。</p>
+<a class="gs" target="_blank" rel="noopener" href="Promenade-Ravel-Windows-GS.mp3">聆听GS版</a><a href="Promenade-Ravel-Windows-GS.mp3" download>下载MP3 · 48 kHz 立体声 · 320 kbps</a></aside>
+<section id="score" class="chapter">
+<div class="eyebrow"><i></i>01　 /　 乐谱</div>
+<h2>同一个音符，每位乐手的演奏都有细微差别</h2>
+<div class="scoregrid">
+ <div><p>乐谱标明了音高、时值、力度和奏法。虚拟指挥先定下每一拍的时刻，各位乐手再决定何时吸气、何时运弓。</p>
+ <p>开头的五拍子和六拍子交替出现。第1小节从视频的第3.500秒开始，第2小节从第6.475秒开始。每拍的时长随乐曲缓慢变化，最后两拍之间的间隔拉长到约0.88秒。</p></div>
+ <div class="paper">
+  <div class="line"><strong>指挥安排的节拍间隔</strong><small>宽度表示时长</small></div>
+  <svg id="ruler" viewBox="0 0 400 148" role="img" aria-label="第1、2、24小节中各拍之间的间隔。临近结尾时，间隔逐渐拉长。"></svg>
+  <p class="fignote">三个小节使用相同的时间刻度。结尾处色块变宽，正是指挥放慢节奏、蓄势收尾的地方。</p>
+ </div>
+</div>
+<div class="process"><div><em>01</em><b>乐谱</b><p>全曲24小节、139拍。把同时开始的音符归在一起，1,665个音符共对应183个起音时刻。</p></div><div><em>02</em><b>指挥</b><p>指挥决定每一拍的时刻和力度变化。两拍之间的音符也按这条时间线安排。</p></div><div><em>03</em><b>68位乐手</b><p>每位乐手的反应速度、气息长短、音准习惯和颤音都有细微差别。</p></div><div><em>04</em><b>乐器与听众</b><p>先计算琴弦和空气柱的振动，再根据座位安排左右声道的位置，叠加音乐厅的反射声。</p></div></div>
+</section>
+<section class="chapter" id="model">
+ <div class="eyebrow"><i></i>02　 /　 物理建模</div>
+ <h2>声音来自哪里的振动？</h2>
+ <p class="intro">这次演奏没有使用单音录音。我们以极短的时间步长，计算乐器内部的力与压力如何相互作用。切换图示并点击播放，就能从最容易听清这件乐器的地方开始欣赏。</p>
+ <div class="tabs" role="group" aria-label="选择乐器模型" id="tabs"></div>
+ <div class="lab">
+   <div class="diagram">
+    <div class="line"><span class="en" id="figid"></span><small>原理示意图</small></div>
+    <svg viewBox="0 0 440 248" id="diagram" role="img"></svg>
+    <div class="line"><strong id="engineRate"></strong><small id="rateNote"></small></div>
+   </div>
+   <div class="lesson">
+    <h3 id="lessonTitle"></h3>
+    <div id="lessonBody"></div>
+    <button class="hear" id="hear"></button>
+   </div>
+ </div>
+ <details>
+ <summary>模拟的计算频率和音频的48 kHz有什么关系？</summary>
+ <div><p>48 kHz音频的左右声道每秒各存储48,000个采样值。在相邻两次采样之间，铜管和木管模型更新4次，第一小提琴的琴弦与琴马更新16次，其他弦乐模型更新2次。</p>
+ <p>这样就能细致地追踪接触状态和压力的快速变化。输出时先滤除过高的频率，再转换到48 kHz。更新次数表示模型计算乐器内部状态的频率，录音品质还取决于许多其他因素。</p></div>
+ </details>
+</section>
+<section class="chapter" id="meter">
+ <div class="eyebrow"><i></i>03　 /　 频谱</div>
+ <h2>最高的峰就是听到的音高吗？</h2>
+ <p class="intro">我们截取了开场小号独奏中的0.35秒。最强的频率成分是782.6 Hz，而人耳判断音高的重要线索之一是基频，它只有前者的一半，即391.3 Hz。</p>
+ <div class="spectrum">
+ <div class="line"><strong>开场小号的频谱</strong><span>0:03.600 – 0:03.950</span></div>
+ <svg id="fft" role="img" aria-label="公开音频的快速傅里叶变换（FFT）。基频为391.3 Hz，最强的峰是782.6 Hz的第二谐波。"></svg>
+ <div id="peaks" class="chips" role="group" aria-label="查看各次谐波"></div>
+ <div class="line fftinfo"><div id="peakInfo" aria-live="polite"></div><button id="trumpet" class="hear">▶　播放开场独奏</button></div>
+ </div>
+ <p class="caption">选择谐波按钮可查看它在图中的位置和相对振幅。播放时保留整个乐团的声音。</p>
+ <details><summary>为什么容易把音高判断成高一个八度？</summary>
+ <div><p>基频为391.3 Hz时，一个周期约为2.56毫秒。如果只看第二谐波，波形重复所需的时间只有一半。判断音高时，还要看其他峰是否相隔约391 Hz，以及整个波形多久重复一次。</p>
+ <p>我们以48 kHz解码公开的MP4音轨，取左右声道的平均值。对16,800个采样值去除均值、加汉宁窗，再补零进行262,144点的快速傅里叶变换（FFT）。纵轴是以最高峰为0 dB的相对振幅。图中每5 Hz取一个最大值。测量结果包含音乐厅反射和AAC压缩的影响。</p></div></details>
+</section>
+<section class="chapter" id="source">
+ <div class="eyebrow"><i></i>04　 /　 演奏资料</div>
+ <h2>演奏与资料</h2>
+ <p class="intro">这里播放的是《图画展览会》的第一首《漫步》，以1929年出版的拉威尔管弦乐版为底本。图中的68位乐手和计算设置只对应这首开场曲。全套15首乐曲的编制和模型会随乐曲变化。</p>
+ <details><summary>整套作品是怎样演奏的？</summary><div>
+ <p>第一首中，我们细致地计算了12位第一小提琴手的弓弦接触。从第二首起，弦乐统一采用96 kHz的模型，可以表现震弓和音高之间的平滑过渡。木管和铜管在连奏时会把管内的振动延续到下一个音。</p>
+ <p>打击乐器等还用到衰减振动和噪声。钟琴的声音由多个频率成分合成，各自以不同的速度衰减。鞭声则是在短促的噪声中混入逐渐衰减的振动。整套作品的模型都简化了乐器复杂的三维形状，重点近似计算对声音影响较大的振动和能量损耗。</p>
+ <p>除了从乐谱转录的音高和时值，我们还对速度、换气、运弓和各乐器的音量平衡做了艺术处理。仅凭公开的MIDI文件无法重现这次演奏的全部细节。</p>
+ </div></details>
+ <div class="resources">
+ <a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.zh-CN.md">物理音源详解与视频<span>↗</span></a>
+ <a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/TRANSCRIPTION.zh-CN.md">底本与乐谱转录方法<span>↗</span></a>
+ <a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/README.zh-CN.md">全15首乐谱与MIDI<span>↗</span></a>
+ </div>
+ <p class="credits">作曲　莫杰斯特·穆索尔斯基　/　配器　莫里斯·拉威尔<br>乐谱转录　sidodtv　/　演奏　日向小镇虚拟管弦乐团　/　音乐会画面　MiniMax H3（GenAPI）<br>本解说和乐谱转录数据采用 <a href="https://github.com/sidodtv/public-music-score/blob/main/LICENSE">CC BY 4.0</a> 许可协议发布。演奏音频和视频不在授权范围内。</p>
+</section>
+<script type="application/json" id="words">
+{
+  "player": "{instrument}第{n}位乐手",
+  "mute": "静音",
+  "unmute": "取消静音",
+  "play": "播放演奏",
+  "pause": "暂停",
+  "separator": "、",
+  "before": "演奏前",
+  "after": "演奏结束",
+  "silence": "开头约3.5秒没有声音。最先亮起的是小号首席。",
+  "rest": "下一个音之前的短暂休止。",
+  "fade": "乐手停下后，请听一听音乐厅里留下的余音。",
+  "bar": "第{bar}小节",
+  "position": "第{bar}小节　{beat} / {meter} 拍",
+  "waiting": "等待第一个音",
+  "decay": "音乐厅的余韵",
+  "pluck": "低音提琴拨弦　第{n} / 8 次",
+  "diagram": "{name}示意图　{title}",
+  "hear": "播放{part}",
+  "fundamental": "基频",
+  "harmonic": "第{n}谐波",
+  "family": {
+    "vn": "第一小提琴",
+    "v2": "第二小提琴",
+    "va": "中提琴",
+    "vc": "大提琴",
+    "cb": "低音提琴",
+    "fl": "长笛",
+    "pi": "短笛",
+    "ob": "双簧管",
+    "cl": "单簧管",
+    "bcl": "低音单簧管",
+    "bn": "大管",
+    "bnx": "低音大管",
+    "hn": "圆号",
+    "tp": "小号",
+    "tb": "长号",
+    "tu": "大号"
+  },
+  "scenes": [
+    "小号独奏",
+    "小号独奏",
+    "铜管回应",
+    "铜管回应",
+    "小号独奏",
+    "铜管回应",
+    "小号独奏",
+    "铜管回应",
+    "弦乐接过主题",
+    "低音弦乐拨奏",
+    "弦乐主题",
+    "木管与弦乐对话",
+    "短笛加入",
+    "木管与低音弦乐",
+    "木管旋律",
+    "双簧管与低音弦乐",
+    "轻声交接",
+    "弦乐与木管合奏",
+    "圆号与弦乐",
+    "小提琴双音",
+    "小提琴双音",
+    "铜管与大管",
+    "渐入全奏",
+    "结尾的蓄势"
+  ],
+  "chapters": [
+    "小号独奏",
+    "铜管回应",
+    "42位弦乐手",
+    "八次拨弦",
+    "双音",
+    "尾声与余韵"
+  ],
+  "models": [
+    {
+      "name": "铜管",
+      "title": "嘴唇与空气如何相互作用",
+      "rate": "每秒192,000次",
+      "foot": "小号、圆号等",
+      "part": "小号独奏",
+      "text": [
+        "口腔与号嘴之间的压力差让双唇间的缝隙不断开合。模型分别计算穿过缝隙的气流和嘴唇运动时推动的空气。",
+        "压力波在管内传播，返回时又带动双唇振动。模型还计算嘴唇的质量、弹性以及闭合时的接触，让起音产生细微的波动。",
+        "即使按下活塞或移动滑管，管内的振动也会延续。请留意一个音过渡到下一个音的瞬间。"
+      ],
+      "labels": [
+        "嘴唇",
+        "管内共鸣",
+        "喇叭口",
+        "气流",
+        "返回的压力波"
+      ],
+      "key": "铜管乐器"
+    },
+    {
+      "name": "木管",
+      "title": "气流与簧片如何发声",
+      "rate": "每秒192,000次",
+      "foot": "气流与空气柱的振动",
+      "part": "木管进入的段落",
+      "text": [
+        "演奏长笛和短笛时，一股薄薄的气流要经过一小段时间才抵达吹孔边缘。管内的压力变化使气流偏转，声音得以持续。",
+        "单簧管靠一片簧片振动，双簧管和大管则有两片相对的簧片。簧片开口的大小决定进入管内的空气量。",
+        "手指开闭音孔时，空气柱的共鸣条件随之改变。连奏时，前一个音的振动会延续到后一个音。"
+      ],
+      "labels": [
+        "气流",
+        "单簧片",
+        "双簧片",
+        "吹孔边缘"
+      ],
+      "key": "木管乐器"
+    },
+    {
+      "name": "运弓",
+      "title": "弓毛带动琴弦，琴弦又滑脱",
+      "rate": "每秒768,000次",
+      "foot": "12位第一小提琴手",
+      "part": "第20小节的双音",
+      "text": [
+        "涂有松香的弓毛先拉动琴弦，等到静摩擦力无法再维持接触，琴弦就会滑脱。我们沿弓毛的宽度设置多个接触点，追踪滑动速度和摩擦产生的热量。",
+        "琴弦带动琴马，琴马又反过来对弦施力。模型用674种振动模态来近似琴身的共鸣，每种模态都有各自的频率和衰减速度。",
+        "在第20和第21小节，小提琴同时拉响两根弦后，马上转到高音。指腹在较低的弦上多停留约92毫秒，以免余音与下一个音重叠。"
+      ],
+      "labels": [
+        "琴弦",
+        "运弓方向",
+        "琴马",
+        "琴身振动"
+      ],
+      "key": "弓弦乐器"
+    },
+    {
+      "name": "拨弦",
+      "title": "从拨弦前的形状开始",
+      "rate": "每秒96,000次",
+      "foot": "低音提琴等弦乐器模型",
+      "part": "八次拨弦",
+      "text": [
+        "第10小节中，低音提琴在六拍内拨弦八次。手指把弦拉成三角形，顶点就是手指接触的位置。松指的瞬间，琴弦的初速度为零。",
+        "弦的弯折处分出两列方向相反的波，到达两端后再反射回来。模型计算波在往返时损失的能量，以及不同频率下传播速度的差异。",
+        "短促的拨弦声过后，低沉的共鸣仍在延续。试着听听木管的声音何时从低音上方浮现。"
+      ],
+      "labels": [
+        "松指位置",
+        "松指前一刻",
+        "向两侧传播的波"
+      ],
+      "key": "拨弦"
+    },
+    {
+      "name": "音乐厅",
+      "title": "墙面反射的声音如何叠加",
+      "rate": "最初的62毫秒",
+      "foot": "早期反射与后期混响的分界",
+      "part": "最后的和弦与余韵",
+      "text": [
+        "观众听到的既有乐器传来的直达声，也有墙壁和天花板送回的反射声。乐手的座位和乐器组别会影响声音到达左右耳的时间和强度。",
+        "我们计算了虚拟音乐厅对一个短促声音的响应，再通过卷积将它作用到乐器的声音上。最初62毫秒内的早期反射与随后的混响可以分别调节。",
+        "最后一个和弦结束时，请留意座位图上的亮点。亮点熄灭后仍能听见短暂的余音，那就是乐手停下后留在音乐厅里的回响。"
+      ],
+      "labels": [
+        "乐器",
+        "听众",
+        "直达声",
+        "天花板反射",
+        "多次反射"
+      ],
+      "key": "音乐厅"
+    }
+  ]
+}
+</script>
+</main>
+<footer><div class="wrap line"><span>日向小镇虚拟管弦乐团</span><a href="https://hinatown.com/">hinatown.com ↗</a></div></footer>
+<audio id="audio" preload="metadata" src="promenade.m4a"></audio>
+<script src="performance.js"></script>
+<script src="guide.js"></script>
+</body>
+</html>

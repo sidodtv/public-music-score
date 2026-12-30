@@ -2,7 +2,7 @@
 
 [English](SOUND.md) · [日本語](SOUND.ja.md) · [简体中文](SOUND.zh-CN.md)
 
-**[演奏を聴きながら、68人の座席図と物理音源の仕組みを見る](https://sidodtv.github.io/public-music-score/)**
+**[演奏を聴きながら、68人の座席図と物理音源の仕組みを見る](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source)**
 
 [WindowsのMicrosoft GS Wavetable Synthによる比較用演奏 · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3) · [MP3をダウンロード](https://raw.githubusercontent.com/sidodtv/public-music-score/main/docs/Promenade-Ravel-Windows-GS.mp3)
 

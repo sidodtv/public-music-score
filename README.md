@@ -18,7 +18,7 @@ Turn on sound in the player to hear the orchestra.
 
 The HinaTown Virtual Orchestra performs the opening 24 bars using physical modeling instruments we built. We created the concert footage with MiniMax H3 through GenAPI.
 
-**[Listen with the 68-player seating chart and explore the physical models](https://sidodtv.github.io/public-music-score/en.html)**
+**[Listen with the 68-player seating chart and explore the physical models](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source-en)**
 
 [Compare with Microsoft GS Wavetable Synth on Windows · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3)
 

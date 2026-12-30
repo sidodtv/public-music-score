@@ -8,7 +8,7 @@
 
 **演奏视频　《图画展览会》漫步 I** · 1:30 · 24 fps
 
-**[边听演奏边查看68名乐手的座位与物理建模图解](https://sidodtv.github.io/public-music-score/zh-CN.html)**
+**[边听演奏边查看68名乐手的座位与物理建模图解](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source-zh-cn)**
 
 [对比聆听 Windows 上的 Microsoft GS Wavetable Synth 演奏 · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3)
 

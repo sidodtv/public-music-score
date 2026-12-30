@@ -2,7 +2,7 @@
 
 [English](SOUND.md) · [日本語](SOUND.ja.md) · [简体中文](SOUND.zh-CN.md)
 
-**[Listen with the 68-player seating chart and explore the physical models](https://sidodtv.github.io/public-music-score/en.html)**
+**[Listen with the 68-player seating chart and explore the physical models](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source-en)**
 
 [Compare with Microsoft GS Wavetable Synth on Windows · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3) · [Download MP3](https://raw.githubusercontent.com/sidodtv/public-music-score/main/docs/Promenade-Ravel-Windows-GS.mp3)
 

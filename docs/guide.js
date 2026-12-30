@@ -256,7 +256,7 @@ async function selectLanguage(link,push){
   }
   if(current!==request)return;
   const page=new DOMParser().parseFromString(pages.get(lang),'text/html');
-  const replace=['header','main','footer','meta[name=description]'];
+  const replace=['header','main','footer','meta[name=description]','link[rel=canonical]'];
   if(page.documentElement.lang!==lang||!page.querySelector('#words')||
     !replace.every(s=>page.querySelector(s)))throw Error('Invalid translation');
   const details=Array.from(document.querySelectorAll('main details'),d=>d.open);
@@ -284,7 +284,7 @@ document.addEventListener('click',event=>{
  selectLanguage(link,true);
 });
 window.addEventListener('popstate',()=>{
- const path=location.pathname.replace(/index\.html$/,'');
+ const path=location.pathname.replace(/\.html$/,'');
  const link=Array.from(document.querySelectorAll('.languages a')).find(a=>a.pathname===path);
  if(link)selectLanguage(link,false);
 });
