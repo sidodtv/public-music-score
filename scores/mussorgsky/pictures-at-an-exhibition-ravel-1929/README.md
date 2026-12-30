@@ -10,7 +10,9 @@
 
 **[Listen with the 68-player seating chart and explore the physical models](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source-en)**
 
-[Production notes for the complete suite](PRODUCTION.md) · How we checked the score, traced unexpected sounds and synchronized eight double bass plucks with the film.
+[Illustrated production notes for the complete suite](https://sidodtv.github.io/public-music-score/production-notes-en) · [Markdown](PRODUCTION.md)
+
+Listen to the performance and explore eight figures showing how we checked the score, traced unexpected sounds and synchronized eight double bass plucks with the film.
 
 [Compare with Microsoft GS Wavetable Synth on Windows · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3)
 
