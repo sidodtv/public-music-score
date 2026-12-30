@@ -10,7 +10,9 @@
 
 **[边听演奏边查看68名乐手的座位与物理建模图解](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source-zh-cn)**
 
-[全曲制作笔记](PRODUCTION.zh-CN.md) · 从核对原谱、排查异常音，到让低音提琴的八次拨弦动作与声音同步。
+[全曲制作笔记图解版](https://sidodtv.github.io/public-music-score/production-notes-zh-cn) · [Markdown 版](PRODUCTION.zh-CN.md)
+
+边听演奏边看八幅图解和视频静帧，了解怎样核对原谱、排查异常音，以及让低音提琴的八次拨弦动作与声音同步。
 
 [对比聆听 Windows 上的 Microsoft GS Wavetable Synth 演奏 · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3)
 

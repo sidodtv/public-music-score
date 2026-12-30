@@ -10,7 +10,9 @@
 
 **[演奏を聴きながら、68人の座席図と物理音源の仕組みを見る](https://sidodtv.github.io/public-music-score/physical-calculation-sound-source)**
 
-[全曲の制作ノート　楽譜の一音から映像の一コマまで](PRODUCTION.ja.md)　原譜の読み直し、異音の切り分け、弦をはじく指と音を合わせた実例を紹介します。
+[全曲の制作ノート　楽譜の一音から映像の一コマまで](https://sidodtv.github.io/public-music-score/production-notes) · [Markdown版](PRODUCTION.ja.md)
+
+演奏を聴きながら、8つの図解と本編のコマで、原譜の照合、異音の切り分け、指と音を合わせる方法をたどれます。
 
 [WindowsのMicrosoft GS Wavetable Synthによる比較用演奏 · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3)
 

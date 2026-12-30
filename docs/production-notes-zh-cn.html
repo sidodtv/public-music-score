@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图画展览会 · 图解版制作笔记 | Public Music Score</title>
+<meta name="description" content="从谱上的一个音，到画面中的一帧。 日向小镇虚拟管弦乐团 · 穆索尔斯基作曲　拉威尔配器">
+<meta property="og:title" content="图画展览会 · 图解版制作笔记">
+<meta property="og:image" content="https://sidodtv.github.io/public-music-score/production-cover.webp">
+<meta name="theme-color" content="#092e2b">
+<link rel="canonical" href="https://sidodtv.github.io/public-music-score/production-notes-zh-cn">
+<link rel="alternate" hreflang="ja" href="https://sidodtv.github.io/public-music-score/production-notes"><link rel="alternate" hreflang="en" href="https://sidodtv.github.io/public-music-score/production-notes-en"><link rel="alternate" hreflang="zh-CN" href="https://sidodtv.github.io/public-music-score/production-notes-zh-cn">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23163736'/%3E%3Cpath d='M8 16v8m6-14v20M20 6v28m6-21v14m6-10v6' stroke='%23f5cf83' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="production.css">
+<script src="performance.js" defer></script><script src="production.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<marker id="to" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#147066"/></marker>
+<marker id="return" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#a0562d"/></marker></defs></svg>
+<a class="skip" href="#opening">阅读正文</a>
+<header><div class="wrap line"><a class="brand" href="https://github.com/sidodtv/public-music-score/blob/main/README.zh-CN.md"><svg viewBox="0 0 34 32" aria-hidden="true"><path d="M2 12v8m6-14v20M14 2v28m6-23v18m6-15v12m6-8v4" stroke="currentColor" stroke-width="2.6"/></svg>Public Music Score</a><a class="other" href="physical-calculation-sound-source-zh-cn">物理建模音源详解 ↗</a>
+<nav aria-label="语言" class="languages"><a lang="ja" hreflang="ja" href="production-notes">日本語</a><a lang="en" hreflang="en" href="production-notes-en">English</a><a lang="zh-CN" hreflang="zh-CN" href="production-notes-zh-cn" aria-current="page">简体中文</a></nav></div></header>
+<div class="hero">
+<img src="production-cover.webp" alt="金色灯光下的音乐厅，指挥面向乐团挥起指挥棒的版画风格插画" fetchpriority="high">
+<div class="wrap">
+<div class="over">穆索尔斯基作曲　拉威尔配器</div>
+<h1>图画展览会<span>制作笔记</span></h1>
+<p>从谱上的一个音，到画面中的一帧。</p>
+<a class="jump" href="#opening">阅读正文 <span>↓</span></a>
+</div></div>
+<div class="transport">
+<div class="wrap line">
+<button id="play" aria-label="播放演奏" data-play="播放演奏" data-pause="暂停"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4L21 12 7 20Z"/></svg></button>
+<div class="name"><b>漫步 I</b><small>日向小镇虚拟管弦乐团</small></div>
+<time id="time">0:00</time>
+<label class="seek"><svg viewBox="0 0 840 48" preserveAspectRatio="none" aria-hidden="true"><path id="wave" d="M1 22.80v2.40M3 22.80v2.40M5 22.80v2.40M7 22.80v2.40M9 22.80v2.40M11 22.80v2.40M13 22.80v2.40M15 22.80v2.40M17 22.80v2.40M19 22.80v2.40M21 22.80v2.40M23 22.80v2.40M25 22.80v2.40M27 22.80v2.40M29 22.80v2.40M31 22.80v2.40M33 17.84v12.32M35 17.84v12.32M37 17.84v12.32M39 18.94v10.12M41 18.50v11.00M43 17.84v12.32M45 16.96v14.08M47 16.30v15.40M49 17.84v12.32M51 17.62v12.76M53 16.52v14.96M55 16.08v15.84M57 15.86v16.28M59 16.52v14.96M61 17.40v13.20M63 18.06v11.88M65 17.18v13.64M67 16.74v14.52M69 16.08v15.84M71 16.96v14.08M73 15.20v17.60M75 15.86v16.28M77 16.08v15.84M79 16.52v14.96M81 16.52v14.96M83 17.40v13.20M85 17.18v13.64M87 17.62v12.76M89 18.94v10.12M91 18.94v10.12M93 19.82v8.36M95 14.10v19.80M97 14.54v18.92M99 15.20v17.60M101 14.54v18.92M103 14.76v18.48M105 13.00v22.00M107 13.00v22.00M109 12.34v23.32M111 14.54v18.92M113 13.22v21.56M115 14.76v18.48M117 14.54v18.92M119 14.54v18.92M121 14.54v18.92M123 14.98v18.04M125 13.88v20.24M127 14.32v19.36M129 13.88v20.24M131 13.44v21.12M133 13.88v20.24M135 11.90v24.20M137 12.34v23.32M139 14.76v18.48M141 15.42v17.16M143 17.40v13.20M145 16.74v14.52M147 16.08v15.84M149 16.74v14.52M151 17.62v12.76M153 17.84v12.32M155 19.16v9.68M157 18.50v11.00M159 18.50v11.00M161 18.94v10.12M163 17.40v13.20M165 17.18v13.64M167 17.84v12.32M169 16.74v14.52M171 16.96v14.08M173 19.16v9.68M175 18.50v11.00M177 16.96v14.08M179 17.40v13.20M181 17.62v12.76M183 18.50v11.00M185 18.28v11.44M187 16.96v14.08M189 17.40v13.20M191 17.62v12.76M193 17.18v13.64M195 16.30v15.40M197 12.34v23.32M199 13.88v20.24M201 14.76v18.48M203 13.22v21.56M205 13.66v20.68M207 14.98v18.04M209 15.20v17.60M211 16.30v15.40M213 18.94v10.12M215 18.94v10.12M217 17.84v12.32M219 17.18v13.64M221 16.96v14.08M223 16.52v14.96M225 16.08v15.84M227 16.08v15.84M229 16.08v15.84M231 15.64v16.72M233 15.64v16.72M235 16.74v14.52M237 16.30v15.40M239 15.64v16.72M241 17.18v13.64M243 17.62v12.76M245 19.38v9.24M247 17.40v13.20M249 17.40v13.20M251 17.18v13.64M253 16.96v14.08M255 17.62v12.76M257 16.96v14.08M259 14.54v18.92M261 15.42v17.16M263 16.30v15.40M265 14.10v19.80M267 16.52v14.96M269 15.64v16.72M271 16.74v14.52M273 16.96v14.08M275 18.94v10.12M277 18.94v10.12M279 19.82v8.36M281 17.84v12.32M283 16.74v14.52M285 16.74v14.52M287 17.18v13.64M289 18.06v11.88M291 18.50v11.00M293 17.18v13.64M295 17.62v12.76M297 17.84v12.32M299 16.74v14.52M301 17.84v12.32M303 16.08v15.84M305 16.30v15.40M307 17.40v13.20M309 17.18v13.64M311 15.64v16.72M313 15.86v16.28M315 16.08v15.84M317 13.44v21.12M319 12.34v23.32M321 15.64v16.72M323 16.08v15.84M325 14.10v19.80M327 12.56v22.88M329 14.76v18.48M331 11.46v25.08M333 12.56v22.88M335 14.76v18.48M337 14.54v18.92M339 16.96v14.08M341 14.54v18.92M343 13.66v20.68M345 14.54v18.92M347 16.30v15.40M349 17.18v13.64M351 17.18v13.64M353 16.74v14.52M355 16.52v14.96M357 17.62v12.76M359 15.86v16.28M361 16.52v14.96M363 18.06v11.88M365 17.62v12.76M367 18.06v11.88M369 16.52v14.96M371 18.06v11.88M373 19.38v9.24M375 16.52v14.96M377 16.52v14.96M379 16.74v14.52M381 16.30v15.40M383 15.86v16.28M385 15.20v17.60M387 14.54v18.92M389 14.10v19.80M391 15.64v16.72M393 15.42v17.16M395 14.76v18.48M397 14.32v19.36M399 13.22v21.56M401 13.66v20.68M403 14.10v19.80M405 12.78v22.44M407 14.54v18.92M409 14.76v18.48M411 14.54v18.92M413 12.78v22.44M415 13.00v22.00M417 13.44v21.12M419 13.22v21.56M421 14.10v19.80M423 14.10v19.80M425 15.64v16.72M427 15.42v17.16M429 15.64v16.72M431 15.86v16.28M433 16.08v15.84M435 16.96v14.08M437 17.40v13.20M439 16.30v15.40M441 16.30v15.40M443 16.74v14.52M445 15.42v17.16M447 15.64v16.72M449 17.40v13.20M451 15.64v16.72M453 16.52v14.96M455 16.74v14.52M457 17.40v13.20M459 18.72v10.56M461 19.82v8.36M463 18.72v10.56M465 18.94v10.12M467 19.38v9.24M469 18.94v10.12M471 20.26v7.48M473 18.06v11.88M475 18.06v11.88M477 18.72v10.56M479 18.50v11.00M481 18.28v11.44M483 18.94v10.12M485 18.50v11.00M487 19.60v8.80M489 19.82v8.36M491 20.04v7.92M493 20.92v6.16M495 19.38v9.24M497 19.16v9.68M499 20.04v7.92M501 20.70v6.60M503 20.48v7.04M505 21.58v4.84M507 20.26v7.48M509 20.26v7.48M511 20.70v6.60M513 20.70v6.60M515 20.92v6.16M517 21.80v4.40M519 20.04v7.92M521 20.48v7.04M523 21.36v5.28M525 21.14v5.72M527 20.70v6.60M529 20.70v6.60M531 20.26v7.48M533 20.70v6.60M535 20.92v6.16M537 20.48v7.04M539 20.92v6.16M541 21.36v5.28M543 19.82v8.36M545 19.38v9.24M547 20.04v7.92M549 19.38v9.24M551 19.38v9.24M553 19.82v8.36M555 19.60v8.80M557 20.04v7.92M559 17.84v12.32M561 17.84v12.32M563 18.94v10.12M565 18.28v11.44M567 18.28v11.44M569 19.38v9.24M571 19.38v9.24M573 17.40v13.20M575 18.28v11.44M577 18.06v11.88M579 18.28v11.44M581 17.84v12.32M583 17.84v12.32M585 16.52v14.96M587 15.20v17.60M589 15.42v17.16M591 15.42v17.16M593 15.86v16.28M595 16.30v15.40M597 16.08v15.84M599 14.98v18.04M601 16.96v14.08M603 15.42v17.16M605 15.64v16.72M607 16.30v15.40M609 14.10v19.80M611 12.56v22.88M613 13.88v20.24M615 14.98v18.04M617 15.20v17.60M619 14.98v18.04M621 15.64v16.72M623 14.32v19.36M625 13.00v22.00M627 14.54v18.92M629 14.76v18.48M631 13.66v20.68M633 15.42v17.16M635 13.00v22.00M637 13.22v21.56M639 14.54v18.92M641 11.46v25.08M643 13.88v20.24M645 14.54v18.92M647 13.88v20.24M649 13.88v20.24M651 14.76v18.48M653 15.20v17.60M655 13.66v20.68M657 13.00v22.00M659 13.88v20.24M661 15.64v16.72M663 16.96v14.08M665 17.40v13.20M667 17.84v12.32M669 18.72v10.56M671 13.66v20.68M673 13.88v20.24M675 13.88v20.24M677 13.88v20.24M679 14.76v18.48M681 15.86v16.28M683 14.32v19.36M685 13.44v21.12M687 14.32v19.36M689 13.66v20.68M691 14.10v19.80M693 13.66v20.68M695 13.22v21.56M697 13.00v22.00M699 12.34v23.32M701 13.22v21.56M703 15.42v17.16M705 13.00v22.00M707 10.58v26.84M709 13.66v20.68M711 12.34v23.32M713 11.24v25.52M715 9.26v29.48M717 11.90v24.20M719 12.78v22.44M721 12.12v23.76M723 12.56v22.88M725 11.90v24.20M727 11.02v25.96M729 13.44v21.12M731 11.68v24.64M733 9.48v29.04M735 12.12v23.76M737 12.78v22.44M739 13.00v22.00M741 11.90v24.20M743 11.02v25.96M745 13.66v20.68M747 12.56v22.88M749 12.78v22.44M751 8.16v31.68M753 7.06v33.88M755 7.50v33.00M757 9.92v28.16M759 9.26v29.48M761 10.36v27.28M763 7.94v32.12M765 7.72v32.56M767 5.08v37.84M769 9.04v29.92M771 8.60v30.80M773 11.68v24.64M775 9.70v28.60M777 8.38v31.24M779 8.60v30.80M781 9.04v29.92M783 4.86v38.28M785 6.18v35.64M787 5.96v36.08M789 7.94v32.12M791 4.20v39.60M793 3.54v40.92M795 7.28v33.44M797 5.08v37.84M799 5.08v37.84M801 2.00v44.00M803 8.38v31.24M805 14.10v19.80M807 8.82v30.36M809 5.96v36.08M811 6.18v35.64M813 11.02v25.96M815 18.50v11.00M817 20.48v7.04M819 21.36v5.28M821 22.46v3.08M823 22.80v2.40M825 22.80v2.40M827 22.80v2.40M829 22.80v2.40M831 22.80v2.40M833 22.80v2.40M835 22.80v2.40M837 22.80v2.40M839 22.80v2.40"/>
+<clipPath id="progress"><rect id="meter" width="0" height="48"/></clipPath><use href="#wave" clip-path="url(#progress)"/></svg>
+<input id="seek" aria-label="播放位置" type="range" min="0" max="90.16" value="0" step="0.01"></label>
+<time id="total">1:30</time>
+<div class="volume"><button type="button" id="mute" aria-label="静音" data-mute="静音" data-unmute="取消静音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9H7L12 5V19L7 15H3ZM16 8Q20 12 16 16M19 5Q26 12 19 19"/></svg></button><input id="volume" type="range" min="0" max="100" value="70" aria-label="音量"></div>
+<audio id="music" src="promenade.m4a" preload="metadata"></audio>
+</div><a id="failure" hidden href="promenade.m4a">无法播放。打开音频文件</a></div>
+<main class="wrap layout">
+<aside><details id="contents" open><summary>目录</summary><nav aria-label="目录"><a href="#trace"><span>01</span>从乐谱到画面</a><a href="#proof"><span>02</span>回到原谱核对</a><a href="#tempo"><span>03</span>拍点与起音</a><a href="#release"><span>04</span>排查异常声音</a><a href="#models"><span>05</span>模拟乐器的发声</a><a href="#spectrum"><span>06</span>辨认基频与谐波</a><a href="#motion"><span>07</span>测量演奏动作</a><a href="#seats"><span>08</span>制作解说画面</a><a href="#archive"><span>09</span>为下一部作品留档</a></nav></details>
+<a class="back" href="#top">↑　返回顶部</a></aside>
+<article>
+<div id="opening"><p>试着在录音的频谱上找一找《漫步 I》开头的小号音。最高的峰在约783 Hz处。按乐谱换算，这个音的频率却只有约391 Hz，恰好是一半。小号手吹错音了吗？</p>
+<p>原来，这个音里最强的成分是第二谐波。录谱时我们也遇到过类似的疑问。数据中连续两行完全相同，仔细看原谱，却确实能找到两个符头。</p>
+<p>日向小镇虚拟管弦乐团演奏了穆索尔斯基作曲、拉威尔配器的《图画展览会》全曲。下面结合具体小节和检查记录，讲讲我们<strong>怎样发现疑点，又怎样判断该改哪里</strong>。</p>
+</div>
+<section id="trace"><h2><small>01</small>从乐谱、演奏数据和画面中找到同一个音</h2>
+<p>请看<a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/README.zh-CN.md">《漫步 I》指挥与乐器解说版</a>的 <strong>00:33.65</strong> 附近。木管进入时，低音提琴在下方拨弦8次。我们可以从几份不同的资料里找到这8个音。</p><figure class="dark plucks"><figcaption><span>FIG. 01</span><strong>第10小节的8次拨弦</strong><button type="button" class="cue" data-at="33.4"><span>▶</span> 从这里听　0:33.40</button></figcaption>
+<div class="marks"><b style="left:7.317%">1</b><b style="left:15.854%">2</b><b style="left:24.390%">3</b><b style="left:41.463%">4</b><b style="left:50.000%">5</b><b style="left:58.537%">6</b><b style="left:75.610%">7</b><b style="left:92.683%">8</b></div><p>数字表示拨弦顺序。播放时，每个标记都在演奏数据指定的起音时刻亮起。</p></figure>
+<table>
+<thead>
+<tr>
+<th>想查什么</th>
+<th>去哪里查</th>
+<th>核对线索</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="想查什么">这段音乐写在谱上哪里？</td>
+<td data-label="去哪里查"><a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/review/SourceMap.csv">小节与原谱页码对照表</a></td>
+<td data-label="核对线索">第01段第10小节，印刷第2页、PDF第3页的最下一行。</td>
+</tr>
+<tr>
+<td data-label="想查什么">低音提琴奏了哪些音？</td>
+<td data-label="去哪里查"><a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/Events.csv">音符明细表</a></td>
+<td data-label="核对线索">表头算第1行。在第337至454行筛选乐器代码 <code>k</code>。第3个音在原谱上记作降D，实音对应MIDI音符编号37。</td>
+</tr>
+<tr>
+<td data-label="想查什么">什么时候发声？</td>
+<td data-label="去哪里查"><a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/01.json">第01段演奏数据</a></td>
+<td data-label="核对线索">从段落开头到这一小节的起点共100个八分音符。根据指挥给出的拍点和开头的停顿换算成秒。</td>
+</tr>
+<tr>
+<td data-label="想查什么">手指什么时候动？</td>
+<td data-label="去哪里查"><a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.zh-CN.md">演奏画面与测量方法</a></td>
+<td data-label="核对线索">以琴弦为参照，逐帧跟踪手指沿拨弦方向移动的速度。</td>
+</tr>
+</tbody>
+</table>
+<p>如果发现画面有问题时只记下时间，一改速度就得重新找那个音。我们还会记下段落、小节、小节内的位置、乐器、声部和音符序号。再附上视频版本和时间，改版后仍然能回到同一处。</p>
+<p>本项目的CSV以每小节开头为起音位置的零点，JSON则以每段开头为零点。CSV第4列的数值是段内小节号，查对照表时要和段落编号一起使用。</p>
+</section><section id="proof"><h2><small>02</small>机器发现差异，再回到原谱判断</h2>
+<p>拉威尔配器的管弦乐版于1929年出版。录谱采用的是 Boosey &amp; Hawkes 的重印本，版号为 <strong>B. &amp; H. 17841</strong>，未注明重印年份。<a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/TRANSCRIPTION.zh-CN.md">底本资料</a>记录了版号、PDF页码与印刷页码的对应关系以及文件校验值。打开另一版本时，同一小节可能已经换了页。</p><figure class=""><figcaption><span>FIG. 02</span><strong>与乐谱识别结果有差异的2,386组</strong></figcaption>
+<div class="ratio"><div><b>421</b> 修改</div><div>沿用原读法 <b>1,965</b></div></div><div class="split"><i style="width:17.645%"></i></div><p>图中为第一次校对的结果，另行修改的124组未计入。</p></figure>
+<p>我们从五线谱中读出各声部，按实音录入，再从谱面图像中独立检测符头，按乐器和小节逐组比较。光学乐谱识别（OMR）帮助我们找到需要复查的地方。即使符头高度一致，时值、临时变音记号的作用范围、延音线、声部归属和同一高度的符头数量仍可能有误。</p>
+<table>
+<thead>
+<tr>
+<th>校对记录</th>
+<th>回看原谱的发现</th>
+<th>处理结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="校对记录"><a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/review/Review-2386.csv">971</a>　全曲第491小节，中提琴</td>
+<td data-label="回看原谱的发现">拨弦和弦里，同一高度的两个符头彼此相接。我们认为还原号对两者都有效。</td>
+<td data-label="处理结果">在<a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/10.json">第10段</a>的 <code>notes</code> 中，从1开始数，第1,691项和第1,692项各记一个A音，MIDI音符编号均为69。</td>
+</tr>
+<tr>
+<td data-label="校对记录"><a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/review/Review-2386.csv">177</a>　全曲第99小节，定音鼓</td>
+<td data-label="回看原谱的发现">降号没有再次标出。我们查看了前面的定音指示，还参考了演奏同一音型的其他声部。</td>
+<td data-label="处理结果">保留降E，同时注明还有其他解读的可能。</td>
+</tr>
+</tbody>
+</table>
+<p>在<a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/review/Review-2386.json">最初有差异的2,386组</a>中，我们修改了421组，另有1,965组沿用原来的读法。加上相关段落等处的124组，共修改545组。<a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/review/Optical.csv">再次比对</a>时，8,194组中仍有2,351组存在差异。仅凭这些数字无法推算录谱准确率。把每次判断的依据记下来，其他人就能用不同的方法复核。</p>
+<h3>动手查一查重合的音符</h3>
+<p>在本篇笔记所在的目录中运行下面的示例。程序从开头24小节中取出乐器、起音位置、时值和实音音高这4个字段，按它们的组合计数。</p>
+<pre><code class="language-python">import json
+from collections import Counter
+from pathlib import Path
+
+notes = json.loads(Path(&quot;data/01.json&quot;).read_text(encoding=&quot;utf-8&quot;))[&quot;notes&quot;]
+counts = Counter((n[2], n[0], n[1], n[4]) for n in notes)
+print(len(notes), len(counts), sum(c - 1 for c in counts.values()))
+# 1665 1612 53
+</code></pre>
+<p>如果把4个字段都相同的行合并，就会丢掉53条记录。其中有些音来自齐奏同一音高的不同声部。校对时，先比较<strong>每种组合出现了几次</strong>，再检查数量不同的地方涉及哪些声部和奏法。汇总<a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/review/Verification.csv">全部15段的核验记录</a>，共有40,346行音符数据。将延音线连接的12条后续记录与前音合并后，实际起音40,334次。处理延音线和检查重复记录要分开进行。</p>
+</section><section id="tempo"><h2><small>03</small>分清指挥的速度、乐手的反应和乐器的起音</h2>
+<p>《漫步 I》前两个小节依次是5拍和6拍。第2小节的开头在JSON中位于位置10，按四分音符计是经过了5拍，在单曲视频中则是约6.475秒。这三种记法指的是同一时刻。</p><figure class=""><figcaption><span>FIG. 03</span><strong>第1至第24小节的速度</strong><button type="button" class="cue" data-at="82.62"><span>▶</span> 从这里听　1:22.62</button></figcaption>
+<svg class="tempo" viewBox="0 0 690 158" aria-hidden="true">
+<path d="M40 30H660M40 70H660M40 110H660" stroke="#c3c8b9" stroke-dasharray="4 3"/>
+<path d="M40 128 L40.00,28.56 44.42,28.33 48.83,28.17 53.24,28.18 57.65,28.41 62.06,28.87 66.48,29.47 70.92,30.16 75.37,30.85 79.84,31.37 84.32,31.59 88.80,31.45 93.29,31.22 97.76,31.09 102.23,31.21 106.71,31.62 111.20,32.27 115.70,33.00 120.21,33.69 124.74,34.21 129.29,34.35 133.84,33.95 138.37,32.97 142.89,31.72 147.38,30.48 151.84,29.42 156.27,28.62 160.69,28.07 165.10,27.73 169.50,27.60 173.89,27.65 178.29,27.85 182.69,28.14 187.10,28.47 191.51,28.87 195.94,29.44 200.37,30.29 204.83,31.44 209.31,32.79 213.82,34.12 218.36,35.26 222.93,36.05 227.52,36.33 232.11,35.90 236.70,34.77 241.26,33.33 245.78,31.80 250.27,30.29 254.72,28.85 259.15,27.54 263.54,26.48 267.91,25.84 272.27,25.66 276.63,25.90 280.99,26.43 285.36,27.14 289.74,27.89 294.14,28.56 298.56,29.14 302.99,29.63 307.43,30.04 311.88,30.44 316.34,30.18 320.79,29.49 325.23,28.32 329.64,26.60 334.02,24.38 338.34,21.87 342.62,19.81 346.85,18.57 351.06,18.29 355.26,18.96 359.48,20.38 363.72,22.21 368.01,23.94 372.32,25.36 376.67,26.45 381.04,27.31 385.43,28.09 389.84,28.93 394.26,30.02 398.71,31.44 403.19,33.16 407.71,35.09 412.28,37.06 416.89,38.84 421.55,40.11 426.23,40.65 430.93,40.32 435.62,39.02 440.28,36.80 444.88,33.90 449.42,30.99 453.89,28.42 458.31,26.32 462.68,24.70 467.01,23.48 471.32,22.54 475.61,21.81 479.88,21.24 484.14,20.79 488.39,20.45 492.64,20.16 496.88,19.91 501.12,19.70 505.35,19.58 509.58,19.58 513.80,19.74 518.04,20.05 522.27,20.47 526.52,20.89 530.77,21.31 535.04,21.74 539.31,22.17 543.59,22.65 547.88,23.17 552.18,23.76 556.50,24.45 560.83,25.18 565.17,25.84 569.53,26.32 573.90,25.80 578.25,24.47 582.58,22.61 586.87,20.63 591.12,19.09 595.34,18.72 599.55,20.42 603.80,25.08 608.14,30.00 612.59,35.11 617.16,40.38 621.85,45.81 626.68,51.37 631.66,56.99 636.80,62.56 642.12,67.93 647.61,94.27 654.16,77.62V128Z" fill="#cfe1d6"/><polyline points="40.00,28.56 44.42,28.33 48.83,28.17 53.24,28.18 57.65,28.41 62.06,28.87 66.48,29.47 70.92,30.16 75.37,30.85 79.84,31.37 84.32,31.59 88.80,31.45 93.29,31.22 97.76,31.09 102.23,31.21 106.71,31.62 111.20,32.27 115.70,33.00 120.21,33.69 124.74,34.21 129.29,34.35 133.84,33.95 138.37,32.97 142.89,31.72 147.38,30.48 151.84,29.42 156.27,28.62 160.69,28.07 165.10,27.73 169.50,27.60 173.89,27.65 178.29,27.85 182.69,28.14 187.10,28.47 191.51,28.87 195.94,29.44 200.37,30.29 204.83,31.44 209.31,32.79 213.82,34.12 218.36,35.26 222.93,36.05 227.52,36.33 232.11,35.90 236.70,34.77 241.26,33.33 245.78,31.80 250.27,30.29 254.72,28.85 259.15,27.54 263.54,26.48 267.91,25.84 272.27,25.66 276.63,25.90 280.99,26.43 285.36,27.14 289.74,27.89 294.14,28.56 298.56,29.14 302.99,29.63 307.43,30.04 311.88,30.44 316.34,30.18 320.79,29.49 325.23,28.32 329.64,26.60 334.02,24.38 338.34,21.87 342.62,19.81 346.85,18.57 351.06,18.29 355.26,18.96 359.48,20.38 363.72,22.21 368.01,23.94 372.32,25.36 376.67,26.45 381.04,27.31 385.43,28.09 389.84,28.93 394.26,30.02 398.71,31.44 403.19,33.16 407.71,35.09 412.28,37.06 416.89,38.84 421.55,40.11 426.23,40.65 430.93,40.32 435.62,39.02 440.28,36.80 444.88,33.90 449.42,30.99 453.89,28.42 458.31,26.32 462.68,24.70 467.01,23.48 471.32,22.54 475.61,21.81 479.88,21.24 484.14,20.79 488.39,20.45 492.64,20.16 496.88,19.91 501.12,19.70 505.35,19.58 509.58,19.58 513.80,19.74 518.04,20.05 522.27,20.47 526.52,20.89 530.77,21.31 535.04,21.74 539.31,22.17 543.59,22.65 547.88,23.17 552.18,23.76 556.50,24.45 560.83,25.18 565.17,25.84 569.53,26.32 573.90,25.80 578.25,24.47 582.58,22.61 586.87,20.63 591.12,19.09 595.34,18.72 599.55,20.42 603.80,25.08 608.14,30.00 612.59,35.11 617.16,40.38 621.85,45.81 626.68,51.37 631.66,56.99 636.80,62.56 642.12,67.93 647.61,94.27 654.16,77.62" fill="none" stroke="#125e59" stroke-width="3"/>
+<text x="4" y="36">100</text><text x="10" y="76">80</text><text x="10" y="116">60</text>
+<text x="40" y="150">0:03.5</text><text x="660" y="150" text-anchor="end">1:27.1</text>
+<text x="660" y="16" text-anchor="end">BPM</text><path id="needle" stroke="#b55d2c" stroke-width="3" d="M40 16V128"/></svg><p>横轴为演奏时间。根据相邻拍点的间隔，计算每分钟的四分音符数。</p></figure>
+<ul>
+<li><strong>指挥</strong>确定全体乐手共用的拍点。速度变化较大时，要留意整个乐句里相邻两拍的间隔。第24小节收尾时，最后两拍的间隔拉长到约0.88秒。要听出这一处放慢的效果，还得把前后的几拍连起来听。</li>
+<li><strong>乐手</strong>会比共同拍点稍早或稍晚做出反应，也需要时间准备换弓或换气。先核对68个座位的分工和换乐器安排，避免同一个人同时吹两件管乐器。</li>
+<li><strong>乐器</strong>从演奏动作开始到发出清晰的声音需要一点时间。手指开始移动、刚能听见声音、音量达到峰值，这三个时刻要分别记录。</li>
+</ul>
+<p>如果节奏听起来一顿一顿的，先去掉个人差异，只听共同的拍点。若拍点流畅，就逐一恢复乐手的反应和乐器的起音过程。这样可以先找出不连贯从哪一步开始，再决定是否调整全曲速度。</p>
+</section><section id="release"><h2><small>04</small>听到异响，逐个排查乐手</h2>
+<p>试作时，合奏中有时传来一声刺耳的尖响，有时听起来像某位乐手突然奏出了一个低音。我们取同一小段，在全体合奏、一个声部和一位乐手之间切换，从起音前一直听到余音消退。藏在合奏里的声音，单独听一位乐手时可能立刻就能分辨出来。</p><figure class=""><figcaption><span>FIG. 04</span><strong>振动如何经琴码传到琴身</strong><button type="button" class="cue" data-at="68.54"><span>▶</span> 从这里听　1:08.54</button></figcaption>
+<svg class="model" viewBox="0 0 440 248" aria-hidden="true"><g fill="none" stroke="#173a32" stroke-width="2" stroke-linejoin="round"><path d="M17 169Q219 122 420 169L416 202Q209 235 20 202Z" fill="#ce824f" opacity=".47"/><path d="M18 169Q220 122 420 169"/><path d="M293 150L303 85H323L340 151H324L315 123L308 151Z" fill="#c68d44"/><path stroke-width="3" d="M20 90H396M42 90L192 65L312 90"/><path d="M164 18L215 101M187 17L235 95" stroke="#87471c" stroke-width="7"/><path class="flow" d="M132 21L167 81"/><path class="flow" d="M286 95V141"/><path class="back" d="M353 147V91"/><path class="waves" d="M75 183Q105 153 135 183T195 183T255 183T315 183T375 183"/><text x="25" y="78">琴弦</text><text x="28" y="34">运弓方向</text><text x="308" y="74">琴马</text><text x="202" y="237">琴身振动</text></g></svg><p>运弓时琴弦对琴码施力，琴码的运动又反过来影响琴弦。</p></figure>
+<table>
+<thead>
+<tr>
+<th>听到的现象</th>
+<th>先查什么</th>
+<th>接着试什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="听到的现象">只有一人突然奏低了</td>
+<td data-label="先查什么">比较保存的音符、移调后的实音和发给该座位的演奏指示。</td>
+<td data-label="接着试什么">核对原谱中的双音与分奏。若分配正确，再检查按弦位置和换弦的瞬间。</td>
+</tr>
+<tr>
+<td data-label="听到的现象">只有起音粗糙</td>
+<td data-label="先查什么">对比起音前一刻和最初2秒。短音要与下一个音的起音分开。</td>
+<td data-label="接着试什么">逐项改变弓毛接触琴弦的先后顺序、弓速和弓压。管乐器则尝试改变舌头离开的时刻和气压。</td>
+</tr>
+<tr>
+<td data-label="听到的现象">音与音之间像逐个敲键一样断开</td>
+<td data-label="先查什么">对比过渡前后的振幅、周期和谐波的连续性。</td>
+<td data-label="接着试什么">检查手指的移动、运弓方向，以及弦或管内气柱的余振如何延续到下一个音。</td>
+</tr>
+<tr>
+<td data-label="听到的现象">声音显得遥远，几个音糊在一起</td>
+<td data-label="先查什么">在同一位置切换直达声和加入音乐厅效果的声音。</td>
+<td data-label="接着试什么">若直达声已经模糊，检查乐器的衰减。若加入音乐厅效果后才出现，分开检查早期反射和后期混响。</td>
+</tr>
+</tbody>
+</table>
+<h3>听起来提前出现的降B</h3>
+<p>在单曲版 <strong>01:08.54 和 01:12.00</strong> 附近，也就是第20、21小节，第一小提琴同时奏出A弦上的降B和E弦上的G。约0.29秒后，转到高八度的降B。先前那个低音降B的第二谐波，恰好与下一个高音降B同频。如果前一个音的余振太强，就像下一个音提前响了。</p>
+<p>我们让按双音的两根手指随同一只手腕运动。减轻A弦上的按弦压力后，让指腹继续轻触琴弦约92毫秒，抑制余振。<strong>怎样结束前一个音</strong>，和怎样开始下一个音同样重要。这段接触时间是针对这处双音选定的。</p>
+</section><section id="models"><h2><small>05</small>按乐器选择要模拟的物理过程</h2>
+<p>这次演奏使用自行开发的物理建模音源，发声过程没有用到乐器的单音录音。比较不同的模型设置时，我们固定音符、演奏者、起音时刻、试听区间和播放音量。</p><figure class=""><figcaption><span>FIG. 05</span><strong>铜管乐器中的压力反馈</strong><button type="button" class="cue" data-at="3.48"><span>▶</span> 从这里听　0:03.48</button></figcaption>
+<svg class="model" viewBox="0 0 440 248" aria-hidden="true"><g fill="none" stroke="#173a32" stroke-width="2" stroke-linejoin="round"><path fill="#e9ac8a" d="M10 54 Q70 40 128 94 L142 116 Q105 98 10 91Z M10 196Q77 205 137 134L143 126 Q82 151 10 158Z"/><path class="metal" d="M120 60Q155 68 192 96H312Q365 94 412 48 M120 184Q155 176 192 148H312Q365 150 412 196"/><path d="M170 119Q207 89 250 119T332 119T410 119" stroke="#b16b29"/><path class="flow" d="M25 121H160"/><path class="flow" d="M216 121H292"/><path class="flow" d="M377 131H320"/><path class="back" d="M334 161Q237 220 151 152"/><text x="20" y="37">嘴唇</text><text x="193" y="66">管内共鸣</text><text x="356" y="28">喇叭口</text><text x="12" y="144">气流</text><text x="191" y="224">返回的压力波</text></g></svg><p>双唇产生的压力变化沿管内传播，返回的波又会推动双唇。</p></figure>
+<table>
+<thead>
+<tr>
+<th>对象</th>
+<th>这次模拟的过程</th>
+<th>调整时重点听什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="对象">《漫步 I》的12位第一小提琴手</td>
+<td data-label="这次模拟的过程">弓毛与琴弦的摩擦、左手与琴弦的接触、弦和琴码之间双向传递的力。弦与琴码的相互作用每秒计算768,000次，琴身的响应由674个振动模态表示。</td>
+<td data-label="调整时重点听什么">起弓时的摩擦声、换弦、音与音的衔接，以及抬指后的衰减。</td>
+</tr>
+<tr>
+<td data-label="对象">同一段中的其他弦乐器</td>
+<td data-label="这次模拟的过程">合奏用模型每秒计算96,000次。模拟拨弦时，先把弦拉成拨动时的形状，再从静止状态释放。</td>
+<td data-label="调整时重点听什么">弓奏长音的起音与拨弦瞬间有什么不同。</td>
+</tr>
+<tr>
+<td data-label="对象">木管与铜管</td>
+<td data-label="这次模拟的过程">每秒计算192,000次。根据乐器的不同，分别模拟吹孔边缘的气流、单簧片和双簧片的运动，或铜管演奏者的双唇与管内气压的相互作用。</td>
+<td data-label="调整时重点听什么">弱吹能否顺利发声，强吹会不会跳到意外的泛音，连奏时音量会不会突然下陷。</td>
+</tr>
+<tr>
+<td data-label="对象">打击乐器、竖琴等</td>
+<td data-label="这次模拟的过程">用敲击或拨弦动作配合各频率成分不同的衰减速度，近似模拟发声过程。</td>
+<td data-label="调整时重点听什么">最初的冲击声与随后余音之间的平衡。</td>
+</tr>
+</tbody>
+</table>
+<p>表中的计算次数是各模型内部的更新频率。最终混音母带为48 kHz、24位立体声。制作开头的《漫步》时，我们将音乐厅最初62毫秒的反射与之后的混响分开调整，分别听声音的清晰度和余韵。</p>
+</section><section id="spectrum"><h2><small>06</small>把频谱峰值与波形周期对照起来</h2>
+<figure class="dark"><figcaption><span>FIG. 06</span><strong>开头小号音的谐波</strong><button type="button" class="cue" data-at="3.48"><span>▶</span> 从这里听　0:03.48</button></figcaption>
+<img width="1040" alt="开头小号的频谱。约783 Hz处的第二谐波比约391 Hz处的基频成分更强。" src="production-spectrum.svg"><p>取自3.600至3.950秒的实测数据。从左到右依次是基频、第二谐波和更高次谐波。</p></figure><p>回到开头的小号。我们以48 kHz解码单曲版MP4，截取3.600至3.950秒之间的0.35秒。将左右声道取平均并加上汉宁窗后，测得基频约为391.3 Hz，最强的成分约为782.6 Hz。按以下顺序检查，可以减少误判一个八度的情况。</p>
+<ol>
+<li>根据乐谱上的实音，估计基频应落在哪个范围。</li>
+<li>看最强峰的频率是基频的几倍，再看其他谐波之间是否也有相同的间距。</li>
+<li>复制一份波形，每次稍作平移，与原波形比较重合程度，寻找可能的周期。391.3 Hz对应的周期约为2.56毫秒。</li>
+<li>将起音、稳定段、过渡到下一个音的部分和衰减段分开分析，逐段对照听感。</li>
+</ol>
+<p>检查音与音的衔接时，用短窗跟踪随时间发生的变化。测低音的音高时，也要用能容纳多个周期的长窗。合奏中可能有别的乐器正在奏同一个音高，有条件时应再检查单个乐手的直达声。上图取自发布的视频，包含音乐厅混响和音频压缩的影响。</p>
+</section><section id="motion"><h2><small>07</small>数一数画面里的演奏动作，再核对时刻</h2>
+<p>音乐会画面通过 GenAPI 调用 MiniMax H3 制作。生成时，我们指定了乐器、演奏姿势、要拍到哪只手、镜头方向和运动方式。随后对照乐谱查看成片中的指法和长号滑管的运动，对选定的镜头做了进一步编辑。</p><figure class="dark"><figcaption><span>FIG. 07</span><strong>第一次拨弦前后各两帧</strong><button type="button" class="cue" data-at="33.4"><span>▶</span> 从这里听　0:33.40</button></figcaption>
+<div class="stills"><button type="button" data-still="806" aria-pressed="false"><img loading="lazy" width="768" height="432" alt="" src="bass-806.webp"><span>前2帧 · 806</span></button><button type="button" data-still="808" aria-pressed="true"><img loading="lazy" width="768" height="432" alt="" src="bass-808.webp"><span>起音帧 · 808</span></button><button type="button" data-still="810" aria-pressed="false"><img loading="lazy" width="768" height="432" alt="" src="bass-810.webp"><span>后2帧 · 810</span></button></div><img class="detail" alt="第一次拨弦前后各两帧" width="768" height="432" loading="lazy" src="bass-808.webp"><p>静帧取自演奏视频。逐张选择，对比手指与琴弦的相对位置。</p></figure>
+<p>以<strong>低音提琴的8次拨弦</strong>为例，我们在每个起音时刻前后各查3帧，以琴弦为参照，找出手指沿拨弦方向移动最快的时刻。24 fps下，每帧约为41.7毫秒。在完成的镜头里，这8次动作的速度峰值与演奏数据中起音时刻的最大偏差约为17.7毫秒。这项测量只覆盖这8次动作的时间。手指有没有正确接触琴弦、其他乐手的指法是否准确，还需要另行检查。</p>
+<p>下次使用这个方法时，一个观测到的动作最多只和一个音配对。没有对应动作的音和多出来的动作都要计数。看小号和圆号时，留意哪根手指按下、哪根手指松开。看长号时，检查滑管移动的方向和最终到达的位置。铜管乐手有时可以用相同的指法改变音高，如果每个音都安排一次手指动作，反而显得不自然。</p>
+<p>看全景时，先核对人数、各类乐器的座位、乐器长度和相邻镜头中位置的连续性。测量轮廓细节有助于找出疑似模糊的画面。淡出和背景虚化也会让数值降低，所以还要放大前后几帧中的脸、手和谱架再作判断。</p>
+</section><section id="seats"><h2><small>08</small>解说画面要分清演奏指示和实际测量</h2>
+<p>全曲解说版在画面上叠加了指挥给出的速度和力度、68个座位的演奏状态、乐器示意图和声音频谱。每种显示都有各自的依据。</p><figure class="dark stage"><figcaption><span>FIG. 08</span><strong>正在演奏的座位和揉弦、颤音</strong><button type="button" class="cue" data-at="33.4"><span>▶</span> 从这里听　0:33.40</button></figcaption>
+<svg viewBox="20 2 573 236" role="img" aria-label="正在演奏的座位和揉弦、颤音">
+<path d="M28 163Q305 278 580 163M28 98Q305 213 580 98M70 46Q305 132 546 46" stroke="#375851" fill="none"/>
+<g id="desks"><g class="strings" transform="translate(142 208)"><title>第一小提琴 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(113 202)"><title>第一小提琴 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(84 194)"><title>第一小提琴 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(55 186)"><title>第一小提琴 4</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(158 181)"><title>第一小提琴 5</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(133 181)"><title>第一小提琴 6</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(104 175)"><title>第一小提琴 7</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(75 167)"><title>第一小提琴 8</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(173 161)"><title>第一小提琴 9</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(149 158)"><title>第一小提琴 10</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(122 154)"><title>第一小提琴 11</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(93 147)"><title>第一小提琴 12</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(252 204)"><title>第二小提琴 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(223 202)"><title>第二小提琴 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(195 201)"><title>第二小提琴 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(169 202)"><title>第二小提琴 4</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(243 179)"><title>第二小提琴 5</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(214 176)"><title>第二小提琴 6</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(190 178)"><title>第二小提琴 7</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(242 155)"><title>第二小提琴 8</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(213 152)"><title>第二小提琴 9</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(188 143)"><title>第二小提琴 10</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(319 200)"><title>中提琴 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(348 199)"><title>中提琴 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(377 197)"><title>中提琴 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(406 195)"><title>中提琴 4</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(333 172)"><title>中提琴 5</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(362 171)"><title>中提琴 6</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(391 169)"><title>中提琴 7</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(419 164)"><title>中提琴 8</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(430 211)"><title>大提琴 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(459 206)"><title>大提琴 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(488 201)"><title>大提琴 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(517 194)"><title>大提琴 4</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(435 182)"><title>大提琴 5</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(463 176)"><title>大提琴 6</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(492 171)"><title>大提琴 7</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(510 110)"><title>低音提琴 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(539 103)"><title>低音提琴 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(568 94)"><title>低音提琴 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(516 75)"><title>低音提琴 4</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="strings" transform="translate(545 68)"><title>低音提琴 5</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(290 134)"><title>长笛 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(265 133)"><title>长笛 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(240 131)"><title>长笛 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(215 128)"><title>长笛 4</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(179 120)"><title>短笛 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(333 134)"><title>双簧管 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(358 133)"><title>双簧管 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(383 131)"><title>双簧管 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(281 103)"><title>单簧管 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(256 102)"><title>单簧管 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(231 100)"><title>单簧管 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(309 95)"><title>低音单簧管 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(363 99)"><title>大管 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(388 97)"><title>大管 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="woods" transform="translate(425 89)"><title>低音大管 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(207 63)"><title>圆号 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(182 60)"><title>圆号 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(157 56)"><title>圆号 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(132 51)"><title>圆号 4</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(322 47)"><title>小号 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(347 46)"><title>小号 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(372 44)"><title>小号 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(411 35)"><title>长号 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(436 32)"><title>长号 2</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(461 28)"><title>长号 3</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g><g class="brass" transform="translate(503 24)"><title>大号 1</title><circle r="8.8"/><path d="M0 -6L5 0 0 6 -5 0Z"/></g></g></svg><div class="legend">演奏中 <b id="count">0</b> / 68
+<span>弦乐</span><span>木管</span><span>铜管</span></div><p>座位图随《漫步 I》的演奏指示变化。空心圆表示休止，菱形表示颤音或揉弦。</p></figure>
+<ul>
+<li><strong>指挥与座位图</strong>采用保存的演奏指示。乐手休止时，即使音乐厅里还有余音，对应的座位灯也会熄灭。</li>
+<li><strong>示意图</strong>用来解释乐器怎样发声。全曲共准备了22种图，随演奏进程安排了144条解说。</li>
+<li><strong>频谱</strong>取自实际的立体声音频。以每帧画面的中心时刻为准，使用8,192个采样点的汉宁窗，对左右声道的功率谱取平均。一次显示涵盖约171毫秒的声音，难以据此判断指尖接触琴弦的确切时刻。</li>
+</ul>
+<p>全曲版画面为1920 × 1080，帧率为24 fps，时长33分48.75秒。全片48,690帧，其中演奏部分占48,402帧。我们将演奏部分每一帧里68个座位的亮灯状态与演奏指示逐一对照，累计核对3,291,336次，全部一致。这项检查针对座位图。背景画面中乐手的实际动作，还要用上一节的方法单独检查。</p>
+<p>为了让原版和解说版保留相同的声音，合成画面后，我们直接复制了原来的AAC音频流。重新打开导出的MP4，确认95,099个音频包的内容和时间信息全部一致。</p>
+</section><section id="archive"><h2><small>09</small>为下一部作品保留哪些资料</h2>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>应当保留的资料</th>
+<th>日后可以回答的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="阶段">录谱</td>
+<td data-label="应当保留的资料">底本版本、校验值、页码对照表、重合音符的数量、校对依据和存疑处。</td>
+<td data-label="日后可以回答的问题">应该复查原谱的读法，还是数据转换过程？</td>
+</tr>
+<tr>
+<td data-label="阶段">演奏</td>
+<td data-label="应当保留的资料">速度与力度、座位与换乐器安排、指法、弓段分配、模型版本、调音表和随机种子。</td>
+<td data-label="日后可以回答的问题">能否在相同条件下重新计算，只比较改动的项目？</td>
+</tr>
+<tr>
+<td data-label="阶段">音质评估</td>
+<td data-label="应当保留的资料">单个乐手的直达声、各声部音轨、含混响的合奏、试听时刻和测量条件。</td>
+<td data-label="日后可以回答的问题">从哪一步开始能听出异常？</td>
+</tr>
+<tr>
+<td data-label="阶段">画面</td>
+<td data-label="应当保留的资料">无文字的母版、镜头表、起音与观测动作的时刻、解说依据和章节边界。</td>
+<td data-label="日后可以回答的问题">还有哪些动作没核实？改变速度后应该从哪里重新剪辑？</td>
+</tr>
+<tr>
+<td data-label="阶段">发布</td>
+<td data-label="应当保留的资料">各版的识别信息、署名、检查结果和发布链接。</td>
+<td data-label="日后可以回答的问题">观众看到的版本与受检版本是否相同？</td>
+</tr>
+</tbody>
+</table>
+<p>最后，换到原制作目录以外的位置，重新生成一小段试奏。我们在同一台电脑的独立环境中重新编译了保存下来的音源，计算了一段合奏和一个小提琴按弦音。两个WAV文件都与保存时的版本逐字节一致。换用其他CPU或编译器时，舍入结果可能有差异，这时可以比较起音时刻、音高、谐波和衰减。</p>
+</section>
+<div class="more"><span>延伸阅读</span><a href="physical-calculation-sound-source-zh-cn">边听演奏边了解乐器的发声原理　→</a>
+<a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/README.zh-CN.md">演奏视频 ↗</a><a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/PRODUCTION.zh-CN.md">Markdown 原文 ↗</a></div>
+<div class="credit"><p><a href="https://github.com/sidodtv/public-music-score">制作与撰文　sidodtv</a> · <a href="https://github.com/sidodtv/public-music-score/blob/main/LICENSE">本文许可协议　CC BY 4.0</a> · <a href="https://github.com/sidodtv/public-music-score/blob/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/README.zh-CN.md">返回作品页</a></p>
+<p>本文的许可协议不涵盖链接中的演奏音频和视频。本仓库未收录物理建模音源程序及整套演奏参数。</p>
+<p>封面插画由AI生成，静帧取自演奏视频。</p></div>
+</article></main>
+<footer><div class="wrap line"><span>日向小镇虚拟管弦乐团</span><a href="#top">返回顶部 ↑</a></div></footer>
+</body></html>
