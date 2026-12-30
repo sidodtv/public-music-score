@@ -1,0 +1,17 @@
+# Public Music Score
+
+[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
+作品名を選ぶと、各曲のファイル、底本、校正記録が開きます。右端のリンクからは全曲版をダウンロードできます。
+
+| 作曲者 | 作品 | 管弦楽編曲 | 収録数 | 全曲版 |
+|---|---|---|---:|---|
+| モデスト・ムソルグスキー | [展覧会の絵](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/README.ja.md) | モーリス・ラヴェル | 15 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid) |
+
+楽譜を開くときは圧縮MusicXML（.mxl）、演奏をDAWで編集するときはMIDI（.mid）を選んでください。再生設定と採譜上の判断は各作品のページにまとめています。
+
+[作品の追加・修正](CONTRIBUTING.md) · [作品一覧データ](catalog.json) · [全作品をまとめてダウンロード](https://github.com/sidodtv/public-music-score/archive/refs/heads/main.zip)
+
+## ライセンス
+
+このリポジトリで新たに作成した採譜データ、校正記録、解説などは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) で公開しています。sidodtv の表示、作品とライセンスへのリンクを添え、変更した場合はその旨を記してください。適用範囲は提供者が許諾できる権利に限ります。[LICENSE](LICENSE) もご覧ください。
