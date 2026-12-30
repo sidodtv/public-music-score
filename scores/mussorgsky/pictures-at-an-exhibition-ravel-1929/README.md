@@ -4,12 +4,17 @@
 
 [← Collection](../../../README.md)
 
-**Modest Mussorgsky · Maurice Ravel**<br>
-Édition Russe de Musique, 1929, plate B. & H. 17841, pp. 1–128
+**Modest Mussorgsky · Maurice Ravel**
 
 **Full score**　[MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid)
 
 **982 bars · 15 sections · 40,334 attacks.** The orchestral score was transcribed at concert pitch. Repeats are written out, including 22 repeated bars in section 9. The four Promenades are listed where they occur in performance.
+
+**Source** · [IMSLP #78809 · full orchestral score](https://imslp.org/wiki/Pictures_at_an_Exhibition_%28Mussorgsky%2C_Modest%29#IMSLP78809) · [Open the scan on IMSLP](https://imslp.org/wiki/Special:ImagefromIndex/78809)
+
+Ravel’s orchestration appeared in 1929. The copy used here is the undated Boosey & Hawkes reprint, plate B. & H. 17841. PDF page 1 lists the instruments. Printed pages 1–128 correspond to PDF pages 2–129.
+
+We read the parts from the printed staves and encoded them at sounding pitch. A separate notehead detector flagged passages to revisit. [How we transcribed and checked the score](TRANSCRIPTION.md) · [Find any of the 982 bars in the scan](review/SourceMap.csv)
 
 | № | Section | Bars | Attacks | Files |
 |---:|---|---:|---:|---|

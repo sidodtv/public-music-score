@@ -4,12 +4,17 @@
 
 [← 作品一覧](../../../README.ja.md)
 
-**モデスト・ムソルグスキー · モーリス・ラヴェル**<br>
-Édition Russe de Musique, 1929, plate B. & H. 17841, pp. 1–128
+**モデスト・ムソルグスキー · モーリス・ラヴェル**
 
 **全曲版**　[MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid)
 
 **全982小節・15区間・40,334音。** ラヴェルの管弦楽総譜を演奏順に実音で採譜しました。第9曲で繰り返す22小節も展開しています。4つのプロムナードは演奏順に並んでいます。
+
+**底本**　[IMSLP #78809 管弦楽総譜](https://imslp.org/wiki/Pictures_at_an_Exhibition_%28Mussorgsky%2C_Modest%29#IMSLP78809) · [IMSLPでスキャンを開く](https://imslp.org/wiki/Special:ImagefromIndex/78809)
+
+1929年刊のラヴェル管弦楽版を、Boosey & Hawkes の刊年不詳の再版（版番号 B. & H. 17841）で読み取りました。PDFの1ページ目は楽器編成表で、印刷譜の1〜128ページはPDFの2〜129ページに対応します。
+
+各パートを五線から読み取って実音で入力し、別に画像から検出した符頭と比べて、差が出た箇所を原譜に戻って確認しました。[採譜・校正方法と実例](TRANSCRIPTION.ja.md) · [全982小節と原譜の対応表](review/SourceMap.csv)
 
 | № | 曲名 | 小節数 | 発音数 | ファイル |
 |---:|---|---:|---:|---|

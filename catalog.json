@@ -18,7 +18,43 @@
     },
     "credit": "sidodtv",
     "license": "CC-BY-4.0",
-    "source": "Édition Russe de Musique, 1929, plate B. & H. 17841, pp. 1–128",
+    "source": "Éditions Russes de Musique, Paris, 1929. Boosey & Hawkes reprint, New York, undated, plate B. & H. 17841, pp. 1–128. IMSLP #78809.",
+    "source_details": {
+      "label": "IMSLP #78809",
+      "catalog_url": "https://imslp.org/wiki/Pictures_at_an_Exhibition_%28Mussorgsky%2C_Modest%29#IMSLP78809",
+      "access_url": "https://imslp.org/wiki/Special:ImagefromIndex/78809",
+      "edition": {
+        "city": "Paris",
+        "publisher": "Éditions Russes de Musique",
+        "year": 1929
+      },
+      "copy_used": {
+        "city": "New York",
+        "publisher": "Boosey & Hawkes",
+        "date": "undated, after 1947 (IMSLP)",
+        "plate": "B. & H. 17841",
+        "printed_pages": [
+          1,
+          128
+        ]
+      },
+      "pdf": {
+        "pages": 129,
+        "instrumentation_page": 1,
+        "score_pages": [
+          2,
+          129
+        ],
+        "bytes": 11955026,
+        "sha256": "775b52ab30a1776aa5c381545aeead4b38e194658dd170bb2b9a1954111f3b60"
+      },
+      "bar_index": "review/SourceMap.csv",
+      "method": {
+        "en": "TRANSCRIPTION.md",
+        "ja": "TRANSCRIPTION.ja.md",
+        "zh-CN": "TRANSCRIPTION.zh-CN.md"
+      }
+    },
     "files": {
       "MXL": "musicxml/full.mxl",
       "MusicXML": "musicxml/full.musicxml",
