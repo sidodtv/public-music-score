@@ -1,0 +1,249 @@
+:root{--ink:#142e2a;--soft:#53675f;--line:#cdcfc2;--paper:#faf8f0;--dark:#103432;--accent:#935020;--salmon:#ff9f80;--aqua:#83d8cc;--gold:#ffd680;--mincho:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;--mono:"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.9 "Yu Gothic Medium","Yu Gothic","Hiragino Kaku Gothic ProN",Meiryo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px}
+button,input,summary{font:inherit;cursor:pointer;color:inherit}
+button{background:none;border:0;padding:0;line-height:1.5}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #c5772e;outline-offset:4px}
+a:hover,summary:hover{color:var(--accent)}
+button:active{transform:translateY(1px)}
+p,h1,h2,h3{margin:0}
+p+p{margin-top:.75em}
+h1,h2,h3{font-family:var(--mincho);font-feature-settings:"palt";line-height:1.4;letter-spacing:.03em;text-wrap:balance}
+h1{font-size:clamp(37px,4.65vw,59px);line-height:1.19;margin:14px 0 16px}
+h2{font-size:clamp(26px,3vw,37px)}
+h3{font-size:23px}
+small,.caption,.fignote,.credits{font-size:13px;color:var(--soft);line-height:1.8}
+strong,b{font-weight:700}
+.wrap{width:min(1120px,92%);margin:auto}
+.line,.brand,nav,.eyebrow,.key,.transport,.readouts,.tabs,.chips,.resources,.process{display:flex;align-items:center}
+.line,.readouts{justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--line)}
+header .line{min-height:62px}
+.brand{gap:10px;font:600 21px/1.25 Georgia,serif;letter-spacing:-.45px}
+.brand svg{width:30px;color:#a0602f}
+nav{gap:27px;font-size:14px;font-weight:600}
+nav a,.brand,.resources a,.film{text-decoration:none}
+.github{border-left:1px solid var(--line);padding-left:22px;font-family:var(--mono)}
+.hero{display:grid;grid-template-columns:1.04fr 1fr;align-items:center;padding:32px 2px 26px;gap:10px}
+.eyebrow,.en{font-size:12px;font-weight:bold;color:var(--accent);letter-spacing:.13em}
+.en{font:600 11px/1.45 var(--mono);letter-spacing:.17em}
+i{width:23px;height:2px;background:currentColor;margin-right:11px}
+.dek,.intro{line-height:1.86;color:#314942}
+.dek{max-width:540px;font-size:15px}
+svg{display:block}
+.instrument{width:100%;height:auto}
+#listen,.chapter{scroll-margin-top:14px}
+.stage{color:var(--paper);background:radial-gradient(ellipse at 36% 24%,#204744,transparent 70%),#0e302e;border-radius:16px;box-shadow:0 8px 25px #192e2421;padding:24px 32px 0}
+.stageTitle{padding-bottom:12px}
+.stageTitle h2{font-size:29px;margin:4px 0}
+.stageTitle h2 span{font-size:.79em;margin-left:.38em;font-weight:500}
+.stageTitle p{font-size:13px;color:#c0d3cb}
+.stage .en,.film{color:var(--gold)}
+.film{border:1px solid #b89b67;border-radius:28px;padding:6px 16px;font-size:13px;white-space:nowrap}
+.film:hover{background:var(--gold);color:var(--dark)}
+.stageGrid{display:grid;grid-template-columns:1.58fr 1fr;align-items:center;border-block:1px solid #ffffff30;padding:14px 0 16px}
+.floor{padding-right:24px}
+#orchestra{width:100%;max-height:245px}
+.seat{color:var(--family)}
+.seat circle{fill:#153937;stroke:#819e95;stroke-width:1.5}
+.seat.playing circle{fill:currentColor;stroke:currentColor}
+.seat.vibrating .diamond{fill:var(--dark)}
+.seat .diamond{fill:none}
+.strings{--family:var(--salmon)}
+.woods{--family:var(--aqua)}
+.brasses{--family:var(--gold)}
+.key{font-size:12px;justify-content:center;gap:17px;flex-wrap:wrap;color:#e4f0e8;margin-top:4px}
+.key span{display:inline-flex;align-items:center;gap:5px}
+.key span:before{content:"";width:9px;height:9px;background:var(--family);border-radius:50%;display:inline-block;flex:none}
+.key b{font-family:var(--mono);color:var(--family)}
+.key .rest:before{border:1px solid #92ada4}
+.key .vib:before{transform:rotate(45deg);background:#e2eee5;border-radius:0;margin-right:3px;width:8px;height:8px}
+.monitor{border-left:1px solid #ffffff30;padding:8px 0 8px 28px;min-height:220px}
+#barpos{font-weight:600;font-size:13px;color:var(--gold)}
+#beatdots{display:flex;gap:5px}
+#beatdots span{width:13px;height:6px;background:#ffffff35;border-radius:2px}
+#beatdots .here{background:var(--gold)}
+#phrase{font-size:clamp(20px,2vw,26px);margin-top:5px}
+.readouts{padding:13px 0 10px;font-family:var(--mono)}
+.readouts small,.readouts span,#voices{font:12px/1.65 "Yu Gothic",Meiryo,sans-serif;color:#c8dcd3}
+.readouts b{font:500 clamp(23px,2.8vw,34px)/1.3 var(--mono);letter-spacing:-.06em}
+.readouts div>div{white-space:nowrap}
+#voices{font-size:13px;height:6.6em;overflow-y:auto;overflow-wrap:anywhere}
+.transport{gap:16px;font:14px var(--mono);padding:14px 0}
+#play{display:grid;place-items:center;width:48px;height:48px;background:var(--gold);color:#143532;border-radius:50%;flex:none}
+#play:hover{background:#ffe3a1}
+.track{flex:1;min-width:0;position:relative;height:46px}
+.track svg,.track input{position:absolute;inset:0;width:100%;height:100%;margin:0}
+.track input{opacity:0}
+.track:focus-within{outline:1px solid var(--gold);outline-offset:4px}
+#duration,#replay{color:#b6c9c3}
+#replay{padding:3px}
+.volume{display:flex;align-items:center;gap:4px;padding-left:12px;border-left:1px solid #ffffff30}
+.volume button{display:grid;place-items:center;width:34px;height:36px;border-radius:50%;color:#f7e8c5;touch-action:manipulation}
+.volume button:hover:enabled{background:#ffffff16;color:var(--gold)}
+.volume button:disabled{opacity:.38;cursor:default}
+.volume .step{font:22px/1 system-ui,sans-serif}
+#mute{color:var(--gold)}
+#volume{appearance:none;flex:none;width:clamp(88px,10vw,142px);height:36px;margin:0;accent-color:var(--gold);background:linear-gradient(to right,var(--gold) var(--level,100%),#ffffff40 var(--level,100%)) center/100% 4px no-repeat}
+#volume::-webkit-slider-thumb{appearance:none;width:15px;height:15px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px var(--dark)}
+#volume::-moz-range-thumb{width:15px;height:15px;border:0;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px var(--dark)}
+#volumeReadout{min-width:4ch;color:var(--gold);text-align:right}
+#volumeHint{font-size:13px;color:var(--gold);padding-bottom:8px}
+.cues{border-top:1px solid #ffffff30;display:grid;grid-template-columns:repeat(6,1fr)}
+.cues button{padding:12px 3px 16px;text-align:center;border-bottom:3px solid transparent;display:grid;gap:2px;font-size:14px;color:#eef4ef}
+.cues button span{font:13px var(--mono);color:var(--gold)}
+.cues button:hover,.cues button.current{background:#ffffff0d;border-color:var(--gold)}
+#issue{margin-bottom:12px;color:var(--gold)}
+.caption{margin:13px 1px 0}
+.chapter{padding:40px 0;border-bottom:1px solid var(--line)}
+.chapter:last-child{border:0}
+.chapter h2{margin:8px 0 18px}
+.intro{max-width:900px;margin-bottom:20px}
+.scoregrid,.lab{display:grid;grid-template-columns:1fr 1fr;gap:4%;align-items:center}
+.paper,.spectrum{border:1px solid var(--line);border-radius:10px;background:#fffef9}
+.paper{padding:16px 22px}
+.paper strong,.spectrum strong{font-size:16px}
+#ruler{width:100%;margin:4px auto;max-height:166px}
+.process{margin-top:22px;align-items:stretch}
+.process>div{position:relative;flex:1;padding:0 17px;border-left:1px solid var(--line)}
+.process>div:first-child{padding-left:0;border:0}
+.process p{font-size:14px;color:#415950;line-height:1.8;margin-top:5px}
+em{font:italic 19px Georgia;color:var(--accent);margin-right:10px}
+.tabs{gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tabs button,.chips button{font-size:14px;padding:8px 18px;border:1px solid #c1c9bb;border-radius:30px;font-weight:600}
+.tabs button[aria-pressed=true],.chips button[aria-pressed=true],.hear{background:var(--dark);color:white;border-color:var(--dark)}
+.tabs button:hover,.chips button:hover{border-color:var(--dark)}
+.lab{background:#fffef9;border:1px solid var(--line);border-radius:12px;overflow:hidden;align-items:stretch;gap:0}
+.diagram{background:radial-gradient(#cecbbf .8px,transparent .95px) 0 0/16px 16px,#f2efdf;display:flex;flex-direction:column;justify-content:space-between;padding:20px 22px}
+#diagram{width:100%;margin:10px auto;max-height:288px}
+.lesson{padding:24px 26px}
+.lesson h3{margin-bottom:9px}
+.lesson p{font-size:15px;line-height:1.82}
+.hear{display:inline-flex;align-items:center;padding:10px 17px;border-radius:24px;font-size:14px;gap:8px}
+.lesson .hear{margin-top:15px}
+.hear:hover{background:#215754}
+details{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+details>div{margin:10px 0;max-width:920px;font-size:15px}
+summary{font-weight:600;line-height:1.7}
+.spectrum{padding:20px 24px}
+.spectrum .line>span{font:14px var(--mono);color:var(--soft)}
+#fft{width:100%;height:260px;margin:10px 0}
+.chips{gap:6px;flex-wrap:wrap}
+.chips button{font-size:13px;padding:6px 13px}
+.fftinfo{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);flex-wrap:wrap}
+#peakInfo{font-weight:600;font-family:var(--mono),"Yu Gothic",sans-serif}
+.resources{gap:18px;margin:25px 0;flex-wrap:wrap}
+.resources a{display:flex;justify-content:space-between;border-bottom:1px solid #798b81;padding:8px 0;flex:1;font-weight:600;font-size:15px}
+.resources span{color:var(--accent)}
+footer{background:var(--dark);padding:22px 0;color:var(--paper);font-size:14px}
+footer a{color:var(--gold)}
+@media(max-width:960px){
+ .wrap{width:94%}.hero{grid-template-columns:1.15fr 1fr;gap:0}.wide{display:none}
+ .stage{padding:22px 22px 0}.stageGrid{grid-template-columns:1.3fr 1fr}.floor{padding-right:10px}.key{gap:4px 10px}
+ .monitor{padding-left:18px}.readouts{gap:6px}.readouts span{font-size:11px}.process{display:grid;grid-template-columns:1fr 1fr;gap:14px}.process>div:nth-child(odd){border:0;padding-left:0}
+ .scoregrid{gap:18px}.lab{grid-template-columns:.95fr 1.05fr}.diagram,.lesson{padding:16px}
+}
+@media(max-width:740px){
+ .wrap{width:91%}.brand{font-size:17px;gap:6px}.brand svg{width:23px}nav{gap:13px;font-size:13px}nav .github{display:none}header .line{min-height:56px}
+ .hero{padding:23px 0 15px;display:block;position:relative}.hero .art{max-width:345px;margin:4px auto}
+ h1{font-size:clamp(31px,8.5vw,44px);line-height:1.26;margin:10px 0 11px}
+ .eyebrow{font-size:11px;letter-spacing:.07em}
+ .dek,.intro,.scoregrid p,.lesson p{font-size:15px}.stage{padding:18px 15px 0;margin:0 -3px}
+ .stageTitle h2{font-size:23px}.stageTitle h2 span{margin:0 .18em}.stageTitle p{font-size:11px}.stageTitle{align-items:flex-start;flex-wrap:wrap;gap:8px}
+ .film{padding:3px 10px;font-size:11px}.stageGrid{display:flex;flex-direction:column;gap:12px;align-items:stretch;padding:9px 0}
+ .floor{padding:0}.key{gap:3px 9px;font-size:11px}.key span{gap:2px}
+ .monitor{border:0;border-top:1px solid #ffffff30;min-height:0;padding:12px 0 0}
+ #phrase{font-size:21px;margin:4px 0}
+ .readouts{padding:5px 0}.readouts b{font-size:24px}.readouts small,.readouts span{font-size:11px}
+ #voices{font-size:12px;height:6.6em}
+ .transport{gap:9px;padding:7px 0;font-size:12px}.track{height:35px}#play{width:42px;height:42px}#replay svg{width:18px}
+ .transport{flex-wrap:wrap;row-gap:0}
+ .volume{min-width:0;flex:0 0 100%;border:0;padding:0;gap:5px}
+ .volume button{width:42px;height:42px}
+ #volume{width:0;flex:1 1 0px;min-width:0;height:42px}
+ #volumeReadout{font-size:14px}
+ .cues{grid-template-columns:repeat(3,1fr)}.cues button{font-size:13px;padding:8px 1px 7px}.cues button span{font-size:12px}
+ .caption,.credits,.scoregrid .fignote{font-size:12px}.chapter{padding:27px 0}.chapter h2{font-size:25px}
+ .scoregrid,.lab{display:block}.paper{margin-top:16px;padding:14px}.paper .line,.spectrum .line{gap:6px;flex-wrap:wrap}
+ .paper strong,.spectrum strong{font-size:15px}.process{gap:14px}.process>div{padding:0 0 0 13px}.process p{font-size:13px}
+ .tabs button{font-size:13px;padding:7px 12px}.lesson h3{font-size:22px}.diagram{padding:15px}.diagram .line{flex-wrap:wrap;gap:4px}
+ .spectrum{padding:15px 12px}#fft{height:224px}.chips button{padding:6px 11px}.resources{display:grid;gap:10px}footer{font-size:12px}
+}
+@media(max-width:440px){nav{gap:10px}nav a:last-of-type,nav [href="#source"]{display:none}.hero .art{max-width:272px;margin:0 auto}.key{column-gap:7px}
+ .key span:before{width:7px;height:7px}.brand{font-size:16px}.stageTitle h2 span{font-size:17px}}
+@media(max-width:360px){nav a[href="#meter"]{display:none}.readouts b{font-size:20px}.readouts span{font-size:10px}.stageTitle h2{font-size:20px}.stageTitle h2 span{font-size:16px}}
+@media print{#play,.track,#replay,.volume,.cues,.hear,nav{display:none}.stage, .diagram{print-color-adjust:exact}.stage,.lab,.spectrum{break-inside:avoid} .chapter{padding:16px 0}}
+
+#diagram text{fill:var(--ink);stroke:none;font:bold 16px "Yu Gothic",Meiryo,sans-serif}
+#diagram .flow,#diagram .back{stroke:#147066;stroke-width:3;marker-end:url(#to)}
+#diagram .back{stroke:#a0562d;marker-end:url(#return)}
+#diagram .metal{stroke:#b57629;stroke-width:8;stroke-linecap:round}
+#diagram .waves{stroke:#147066;stroke-width:2.5}
+/* The language links stay visible even when the section index wraps. */
+header .line{flex-wrap:wrap;gap:6px 24px;padding-block:8px}
+header .brand{margin-right:auto}
+.languages{display:flex;gap:2px;align-items:center;border-radius:24px;border:1px solid var(--line);padding:3px;font:600 14px/1.3 system-ui,sans-serif}
+.languages a{text-decoration:none;white-space:nowrap;padding:6px 11px;border-radius:20px}
+.languages a[aria-current]{background:var(--dark);color:white}
+.languages a:hover:not([aria-current]){background:#e7ebdf}
+[lang=zh-CN]{--mincho:"Songti SC","Noto Serif SC",SimSun,serif}
+html:lang(zh-CN) body,html:lang(zh-CN) .readouts small,html:lang(zh-CN) #voices{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+html:lang(zh-CN) #diagram text{font-family:"Microsoft YaHei",system-ui,sans-serif}
+html:lang(en){--mincho:Georgia,"Times New Roman",serif}
+html:lang(en) :is(h1,h2,h3){letter-spacing:-.025em;line-height:1.14}
+html:lang(en) h1{font-size:clamp(44px,5vw,66px);line-height:1.02}
+html:lang(en) .dek .wide{display:none}
+html:lang(en) .stageTitle h2{line-height:1.25}
+html:lang(en) .stageTitle h2 span{display:inline-block}
+html:lang(en) .eyebrow{letter-spacing:.07em}
+html:lang(en) #diagram text{font:600 14px Arial,sans-serif}
+html:lang(en) .key{gap:5px 12px}
+html:lang(en) .readouts{gap:6px}
+html:lang(en) .cues button{line-height:1.35;align-content:start;gap:4px}
+html:lang(en) .paper .line,html:lang(en) .spectrum .line,.diagram .line{flex-wrap:wrap;gap:4px 12px}
+html:lang(en) .diagram .line small{line-height:1.45}
+#engineRate,.languages,.diagram .en{white-space:nowrap}
+.compare{font-size:15px;border-top:1px solid var(--line);margin-top:14px;padding-top:12px;line-height:1.7}
+.compare p{color:var(--soft);margin:4px 0 8px}
+.compare a{display:inline-block;font-weight:600;text-underline-offset:3px}
+.compare .gs{margin-inline-end:16px}
+.compare a[download]{max-width:100%}
+@media(max-width:1010px){
+ header .line{gap:6px 14px}
+ nav{gap:14px}
+ nav a.github{display:none}
+ .languages a{padding:6px 9px}
+}
+@media(max-width:840px){
+ header .line{gap:6px 4px;padding:9px 0 6px}
+ header nav{order:3;width:100%;justify-content:space-between;gap:6px}
+ header nav a[href]{display:inline-block;padding:3px 0}
+ header nav .github{padding-left:12px;border-left:0}
+}
+@media(max-width:740px){
+ html:lang(en) h1{font-size:clamp(38px,10.3vw,50px)}
+ html:lang(en) #phrase{font-size:21px}
+ html:lang(en) .hero .art{margin-top:8px}
+ html:lang(en) .key{gap:3px 7px}
+ html:lang(en) .stageTitle h2 span{margin-left:0}
+ html:lang(en) .stageTitle h2{display:grid;gap:2px}
+ html:lang(en) .readouts small{font-size:12px}
+ .languages{font-size:13px}
+ .languages a{padding:6px 8px}
+ .compare{font-size:14px}
+}
+@media(max-width:485px){
+ .brand{font-size:16px;gap:4px}
+ header .brand svg{display:none}
+ header nav a.github{display:none}
+ .languages{font-size:12px;padding:2px}
+ .languages a{padding:7px 6px}
+}
+@media(max-width:374px){
+ header .line{justify-content:center}
+ header .brand{margin:0 auto}
+ .languages{font-size:13px;width:100%;justify-content:space-around}
+ .languages a{flex:1;text-align:center}
+}
+@media print{.languages,.compare{display:none}}

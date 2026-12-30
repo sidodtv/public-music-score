@@ -85,6 +85,12 @@ def catalog(check):
                     raise ValueError(f"{rel}: missing or invalid file {value}")
                 if item is score:
                     links.append(f"[{name}]({RAW}/{rel}/{value})")
+        for film in score.get("performances", []):
+            if "comparison_audio" in film:
+                audio = film["comparison_audio"]
+                asset = ROOT / "docs" / audio["file"]
+                if asset.stat().st_size != audio["bytes"] or digest(asset) != audio["sha256"]:
+                    raise ValueError(f"{rel}: invalid comparison audio")
         for lang, filename in LANG.items():
             if not (folder / filename).is_file():
                 raise ValueError(f"{rel}: missing {filename}")
@@ -101,7 +107,13 @@ def catalog(check):
                 caption += f'\n\n{film["summary"][lang]}\n\n'
                 if "listening_guide" in film:
                     link = film["listening_guide"]
-                    caption += f'**[{link["label"][lang]}]({link["url"]})**\n\n'
+                    guide_url = link.get("urls", {}).get(lang, link["url"])
+                    caption += f'**[{link["label"][lang]}]({guide_url})**\n\n'
+                if "comparison_audio" in film:
+                    audio = film["comparison_audio"]
+                    duration = round(audio["duration_seconds"])
+                    label = f'{audio["label"][lang]} · {audio["format"]} · {duration // 60}:{duration % 60:02d} · {audio["bitrate_kbps"]} kbps'
+                    caption += f'[{label}]({audio["url"]})\n\n'
                 if preview:
                     caption += f'{preview["url"]}\n\n'
                 caption += (

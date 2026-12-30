@@ -20,6 +20,8 @@
 
 **[演奏を聴きながら、68人の座席図と物理音源の仕組みを見る](https://sidodtv.github.io/public-music-score/)**
 
+[WindowsのMicrosoft GS Wavetable Synthによる比較用演奏 · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3)
+
 https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b
 
 [MP4をダウンロード · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理音源の仕組みと聴きどころ](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.ja.md) · [公開ページ](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)

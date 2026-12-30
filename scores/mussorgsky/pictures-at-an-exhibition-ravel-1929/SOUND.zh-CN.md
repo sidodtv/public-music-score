@@ -2,7 +2,11 @@
 
 [English](SOUND.md) · [日本語](SOUND.ja.md) · [简体中文](SOUND.zh-CN.md)
 
-**[边听演奏边查看68名乐手的座位与物理建模图解（日文）](https://sidodtv.github.io/public-music-score/)**
+**[边听演奏边查看68名乐手的座位与物理建模图解](https://sidodtv.github.io/public-music-score/zh-CN.html)**
+
+[对比聆听 Windows 上的 Microsoft GS Wavetable Synth 演奏 · MP3 · 1:31 · 320 kbps](https://sidodtv.github.io/public-music-score/Promenade-Ravel-Windows-GS.mp3) · [下载 MP3](https://raw.githubusercontent.com/sidodtv/public-music-score/main/docs/Promenade-Ravel-Windows-GS.mp3)
+
+我们把[同一份乐谱导出的 MIDI](midi/01.mid)中的28个声部分两次录制，每次14个声部，再将两次录音混合。GS版约在第0.08秒起音，物理建模版约在第3.48秒起音。两版的速度也不同，均保留了原来的演奏速度。
 
 **原版 · 720p**　点击播放器的扬声器图标即可听到演奏。
 
