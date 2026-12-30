@@ -1,0 +1,64 @@
+# 图画展览会
+
+[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
+[← 作品目录](../../../README.zh-CN.md)
+
+**莫杰斯特·穆索尔斯基 · 莫里斯·拉威尔**<br>
+Édition Russe de Musique, 1929, plate B. & H. 17841, pp. 1–128
+
+**全曲**　[MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid)
+
+**共982小节，15个段落，40,334次发音。** 按演奏顺序，以实际音高录入拉威尔的管弦乐总谱。反复段已展开，包括第9曲中重复的22小节。四段《漫步》按出现顺序列出。
+
+| № | 分曲 | 小节数 | 发音数 | 文件 |
+|---:|---|---:|---:|---|
+| 01 | 漫步 I | 24 | 1,665 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/01.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/01.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/01.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/01.json) |
+| 02 | 侏儒 | 109 | 3,124 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/02.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/02.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/02.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/02.json) |
+| 03 | 漫步 II | 12 | 245 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/03.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/03.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/03.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/03.json) |
+| 04 | 古堡 | 108 | 1,664 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/04.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/04.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/04.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/04.json) |
+| 05 | 漫步 III | 8 | 457 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/05.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/05.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/05.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/05.json) |
+| 06 | 杜伊勒里花园 | 30 | 1,209 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/06.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/06.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/06.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/06.json) |
+| 07 | 牛车 | 64 | 3,108 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/07.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/07.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/07.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/07.json) |
+| 08 | 漫步 IV | 10 | 430 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/08.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/08.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/08.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/08.json) |
+| 09 | 未出壳雏鸡的舞蹈 | 100 | 2,150 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/09.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/09.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/09.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/09.json) |
+| 10 | 塞缪尔·戈登贝格与施穆伊勒 | 30 | 1,918 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/10.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/10.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/10.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/10.json) |
+| 11 | 利摩日的集市 | 40 | 4,658 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/11.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/11.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/11.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/11.json) |
+| 12 | 地下墓穴 | 30 | 233 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/12.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/12.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/12.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/12.json) |
+| 13 | 以死者的语言与死者交谈 | 21 | 467 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/13.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/13.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/13.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/13.json) |
+| 14 | 鸡脚上的小屋 | 213 | 7,979 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/14.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/14.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/14.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/14.json) |
+| 15 | 基辅大门 | 183 | 11,027 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/15.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/15.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/15.mid) · [JSON](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/data/15.json) |
+
+## 如何选择文件
+
+- **MXL** 是压缩版乐谱，内容与 **MusicXML 4.0** 相同。全曲共有48个声部，移调乐器也按实际音高记录。版面、等音拼写、声部划分及部分演奏法经过编辑处理。
+- **MIDI** 采用类型1，每四分音符1,200个计时单位。全曲含56条演奏轨和1条速度轨。建议使用支持4个MIDI端口的数字音频工作站。若播放器合并端口，音色可能出现偏差。打击乐采用近似的GM音色。去掉录音前后的空白和混响尾音后，时长约为33分06秒。
+- **JSON** 保存原始音符和演奏参数。[音符表](data/Events.csv) 还列出了同一乐器所有声部同时休止的区间。
+
+## 校对记录
+
+我们按小节和乐器逐一核对了图像识别结果与录谱数据有差异的2,386组记录，其中修改421组，保留1,965组。另有124组相关记录也作了修改。复查中新发现的67组差异均已记录。修订后，8,194组自动比对中仍有2,351组存在差异，其中包括符头重叠和识别遗漏。第177条的定音鼓调音和第971条的中提琴同音双音依据谱面及上下文判断。
+
+合并延音线后，40,346条音符记录对应40,334次发音。全部16份MusicXML均通过4.0版架构验证。我们还核对了压缩文件、重新读取的音符和MIDI发音及停止事件。这些检查验证了格式转换的一致性，录谱仍可能有误。详细校对记录和CSV表头使用日语。
+
+[Review-2386.csv](review/Review-2386.csv) · [Corrections.csv](review/Corrections.csv) · [Optical.csv](review/Optical.csv) · [Verification.csv](review/Verification.csv) · [Exports.csv](review/Exports.csv) · [Audiveris.md](review/Audiveris.md)
+
+## 数据格式
+
+音符的前两项和小节的最后两项以八分音符为单位，每曲的起点为0。演奏法标记中的“=”表示延音线延续。无固定音高打击乐器的数值为控制代码。
+
+```text
+bars   [page, bar, start, duration]
+notes  [start, duration, instrument, voice, MIDI_or_control, gain, gate, flags, input_page]
+pulse  quarter notes per minute
+dynamics  relative gain
+rests  additional pauses in seconds
+lead, tail  seconds
+```
+
+[乐器代码](data/instruments.csv) · [score.json](score.json) · [SHA256SUMS](SHA256SUMS)
+
+## 署名
+
+图画展览会 · 莫杰斯特·穆索尔斯基 / 莫里斯·拉威尔<br>
+[录谱 · sidodtv](https://github.com/sidodtv/public-music-score/tree/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [LICENSE](../../../LICENSE)
