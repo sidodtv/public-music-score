@@ -10,6 +10,18 @@
 
 在制谱软件中打开压缩版 MusicXML（.mxl），或将 MIDI（.mid）导入数字音频工作站。各作品页面列出了播放设置和记谱时的取舍。
 
+## 演奏视频
+
+**《图画展览会》漫步 I**
+
+日向小镇虚拟管弦乐团用自行开发的物理建模音源演奏开头24小节。音乐会画面通过 GenAPI 调用 MiniMax H3 制作。
+
+[下载MP4 · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理建模音源与聆听指南](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.zh-CN.md) · [发布页](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+乐谱的 CC BY 4.0 许可不涵盖链接中的视频和演奏音频。
+
+## 作品目录数据
+
 [添加或修订作品](CONTRIBUTING.md) · [作品目录数据](catalog.json) · [下载全部作品](https://github.com/sidodtv/public-music-score/archive/refs/heads/main.zip)
 
 ## 许可协议

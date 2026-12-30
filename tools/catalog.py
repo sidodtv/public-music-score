@@ -10,6 +10,14 @@ RAW = "https://raw.githubusercontent.com/sidodtv/public-music-score/main"
 LANG = {"en": "README.md", "ja": "README.ja.md", "zh-CN": "README.zh-CN.md"}
 NAV = "[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)\n\n"
 METHOD = {"en": "Transcription", "ja": "採譜方法", "zh-CN": "录谱方法"}
+PERFORMANCE = {
+    "en": ("Performances", "Download MP4", "How the instruments work", "Release notes",
+           "The score’s CC BY 4.0 grant does not cover the linked video or its soundtrack."),
+    "ja": ("演奏映像", "MP4をダウンロード", "物理音源の仕組みと聴きどころ", "公開ページ",
+           "楽譜のCC BY 4.0は、リンク先の映像と演奏音源には適用されません。"),
+    "zh-CN": ("演奏视频", "下载MP4", "物理建模音源与聆听指南", "发布页",
+              "乐谱的 CC BY 4.0 许可不涵盖链接中的视频和演奏音频。"),
+}
 TEXT = {
     "en": (
         "Public Music Score",
@@ -49,6 +57,7 @@ def catalog(check):
             path.write_bytes(content.encode("utf-8"))
 
     data, lines = [], {lang: [] for lang in LANG}
+    films = {lang: [] for lang in LANG}
     # Windows and POSIX compare Path objects differently. Use the same order for every checkout.
     for path in sorted((ROOT / "scores").glob("*/*/score.json"), key=lambda p: p.parts):
         folder = path.parent
@@ -74,6 +83,20 @@ def catalog(check):
         for lang, filename in LANG.items():
             if not (folder / filename).is_file():
                 raise ValueError(f"{rel}: missing {filename}")
+            for film in score.get("performances", []):
+                guide = PurePosixPath(film["guide"][lang])
+                if guide.is_absolute() or ".." in guide.parts or not (folder / guide).is_file():
+                    raise ValueError(f"{rel}: invalid performance guide {guide}")
+                _, download_film, more, release, rights = PERFORMANCE[lang]
+                mb = round(film["bytes"] / 1_000_000)
+                caption = (
+                    f'**{film["title"][lang]}**\n\n{film["summary"][lang]}\n\n'
+                    f'[{download_film} · {film["height"]}p · {mb} MB]({film["download_url"]}) · '
+                    f'[{more}]({rel}/{guide}) · [{release}]({film["release_url"]})\n\n'
+                )
+                if not film["covered_by_score_license"]:
+                    caption += rights + "\n\n"
+                films[lang].append(caption)
             def localized(key):
                 value = score.get(key) or "—"
                 return value.get(lang) or value["en"] if isinstance(value, dict) else value
@@ -96,6 +119,9 @@ def catalog(check):
         title, intro, table, usage, howto, machine, download, license, notice = TEXT[lang]
         page = f"# {title}\n\n{NAV}{intro}\n\n| {table} |\n|---|---|---|---:|---|---|\n"
         page += "".join(lines[lang]) + "\n" + usage + "\n\n"
+        if films[lang]:
+            page += f"## {PERFORMANCE[lang][0]}\n\n" + "".join(films[lang])
+            page += f"## {machine}\n\n"
         page += f"[{howto}](CONTRIBUTING.md) · [{machine}](catalog.json) · [{download}]({REPO}/archive/refs/heads/main.zip)\n\n"
         output(ROOT / filename, page + f"## {license}\n\n{notice}\n")
     output(ROOT / "catalog.json", json.dumps(data, ensure_ascii=False, indent=2) + "\n")

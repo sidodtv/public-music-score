@@ -6,6 +6,14 @@
 
 **モデスト・ムソルグスキー · モーリス・ラヴェル**
 
+**演奏映像　《展覧会の絵》プロムナード I** · 1:30 · 1080p · 24 fps
+
+冒頭24小節を、ひなタウン仮想オーケストラが自作の物理モデリング音源で演奏しました。演奏会の映像はGenAPIを通じてMiniMax H3で制作しました。
+
+[MP4をダウンロード · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理音源の仕組みと聴きどころ](SOUND.ja.md) · [公開ページ](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+採譜データのCC BY 4.0は映像と演奏音源には適用されません。
+
 **全曲版**　[MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid)
 
 **全982小節・15区間・40,334音。** ラヴェルの管弦楽総譜を演奏順に実音で採譜しました。第9曲で繰り返す22小節も展開しています。4つのプロムナードは演奏順に並んでいます。

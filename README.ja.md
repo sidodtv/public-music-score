@@ -10,6 +10,18 @@
 
 楽譜を開くときは圧縮MusicXML（.mxl）、演奏をDAWで編集するときはMIDI（.mid）を選んでください。再生設定と採譜上の判断は各作品のページにまとめています。
 
+## 演奏映像
+
+**《展覧会の絵》プロムナード I**
+
+冒頭24小節を、ひなタウン仮想オーケストラが自作の物理モデリング音源で演奏しました。演奏会の映像はGenAPIを通じてMiniMax H3で制作しました。
+
+[MP4をダウンロード · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理音源の仕組みと聴きどころ](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.ja.md) · [公開ページ](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)
+
+楽譜のCC BY 4.0は、リンク先の映像と演奏音源には適用されません。
+
+## 作品一覧データ
+
 [作品の追加・修正](CONTRIBUTING.md) · [作品一覧データ](catalog.json) · [全作品をまとめてダウンロード](https://github.com/sidodtv/public-music-score/archive/refs/heads/main.zip)
 
 ## ライセンス
