@@ -18,6 +18,8 @@
 
 日向小镇虚拟管弦乐团用自行开发的物理建模音源演奏开头24小节。音乐会画面通过 GenAPI 调用 MiniMax H3 制作。
 
+**[边听演奏边查看68名乐手的座位与物理建模图解（日文）](https://sidodtv.github.io/public-music-score/)**
+
 https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b
 
 [下载MP4 · 1080p · 112 MB](https://github.com/sidodtv/public-music-score/releases/download/pictures-ravel-promenade-v1.0/Promenade-Ravel-1080p.mp4) · [物理建模音源与聆听指南](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/SOUND.zh-CN.md) · [发布页](https://github.com/sidodtv/public-music-score/releases/tag/pictures-ravel-promenade-v1.0)

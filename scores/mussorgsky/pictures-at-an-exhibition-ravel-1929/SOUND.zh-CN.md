@@ -2,6 +2,8 @@
 
 [English](SOUND.md) · [日本語](SOUND.ja.md) · [简体中文](SOUND.zh-CN.md)
 
+**[边听演奏边查看68名乐手的座位与物理建模图解（日文）](https://sidodtv.github.io/public-music-score/)**
+
 **原版 · 720p**　点击播放器的扬声器图标即可听到演奏。
 
 https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b

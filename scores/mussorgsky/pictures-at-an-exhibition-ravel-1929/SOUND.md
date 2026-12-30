@@ -2,6 +2,8 @@
 
 [English](SOUND.md) · [日本語](SOUND.ja.md) · [简体中文](SOUND.zh-CN.md)
 
+**[Listen with the 68-player seating chart and explore the physical models (in Japanese)](https://sidodtv.github.io/public-music-score/)**
+
 **Concert film · 720p**　Turn on sound in the player to hear the orchestra.
 
 https://github.com/user-attachments/assets/ab526cd1-8b33-49d1-bf91-6f914e50600b

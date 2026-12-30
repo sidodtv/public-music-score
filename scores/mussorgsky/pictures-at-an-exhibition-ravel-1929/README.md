@@ -8,6 +8,8 @@
 
 **Performance　Promenade I · Pictures at an Exhibition** · 1:30 · 24 fps
 
+**[Listen with the 68-player seating chart and explore the physical models (in Japanese)](https://sidodtv.github.io/public-music-score/)**
+
 The HinaTown Virtual Orchestra performs the opening 24 bars using physical modeling instruments we built. We created the concert footage with MiniMax H3 through GenAPI.
 
 **Concert film · 720p**　Turn on sound in the player to hear the orchestra.
