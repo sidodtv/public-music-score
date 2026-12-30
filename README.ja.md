@@ -4,9 +4,9 @@
 
 作品名を選ぶと、各曲のファイル、底本、校正記録が開きます。右端のリンクからは全曲版をダウンロードできます。
 
-| 作曲者 | 作品 | 管弦楽編曲 | 収録数 | 全曲版 |
-|---|---|---|---:|---|
-| モデスト・ムソルグスキー | [展覧会の絵](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/README.ja.md) | モーリス・ラヴェル | 15 | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid) |
+| 作曲者 | 作品 | 管弦楽編曲 | 収録数 | 底本と採譜方法 | 全曲版 |
+|---|---|---|---:|---|---|
+| モデスト・ムソルグスキー | [展覧会の絵](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/README.ja.md) | モーリス・ラヴェル | 15 | [IMSLP #78809](https://imslp.org/wiki/Pictures_at_an_Exhibition_%28Mussorgsky%2C_Modest%29#IMSLP78809) · [採譜方法](scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/TRANSCRIPTION.ja.md) | [MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid) |
 
 楽譜を開くときは圧縮MusicXML（.mxl）、演奏をDAWで編集するときはMIDI（.mid）を選んでください。再生設定と採譜上の判断は各作品のページにまとめています。
 

@@ -4,12 +4,17 @@
 
 [← 作品目录](../../../README.zh-CN.md)
 
-**莫杰斯特·穆索尔斯基 · 莫里斯·拉威尔**<br>
-Édition Russe de Musique, 1929, plate B. & H. 17841, pp. 1–128
+**莫杰斯特·穆索尔斯基 · 莫里斯·拉威尔**
 
 **全曲**　[MXL](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.mxl) · [MusicXML](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/musicxml/full.musicxml) · [MIDI](https://raw.githubusercontent.com/sidodtv/public-music-score/main/scores/mussorgsky/pictures-at-an-exhibition-ravel-1929/midi/full.mid)
 
 **共982小节，15个段落，40,334次发音。** 按演奏顺序，以实际音高录入拉威尔的管弦乐总谱。反复段已展开，包括第9曲中重复的22小节。四段《漫步》按出现顺序列出。
+
+**底本**　[IMSLP #78809 管弦乐总谱](https://imslp.org/wiki/Pictures_at_an_Exhibition_%28Mussorgsky%2C_Modest%29#IMSLP78809) · [在 IMSLP 打开扫描件](https://imslp.org/wiki/Special:ImagefromIndex/78809)
+
+拉威尔的管弦乐版于1929年出版。本次采用 Boosey & Hawkes 的再印本，未注明再印年份，版号为 B. & H. 17841。PDF 第1页列出乐器编制，印刷页码1至128对应 PDF 第2至129页。
+
+我们逐行读谱，按实际音高录入各声部，再单独识别谱面中的符头，回到原谱核对有差异的地方。[录谱、校对方法与实例](TRANSCRIPTION.zh-CN.md) · [全部982小节的页码对照表](review/SourceMap.csv)
 
 | № | 分曲 | 小节数 | 发音数 | 文件 |
 |---:|---|---:|---:|---|
